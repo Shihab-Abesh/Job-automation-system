@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-11-30T12:49:20+00:00",
+ "generatedAt": "2026-11-30T23:52:40+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -33,7 +33,7 @@
    "bdrecruit": {
     "found": 25,
     "errors": [],
-    "raw": 298
+    "raw": 300
    },
    "jsonld": {
     "found": 0,
@@ -43,9 +43,9 @@
     "raw": 0
    },
    "rss": {
-    "found": 71,
+    "found": 74,
     "errors": [],
-    "raw": 1176
+    "raw": 1211
    },
    "careers": {
     "found": 0,
@@ -59,13 +59,13 @@
    }
   },
   "counts": {
-   "total": 74,
-   "new": 5,
+   "total": 76,
+   "new": 2,
    "expired": 2,
-   "duplicatesFolded": 20,
+   "duplicatesFolded": 21,
    "priorityA": 18,
    "priorityB": 7,
-   "priorityC": 49
+   "priorityC": 51
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -76,7 +76,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-11-30T12:49:20+00:00"
+  "ranAt": "2026-11-30T23:52:40+00:00"
  },
  "jobs": [
   {
@@ -105,7 +105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:52:00+00:00"
     }
    ],
    "matchScore": 87,
@@ -147,7 +147,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 83,
@@ -189,7 +189,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 83,
@@ -232,7 +232,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 83,
@@ -274,32 +274,32 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico",
-     "found_at": "2026-11-30T12:48:51+00:00"
+     "found_at": "2026-11-30T23:52:12+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam",
-     "found_at": "2026-11-30T12:48:51+00:00"
+     "found_at": "2026-11-30T23:52:12+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile",
-     "found_at": "2026-11-30T12:48:51+00:00"
+     "found_at": "2026-11-30T23:52:12+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil",
-     "found_at": "2026-11-30T12:48:51+00:00"
+     "found_at": "2026-11-30T23:52:12+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina",
-     "found_at": "2026-11-30T12:48:51+00:00"
+     "found_at": "2026-11-30T23:52:12+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience",
-     "found_at": "2026-11-30T12:48:51+00:00"
+     "found_at": "2026-11-30T23:52:12+00:00"
     }
    ],
    "matchScore": 83,
@@ -341,7 +341,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-full-stack-product-software-engineer",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 79,
@@ -383,7 +383,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 79,
@@ -426,7 +426,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-territory-officer-territory-officer-aci/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 75,
@@ -468,17 +468,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 75,
@@ -520,7 +520,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-cbb-nexgen-community-bank/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 75,
@@ -562,7 +562,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-sales-market-audit-pran-group/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 75,
@@ -604,7 +604,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 75,
@@ -646,7 +646,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 75,
@@ -688,7 +688,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 75,
@@ -730,7 +730,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-business-analyst-sailor/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 75,
@@ -773,7 +773,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 75,
@@ -815,7 +815,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-programme-shanta/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 75,
@@ -858,7 +858,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-merchandising-snowtex/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 75,
@@ -900,7 +900,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 71,
@@ -942,7 +942,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 71,
@@ -984,7 +984,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
-     "found_at": "2026-11-30T12:48:39+00:00"
+     "found_at": "2026-11-30T23:52:00+00:00"
     }
    ],
    "matchScore": 71,
@@ -1026,7 +1026,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 71,
@@ -1068,7 +1068,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 66,
@@ -1110,7 +1110,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 66,
@@ -1152,7 +1152,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sales-marketing-front-office-support-service-epyllion-group/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 62,
@@ -1194,7 +1194,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 71,
@@ -1236,7 +1236,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 69,
@@ -1279,7 +1279,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 69,
@@ -1322,7 +1322,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-software-engineer",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 65,
@@ -1365,17 +1365,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc-latam",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 65,
@@ -1418,7 +1418,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-i-costing-budgeting-mis-factory-mj-group/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 64,
@@ -1461,7 +1461,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-operations-mouchak-factory-marico-bangladesh/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 64,
@@ -1504,7 +1504,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-partner-integrations",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1547,7 +1547,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1590,17 +1590,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1643,7 +1643,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1686,7 +1686,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1729,7 +1729,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1772,7 +1772,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 61,
@@ -1815,7 +1815,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-     "found_at": "2026-11-30T12:48:39+00:00"
+     "found_at": "2026-11-30T23:52:00+00:00"
     }
    ],
    "matchScore": 61,
@@ -1858,7 +1858,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe",
-     "found_at": "2026-11-30T12:49:00+00:00"
+     "found_at": "2026-11-30T23:52:20+00:00"
     }
    ],
    "matchScore": 61,
@@ -1901,7 +1901,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics",
-     "found_at": "2026-11-30T12:49:00+00:00"
+     "found_at": "2026-11-30T23:52:20+00:00"
     }
    ],
    "matchScore": 61,
@@ -1944,7 +1944,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-digital-marketing-consumer-engagement-aarong-dairy-brac-enterprises/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 58,
@@ -1987,7 +1987,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 57,
@@ -2030,7 +2030,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 57,
@@ -2073,7 +2073,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 57,
@@ -2117,7 +2117,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-mis-cpv-retail-irm-al-arafah-islami-bank/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 57,
@@ -2160,7 +2160,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-business-analyst-manufacturing-avery-dennison/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 57,
@@ -2202,18 +2202,23 @@
    "sources": [
     {
      "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer",
+     "found_at": "2026-11-30T23:52:04+00:00"
+    },
+    {
+     "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 57,
@@ -2257,12 +2262,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 57,
@@ -2305,7 +2310,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 57,
@@ -2319,6 +2324,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Principal)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Engineer, AI/ML",
+   "company": "Maven Clinic",
+   "description": "Headquarters: New York, NY; Remote, US (Hub cities)\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nAs a Staff ML/AI Engineer at Maven, you will:\nDesign, build, and deploy end-to-end AI-powered solutions using AI models (e.g., OpenAI, Gemini) and modern orchestration techniques such as RAG, multi-call prompting, and agent frameworks to power intelligent product experiences.\nWork with product, data, and engineering teams to turn rich healthcare data into actionable insights and intelligent workflows that improve the care journey for both members and providers.\nDevelop robust ML pipelines and platform components that enable model experimentation, fine-tuning, training from scratch when needed, and deployment in production environments — with a strong focus on scalability, safety, and performance.\nCollaborate cross-functionally to prototype and productionize AI-driven features such as personalization, care routing, decision support, and summarization.\nDrive architecture discussions and technical decision-making across AI/ML systems, promoting best practices in coding, design, and evaluation of AI models.\nMentor engineers and data scientists across the organization, fostering a strong culture of curiosity, experimentation, and AI fluency.\nStay on the pulse of the evolving LLM and applied AI landscape, continuously exploring how to bring cutting-edge advancements into Maven’s platform.\nWe're looking for you to bring:\nA strong track record in either:\nBuilding AI-powered applications using foundation models and orchestration techniques (e.g., RAG, agents, LangChain, vector search), or\nDeep experience as a data scientist working across the data science lifecycle — from understanding messy, complex datasets to training or fine-tuning models that deliver measurable business impact.\nExperience integrating and deploying foundation models via platforms like OpenAI, Google Vertex AI, or similar.\nA clear understanding of how to work with health-related datasets, including user behavior, care journeys, health profiles, and provider interactions.\nFluency in Python and experience with backend or platform engineering in one or more additional languages (Go, Java, etc.).\nFamiliarity with cloud-native systems (e.g., containerization, orchestration, distributed systems) and how to operationalize AI solutions within them.\nExperience with data preprocessing, feature engineering, model evaluation, and end-to-end ML deployment workflows.\nA collaborative mindset, strong communication skills, and a passion for using AI to improve healthcare outcomes.\nBachelor's or Master's degree in Computer Science or related field, or equivalent experience.\nMinimum of 8 years of experience in backend development, platform architecture and ML/AI platform or products, with a proven track record of building highly scalable, performant, and reliable systems with modem technologies.\nThe base salary range for this role is $220,000 - $300,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+   "status": "Awaiting Review",
+   "id": "8443c72a-c196-44eb-838a-bf4c47132364",
+   "createdAt": "2026-11-30T23:52:04+00:00",
+   "requiredSkills": "staff, engineer, ai/ml, headquarters, new, york, remote, hub, cities, maven, clinic, world",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "ab1733c25778365a",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+     "found_at": "2026-11-30T23:52:04+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -2348,7 +2396,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 57,
@@ -2392,7 +2440,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-mis-runner-motors/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 57,
@@ -2434,7 +2482,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 57,
@@ -2477,7 +2525,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 57,
@@ -2520,7 +2568,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-executive-assistant-manager-digital-marketing-public-relation-tecno/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 57,
@@ -2565,7 +2613,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data",
-     "found_at": "2026-11-30T12:49:00+00:00"
+     "found_at": "2026-11-30T23:52:20+00:00"
     }
    ],
    "matchScore": 57,
@@ -2608,7 +2656,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 53,
@@ -2652,7 +2700,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sr-executive-medico-marketing-aci/",
-     "found_at": "2026-11-30T12:48:34+00:00"
+     "found_at": "2026-11-30T23:51:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -2669,6 +2717,49 @@
     "Title matches your excluded list (Sr)"
    ],
    "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Staff Software Development Engineer - Windows Endpoint",
+   "company": "BeyondTrust",
+   "description": "Headquarters: Remote Canada | Remote United States\nDiversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.\nWe take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.\nThe Role\nAs Staff Software Development Engineer, you'll be the Windows kernel authority for the runtime enforcement layer of our Identity Security Platform. These components decide, in-kernel, whether to permit or deny each action an identity or AI agent attempts on a Windows endpoint.\nYou'll set the technical direction for kernel-mode enforcement on Windows and own it end to end. That means hooks that make the right call in real time, across the fleet, without breaking legitimate workloads. Peer engineers own the macOS and Linux enforcement surfaces. You share one policy language, one event schema, and one userspace agent with them, but Windows kernel-space is yours.\nYou know this layer better than anyone. You want your code to be the thing that stops a compromised credential or a runaway AI coding agent before it impacts production.\nWhat You’ll Do\nDesign, build, and own our kernel-mode enforcement drivers: file-system, process and thread creation, handle operations, and registry access. You'll block operations inline in the kernel rather than logging them after the fact, and you'll build the userspace agent that installs and drives them.\nOwn the kernel/user-mode enforcement boundary: kernel-side event capture, policy evaluation in user mode, and deny decisions pushed back into the driver as hash-keyed caches so subsequent hits block inline.\nDrive down enforce-mode latency on the operation hot path as we scale across large fleets. That means process enrichment, image-hash caching and eviction under heavy process-churn, and process-ancestry resolution across PPID spoofing.\nExtend enforcement into containers and isolation: Windows containers and Host Compute Service workloads, silo- and job-object-aware policy, and container identity on kernel events. Most of this is greenfield, and it sits at the center of the role.\nHarden portability and stability across Windows builds so enforcement loads and behaves correctly on the versions customers actually run. You'll deal with structure-versioning across Windows releases, PatchGuard constraints, Driver Verifier and HVCI compliance, WHQL attestation signing, and graceful degradation when a capability isn't available.\nPartner with the Linux and macOS enforcement engineers and the policy-backend team on the shared plane: policy semantics, cross-stack conformance, event schema, the common Rust agent. You'll represent Windows in cross-org architecture reviews.\nRead requirements to find gaps and risks, propose simplifications, and explain tradeoffs to technical and non-technical stakeholders.\nRaise the engineering bar. You'll take end-to-end ownership from design through production, and you'll carry extra weight where a kernel bug means a wrong security decision or a bugcheck across the fleet, not just a crash of one process.\nMentor senior and mid-level engineers on Windows systems and kernel-driver craft.\nWhat You’ll Bring\nThis is a Windows specialist role, so the depth requirements are real:\nDeep Windows kernel internals - the I/O manager and IRP flow, the object manager, process and thread structures, memory management, the Windows security model (tokens, SIDs, ACLs) - backed by production kernel-mode driver development in C, C++, or Rust.\nHands-on kernel-mode driver work for security enforcement. You've shipped a file-system minifilter or comparable callback-based driver, and you can reason about IRQL, synchronization, safe user-buffer access, and reentrancy in the kernel. You know how to keep a driver off the crash path when a dependency misbehaves.\nDriver signing and deployment reality: WHQL attestation, EV code signing, the WDK and WDF/KMDF, and the operational cost of shipping kernel code to a large install base.\nThe Windows isolation model - job objects, silos, Windows containers, AppContainer - and how it intersects with kernel-level security tooling.\nKernel debugging and performance tooling: WinDbg and KD, live-kernel and crash-dump analysis, ETW, Driver Verifier, and the checked-build workflow.\n8+ years in systems-level software engineering, with real depth in Windows kernel development.\nDemonstrated AI-first development. We build this platform through agentic tooling. AI-driven design exploration, code generation, adversarial plan review, and automated pre-merge quality gates are how work ships here, not a side experiment. You use Claude Code or a comparable tool as a core part of your daily workflow, and you can speak concretely to how it raises both your velocity and your rigor. That matters most in correctness- and security-critical kernel code, where you have to know exactly when to stop and verify by hand.\nA working grasp of systems design patterns and their tradeoffs at the kernel/user-mode boundary.\nFull-lifecycle experience, including product release, in an agile environment.\nA track record of technical leadership on complex, ambiguous initiatives that span teams.\nWho You Are\nYou share successes and failures openly, and you work well with people. You adapt when the situation and the requirements shift. You fix issues before anyone assigns them to you, and you stay persistent through roadblocks, pulling in others when you need to.\nYou hold a high bar and push your teams to ship reliable systems, especially where a kernel bug carries outsized risk. You know systems software best practices, from rigorous testing to sharp peer review to architecture that survives contact with production.\nYou reach for AI tools to move faster and think more clearly, and you keep the judgment to slow down and verify by hand when the code demands it. You weigh speed against risk and decide from data.\nYou feel the weight of enforcement code. You'd rather ship a correct block a day late than a wrong one now, and you choose your failure modes - fail-open or fail-closed - on purpose instead of by accident.\nBetter Together\nDiversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.\nWe take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.\nAbout Us\nBeyondTrust is the global identity security leader protecting Paths to PrivilegeTM. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.\nBeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.\nLearn more at www.beyondtrust.com .\nTo apply: https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
+   "status": "Awaiting Review",
+   "id": "5815946a-8796-44c4-9a44-485f76923458",
+   "createdAt": "2026-11-30T23:52:04+00:00",
+   "requiredSkills": "staff, development, engineer, windows, endpoint, headquarters, remote, canada, united, states, diversity., inclusion.",
+   "postedAt": "2026-11-30",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "a1a92a052003a52e",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
+     "found_at": "2026-11-30T23:52:04+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
   },
   {
    "title": "Senior Software Engineer, Query",
@@ -2696,7 +2787,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 53,
@@ -2739,7 +2830,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 53,
@@ -2782,12 +2873,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 53,
@@ -2830,7 +2921,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership",
-     "found_at": "2026-11-30T12:48:56+00:00"
+     "found_at": "2026-11-30T23:52:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -2872,7 +2963,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 53,
@@ -2915,7 +3006,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform",
-     "found_at": "2026-11-30T12:49:00+00:00"
+     "found_at": "2026-11-30T23:52:20+00:00"
     }
    ],
    "matchScore": 53,
@@ -2958,7 +3049,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering",
-     "found_at": "2026-11-30T12:48:59+00:00"
+     "found_at": "2026-11-30T23:52:20+00:00"
     }
    ],
    "matchScore": 53,
@@ -3001,7 +3092,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 53,
@@ -3044,7 +3135,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 53,
@@ -3087,7 +3178,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-senior-executive-sales-marketing-mjl-bangladesh/",
-     "found_at": "2026-11-30T12:48:31+00:00"
+     "found_at": "2026-11-30T23:51:52+00:00"
     }
    ],
    "matchScore": 53,
@@ -3130,7 +3221,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible",
-     "found_at": "2026-11-30T12:48:47+00:00"
+     "found_at": "2026-11-30T23:52:08+00:00"
     }
    ],
    "matchScore": 53,
@@ -3172,7 +3263,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible",
-     "found_at": "2026-11-30T12:48:43+00:00"
+     "found_at": "2026-11-30T23:52:04+00:00"
     }
    ],
    "matchScore": 53,
@@ -3214,7 +3305,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace",
-     "found_at": "2026-11-30T12:48:59+00:00"
+     "found_at": "2026-11-30T23:52:20+00:00"
     }
    ],
    "matchScore": 53,
@@ -3257,7 +3348,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
-     "found_at": "2026-11-30T12:48:39+00:00"
+     "found_at": "2026-11-30T23:52:00+00:00"
     }
    ],
    "matchScore": 53,
@@ -3300,7 +3391,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-senior-officer-product-management-marketing-rahimafrooz/",
-     "found_at": "2026-11-30T12:48:38+00:00"
+     "found_at": "2026-11-30T23:51:59+00:00"
     }
    ],
    "matchScore": 39,
