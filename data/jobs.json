@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-11-30T23:52:40+00:00",
+ "generatedAt": "2026-12-01T20:17:38+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,9 +31,9 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 25,
+    "found": 24,
     "errors": [],
-    "raw": 300
+    "raw": 261
    },
    "jsonld": {
     "found": 0,
@@ -43,9 +43,9 @@
     "raw": 0
    },
    "rss": {
-    "found": 74,
+    "found": 79,
     "errors": [],
-    "raw": 1211
+    "raw": 1242
    },
    "careers": {
     "found": 0,
@@ -59,13 +59,13 @@
    }
   },
   "counts": {
-   "total": 76,
-   "new": 2,
+   "total": 81,
+   "new": 10,
    "expired": 2,
-   "duplicatesFolded": 21,
+   "duplicatesFolded": 20,
    "priorityA": 18,
-   "priorityB": 7,
-   "priorityC": 51
+   "priorityB": 9,
+   "priorityC": 54
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -76,7 +76,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-11-30T23:52:40+00:00"
+  "ranAt": "2026-12-01T20:17:37+00:00"
  },
  "jobs": [
   {
@@ -105,7 +105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
-     "found_at": "2026-11-30T23:52:00+00:00"
+     "found_at": "2026-12-01T20:16:52+00:00"
     }
    ],
    "matchScore": 87,
@@ -147,7 +147,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 83,
@@ -189,7 +189,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:45+00:00"
     }
    ],
    "matchScore": 83,
@@ -232,7 +232,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
-     "found_at": "2026-11-30T23:51:55+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 83,
@@ -274,32 +274,32 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico",
-     "found_at": "2026-11-30T23:52:12+00:00"
+     "found_at": "2026-12-01T20:17:05+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam",
-     "found_at": "2026-11-30T23:52:12+00:00"
+     "found_at": "2026-12-01T20:17:05+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile",
-     "found_at": "2026-11-30T23:52:12+00:00"
+     "found_at": "2026-12-01T20:17:05+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil",
-     "found_at": "2026-11-30T23:52:12+00:00"
+     "found_at": "2026-12-01T20:17:05+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina",
-     "found_at": "2026-11-30T23:52:12+00:00"
+     "found_at": "2026-12-01T20:17:05+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience",
-     "found_at": "2026-11-30T23:52:12+00:00"
+     "found_at": "2026-12-01T20:17:05+00:00"
     }
    ],
    "matchScore": 83,
@@ -307,6 +307,48 @@
     "title": 100,
     "level": 100,
     "skills": 33,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Software Engineer, Profile & Community, Web",
+   "company": "Airbnb",
+   "description": "Headquarters: Remote, USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join\nAs a Web Engineer on the Profile & Community team within Airbnb’s Passport & Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust.\nA typical day\nCollaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on web\nDeliver high-impact social initiatives end to end.\nBuild efficient and reusable web components and architect reliable, performant, and scalable solutions\nIdentify areas of improvement and drive web best practices\nWorking closely with Android and iOS engineers on the team to develop foundational, cross platform solutions\nYour Expertise\n3+ years’ experience developing Web applications at scale with a high volume of users\nStrong expertise building and maintaining high-performance and scalable Web frontend experiences using Javascript/Typescript\nExperience with modern JavaScript/Typescript libraries and tooling (e.g. React, graphql)\nFluency in HTML, CSS, and related web technologies\nLove collaborating via code reviews and architecture discussions, and are motivated to improve their teammates’ productivity\nYou possess strong product sense and a passion for UX product development\nDemonstrated ability to collaborate with Product Management, Design, and other iOS, Android, and Web Engineers\n[Bonus] Experience with animation libraries.\nHow We'll Take Care of You:\nOur job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.\nPay Range\n$162,000 — $186,000 USD\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+   "status": "Awaiting Review",
+   "id": "916322d6-7f18-4438-b74e-ac3e2ac016e5",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "engineer, profile, community, headquarters, remote, usa, airbnb, was, born, 2007, when, two",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "ea015b067488d205",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 79,
+   "scoreParts": {
+    "title": 100,
+    "level": 65,
+    "skills": 50,
     "preference": 100
    },
    "priority": "A",
@@ -341,7 +383,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-full-stack-product-software-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 79,
@@ -356,6 +398,48 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Management Trainee Officer, Category Management",
+   "company": "PRAN Group",
+   "description": "Position: Management Trainee Officer, Category Management\nCompany: PRAN Group\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nEducation: MBA in Marketing, Finance, Management or Supply Chain Management\nAge: 23 to 30 years\nDeadline: 11 December 2026\nAbout the Role\nPRAN Group is hiring a Management Trainee Officer for Category Management.\nKey Responsibilities\nAssist in the daily operations of retail outlets and monitor compliance with company policies and SOPs\nAchieve assigned sales and profitability targets and deliver good customer service\nRun stock counts and inventory reconciliation, and minimize stock loss\nEnsure products are displayed to merchandising standards; support promotions and new product launches\nPrepare operational reports and sales summaries; complete assigned training modules and cross-functional rotations\nRequirements\nMBA in Marketing, Finance, Management or Supply Chain Management\nAge 23 to 30 years\nStrong analytical and numerical skills; good understanding of retail business\nProficiency in Microsoft Excel, PowerPoint and data analysis\nStrong communication, presentation and negotiation skills; willingness to work in a fast-paced retail environment\nAbout PRAN Group\nPRAN Group is one of Bangladesh’s largest food and consumer goods conglomerates.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com using the Apply Now button. The application deadline is 11 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-category-management-pran-group/",
+   "status": "Awaiting Review",
+   "id": "be897b5a-c4e9-41ff-8899-bf33ea5e5d5c",
+   "createdAt": "2026-12-01T20:16:44+00:00",
+   "requiredSkills": "trainee, officer, category, pran, group, location, anywhere, bangladesh, type, full, time, education",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-11",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "3fd0f279cd966dda",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-category-management-pran-group/",
+     "found_at": "2026-12-01T20:16:44+00:00"
+    }
+   ],
+   "matchScore": 79,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Management Trainee Officer, Export",
@@ -383,7 +467,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 79,
@@ -426,7 +510,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-territory-officer-territory-officer-aci/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:51+00:00"
     }
    ],
    "matchScore": 75,
@@ -441,58 +525,6 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Software Engineer, Payments",
-   "company": "Airbnb",
-   "description": "Headquarters: Remote, USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join:\nThe AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We are expanding insurance products across global markets and building the experimentation capabilities that help us understand and increase the share of Hosts and guests who are covered. You will join a fast-growing team with greenfield opportunities and a multi-year platform roadmap.\nThe Difference You Will Make:\nContribute to backend services and APIs for policy, coverage, enrollment and regional rules that scale to new markets.\nTranslate product and regulatory requirements into clean, well-tested code and configurable platform behavior.\nImplement experimentation hooks, logging and metrics so Product and Data Science can test offers and measure attach rate with confidence.\nPartner with Product, Design, Data Science, Legal and other engineering teams to deliver high-impact work.\nUse data to find gaps in conversion and reliability, and drive fixes and improvements.\nParticipate in code reviews, technical design discussions and operational improvements across the team.\nA Typical Day:\nDesign, build and operate distributed backend services in a service-oriented architecture, with reliable monitoring, logging and alerting.\nWrite and review code and technical designs, and apply sound engineering judgment within your scope.\nBuild data pipelines and events that support analytics and experiments.\nCollaborate with infrastructure, security and privacy teams to meet high standards for data protection across regions.\nTake part in on-call rotations and help improve system reliability.\nYour Expertise:\n3+ years of professional software engineering experience, with a focus on backend services.\nProficiency in at least one backend language such as Java, Kotlin, Python or Go.\nExperience building and operating services and APIs, with working knowledge of relational databases and SQL.\nBachelor's and/or Master's degree, preferably in Computer Science, or equivalent experience.\nPreferred Qualifications\nExperience with distributed systems and service-oriented architecture in a production environment.\nFamiliarity with A/B testing or experimentation systems, and comfort using data to inform product decisions.\nExperience in insurance, payments, fintech or other regulated domains.\nExperience with multi-region or configurable, rules-driven platforms.\nAbility to work through ambiguity and collaborate deeply with cross-functional teams.\nStrong communication skills, able to explain technical topics to technical and non-technical audiences.\nYour Location:\nThis position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.\nOur Commitment To Inclusion & Belonging:\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: reasonableaccommodations@airbnb.com . Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\nEqual Employment Opportunity :\nAirbnb values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, gender expression, sexual orientation, or any other legally protected characteristic.\nHow We'll Take Care of You:\nOur job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.\nPay Range\n$162,000 — $186,000 USD\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
-   "status": "Awaiting Review",
-   "id": "0b6b324f-ad29-465a-81ae-6eb2ea82f4e7",
-   "createdAt": "2026-11-28T18:37:45+00:00",
-   "requiredSkills": "engineer, payments, headquarters, remote, usa, airbnb, was, born, 2007, when, two, hosts",
-   "postedAt": "2026-11-27",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "6c3cdc7a1e722d9f",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
-     "found_at": "2026-11-30T23:52:04+00:00"
-    },
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
-     "found_at": "2026-11-30T23:52:04+00:00"
-    },
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments",
-     "found_at": "2026-11-30T23:52:04+00:00"
-    }
-   ],
-   "matchScore": 75,
-   "scoreParts": {
-    "title": 100,
-    "level": 65,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Management Trainee (CBB NeXGen)",
@@ -520,7 +552,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-cbb-nexgen-community-bank/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:51+00:00"
     }
    ],
    "matchScore": 75,
@@ -562,7 +594,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-sales-market-audit-pran-group/",
-     "found_at": "2026-11-30T23:51:55+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 75,
@@ -604,7 +636,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:44+00:00"
     }
    ],
    "matchScore": 75,
@@ -646,7 +678,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:44+00:00"
     }
    ],
    "matchScore": 75,
@@ -688,7 +720,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 75,
@@ -730,7 +762,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-business-analyst-sailor/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:51+00:00"
     }
    ],
    "matchScore": 75,
@@ -773,7 +805,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 75,
@@ -815,7 +847,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-programme-shanta/",
-     "found_at": "2026-11-30T23:51:55+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 75,
@@ -828,48 +860,6 @@
    "priority": "A",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Management Trainee Officer – Merchandising",
-   "company": "Snowtex",
-   "description": "Position: Management Trainee Officer – Merchandising\nCompany: SNOWTEX Outerwear Ltd.\nJob Location: Dhamrai, Dhaka\nSalary: Starting BDT 25,000 per month\nEducation: Graduate in Textile Engineering, Mathematics, Physics, Statistics or Marketing\nDeadline: 30 November 2026\nAbout the Role\nSNOWTEX Outerwear is hiring Management Trainee Officers for its factory merchandising department.\nKey Responsibilities\nAssist the merchandising team with day-to-day merchandising work\nFollow up sample development, submission and approval\nAssist in sourcing fabrics, trims and accessories\nMonitor order status, production progress, shipment schedules and T&A plans\nRequirements\nGraduate in Textile Engineering, Mathematics, Physics, Statistics or Marketing from a reputed university\nStarting salary BDT 25,000 per month, increment after 6-month probation\nProvident fund, performance bonus, two festival bonuses and free lunch\nJob location: Dhamrai, Dhaka\nAbout Snowtex\nSNOWTEX is one of Bangladesh’s leading garment manufacturers.\nHow to Apply\nInterested candidates can apply through the send CV to recruitment@snowtex.org with subject “MTO – Merchandising Department” and graduation subject using the Apply Now button. The application deadline is 30 November 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , send CV to recruitment@snowtex.org with subject “MTO – Merchandising Department” and graduation subject\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Dhaka (Dhamrai Plant)",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/management-trainee-officer-merchandising-snowtex/",
-   "status": "Awaiting Review",
-   "id": "1c2f9515-6874-48dc-89b0-26a26cc3a96c",
-   "createdAt": "2026-11-27T11:40:20+00:00",
-   "requiredSkills": "trainee, officer, merchandising, snowtex, outerwear, location, dhamrai, dhaka, salary, starting, bdt, 000",
-   "postedAt": "2026-11-27",
-   "deadline": "2026-11-30",
-   "salaryMin": 25000,
-   "salaryMax": null,
-   "salaryText": "Tk 25,000",
-   "employmentType": "Full Time",
-   "experienceText": "Fresher",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "04d3b9081c8936de",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/management-trainee-officer-merchandising-snowtex/",
-     "found_at": "2026-11-30T23:51:52+00:00"
-    }
-   ],
-   "matchScore": 75,
-   "scoreParts": {
-    "title": 100,
-    "level": 100,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
     "Exact area not stated in the posting"
    ],
    "discoveredBy": "bdrecruit"
@@ -900,7 +890,49 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 71,
+   "scoreParts": {
+    "title": 100,
+    "level": 65,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Software Engineer, Passport & Commerce, Web",
+   "company": "Airbnb",
+   "description": "Headquarters: Remote, USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join:\nPassport & Commerce builds the trusted account and commerce foundation that lets anyone, anywhere, become part of the Airbnb community — from their first sign-up, through the profile and connections they build, to every booking, benefit, and business transaction along the way.\nWe're a newly formed org within Guest & Host that brings together identity and commerce foundations under one roof. Our mission is to move Airbnb beyond the transaction — building a world where accounts create trust, value sticks, and the benefits our community earns travel with them, and their businesses, wherever they go.\nYou'll work closely with Payments and Wallet engineering, Identity & Privacy, Profile & Community, and Guest & Host product, design, and data science partners as we stand up this team's roadmap and technical foundations.\nThe Difference You Will Make:\nAs a Software Engineer on the Web team within Passport & Commerce, you will build the web experiences that bring various account features to life for millions of guests and hosts. You'll own well-scoped features from technical design through launch, working closely with your backend, iOS, Android, and design counterparts.\nSuccess in this role looks like shipping reliable, performant, and polished web experiences that keep parity with our iOS and Android surfaces, growing your ownership over time as the web presence for this team expands, and becoming a dependable contributor the team can count on to deliver.\nA Typical Day:\nDesign and build web features using modern, component-driven React and TypeScript\nPartner with product and design to turn new concepts into polished, accessible web experiences\nCollaborate with backend, iOS, and Android engineers to keep feature behavior and data consistent across platforms\nWrite clean, well-tested, maintainable code, and actively participate in code and design reviews\nLearn from and collaborate with senior engineers on the team, and contribute to shared web patterns and best practices as the team scales\nTroubleshoot and resolve bugs, performance, and reliability issues affecting the web app\nYour Expertise:\n3+ years of professional front-end/web engineering experience, including shipping features in a large-scale, production consumer web application\nProficiency in TypeScript and React (or a comparable modern framework), including component-driven architecture, state management, and data-fetching patterns (e.g., GraphQL)\nExperience working with backend and other platform (iOS and Android) engineers to integrate APIs and keep cross-platform experiences consistent\nA track record of delivering features from technical design through launch and iteration, with growing scope and independence\nStrong communication and collaboration skills, and a habit of seeking and acting on feedback\nComfort operating with some ambiguity, including on a newly formed team establishing new surfaces for the first time\nSolid understanding of web performance, accessibility (WCAG), responsive design, and CI/deployment practices for a large-scale consumer site\nYour Location:\nThis position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.\nOur Commitment To Inclusion & Belonging:\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: reasonableaccommodations@airbnb.com . Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\nEqual Employment Opportunity :\nAirbnb values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, gender expression, sexual orientation, or any other legally protected characteristic.\nHow We'll Take Care of You:\nOur job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.\nPay Range\n$162,000 — $186,000 USD\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+   "status": "Awaiting Review",
+   "id": "a1ad536b-12fd-4601-b5f7-a8429629e0b1",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "engineer, passport, commerce, headquarters, remote, usa, airbnb, was, born, 2007, when, two",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "b236db7ca542b18a",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 71,
@@ -942,7 +974,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 71,
@@ -984,7 +1016,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
-     "found_at": "2026-11-30T23:52:00+00:00"
+     "found_at": "2026-12-01T20:16:52+00:00"
     }
    ],
    "matchScore": 71,
@@ -1026,7 +1058,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 71,
@@ -1068,7 +1100,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:57+00:00"
     }
    ],
    "matchScore": 66,
@@ -1110,7 +1142,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 66,
@@ -1152,7 +1184,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sales-marketing-front-office-support-service-epyllion-group/",
-     "found_at": "2026-11-30T23:51:55+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 62,
@@ -1165,6 +1197,49 @@
    "priority": "B",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "MIS Officer, Card & Retail Recovery (JO to Officer)",
+   "company": "Premier Bank",
+   "description": "Position: MIS Officer, Card & Retail Recovery (JO to Officer)\nCompany: The Premier Bank PLC\nJob Location: Dhaka\nJob Type: Full Time\nExperience: At least 3 years in reporting, data analysis or regulatory reporting\nEducation: Bachelor’s degree from a reputed university with no third division/class\nAge: 25 to 35 years\nDeadline: 15 December 2026\nAbout the Role\nThe Premier Bank PLC is hiring an MIS Officer for Card & Retail Recovery.\nKey Responsibilities\nPrepare daily, weekly and monthly MIS reports on Card and Retail Recovery, including overdue accounts and collection performance\nMaintain databases, tracking sheets and dashboards with accurate account information\nAnalyze recovery performance and highlight findings to management\nMonitor collection teams and agencies against targets\nMaintain confidentiality of customer information and comply with Bank policies\nRequirements\nBachelor’s degree in any reputed university with no third division/class (BSc in CSE or BBA listed on bdjobs)\nMinimum 3 years of experience in reporting, data analysis or regulatory reporting, preferably in a bank or financial institution\nExperience in Card Business, Retail Banking or Collection & Recovery preferred\nFamiliarity with core banking platforms such as T24, Finacle, Oracle or FLEXCUBE\nAge 25 to 35 years\nAbout Premier Bank\nThe Premier Bank PLC is a private commercial bank with 136 branches and 67 sub-branches across Bangladesh.\nHow to Apply\nInterested candidates can apply through the apply through The Premier Bank PLC Career Portal using the Apply Now button. The application deadline is 15 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: recruitment.thepremierbankplc.com , apply through The Premier Bank PLC Career Portal\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "MIS",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/mis-officer-card-retail-recovery-jo-to-officer-premier-bank/",
+   "status": "Awaiting Review",
+   "id": "fee122c6-4ff4-42ac-815c-44b1a3f3c322",
+   "createdAt": "2026-12-01T20:16:44+00:00",
+   "requiredSkills": "mis, officer, card, retail, recovery, premier, bank, plc, location, dhaka, type, full",
+   "postedAt": "2026-12-01",
+   "deadline": "2026-12-15",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "3 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "9cedb401272928ed",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/mis-officer-card-retail-recovery-jo-to-officer-premier-bank/",
+     "found_at": "2026-12-01T20:16:44+00:00"
+    }
+   ],
+   "matchScore": 62,
+   "scoreParts": {
+    "title": 100,
+    "level": 30,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -1194,7 +1269,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 71,
@@ -1236,7 +1311,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 69,
@@ -1279,7 +1354,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 69,
@@ -1287,6 +1362,97 @@
     "title": 100,
     "level": 10,
     "skills": 67,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Engineer, Payments (AirCover Insurance Platform)",
+   "company": "Airbnb",
+   "description": "Headquarters: Remote - USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join\nThe AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We make it possible to launch and operate insurance products across global markets, and to learn quickly what increases the number of Hosts and guests who are protected. The team works with engineering, product, data science and legal partners across Airbnb's hubs.\nWhat kind of Software Engineer are we looking for?\nAs a Staff Engineer on the AirCover Insurance Platform, you will lead the design and evolution of the core subsystems that manage policies, coverage, enrollment and regional rules, and the experimentation capabilities that drive attach rate. At the staff level, you establish the technical vision, then deliver a solution that is flexible, always available, auditable and able to scale with the needs of the business.\nThe Difference You Will Make\nDesign the future-state architecture that lets us expand AirCover to new regions and products without rebuilding for each market, balancing short-term launch needs against long-term technical quality.\nLead the design of an experimentation framework for insurance offers, pricing and placement, with trustworthy measurement of attach rate and downstream outcomes.\nLead engineers inside and outside your team in building these solutions, and be the technical lead and owner of significant scope through ambiguity.\nEngage early with product managers, designers, data scientists and legal partners to shape requirements and steer teams toward the most efficient path to our goals.\nRaise the bar for technical quality from design, through code review, to production operations.\nMentor engineers, and be a player/coach who helps build the team and drives collaboration across multiple teams.\nApply emerging technology, including LLMs, where it improves automation and the experience for Hosts and guests.\nA Typical Day\nWrite and review designs and code for high-availability, distributed backend services.\nMake architectural trade-offs and scale services in a regulated, multi-region environment with strong audit, privacy and data-integrity needs.\nAnalyze data to find gaps in conversion and coverage, and turn insights into product and platform changes.\nPartner with Product, Data Science, Data Engineering, Legal and platform teams to drive engineering decisions and influence outcomes.\nPresent technical and product deep dives to stakeholders and leadership.\nYour Expertise\n9+ years of relevant software development experience in a fast-paced tech environment (or 7+ with an advanced degree).\nExpertise in backend systems in large-scale, service-oriented architectures, with real-world experience in at least one of Java, Kotlin, Python, Go or similar.\nExperience designing multi-region or multi-tenant platforms with configurable, rules-driven behavior.\nExperience with A/B testing and experimentation systems, and with using data to improve conversion or attach rates.\nProficiency designing and operating high-performance systems with reliable monitoring and logging, and working knowledge of relational databases and SQL.\nGood judgment in balancing short-term business needs with long-term technical quality.\nExperience in insurance, payments, fintech or other regulated domains is a plus.\nHands-on technical leadership across multiple teams, with excellent communication skills for technical and non-technical audiences.\nBachelor's degree or equivalent practical experience.\nOur Commitment To Inclusion & Belonging\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\nHow We'll Take Care of You:\nOur job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.\nPay Range\n$212,000 — $265,000 USD\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
+   "status": "Awaiting Review",
+   "id": "b9f9a141-c573-4b00-af95-c008300bebb6",
+   "createdAt": "2026-11-27T11:40:41+00:00",
+   "requiredSkills": "staff, engineer, payments, aircover, insurance, platform, headquarters, remote, usa, airbnb, was, born",
+   "postedAt": "2026-11-27",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "1a5c9c0ccc774a50",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    },
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 65,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 50,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior Software Engineer, Interoperability",
+   "company": "Clover Health",
+   "description": "Headquarters: Remote - USA\nClover is reinventing health insurance by working to keep people healthier.\nWe value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only strong in their own aptitudes but care deeply about supporting each other's growth.\nWe are looking for senior software engineers that want to solve many different kinds of problems. You will work with other engineers, data scientists, and healthcare professionals and build tools to improve the health of real people.\nAs a Senior Software Engineer, you will:\nBe responsible for simplifying the complexities of healthcare by building systems that multiply human efforts.\nBuild and maintain production software that implements healthcare interoperability standards such as FHIR and HL7:\nDevelop and test the APIs, services, and data pipelines that work with FHIR resources and HL7 messages.\nTranslate standards and implementation guides into code, data models, validation logic, and automated tests.\nPreserve clinical meaning and data quality as information moves between systems.\nMaster new tools and technologies to solve problems and move our goals forward.\nHelp the team define and maintain development practices that let us iterate quickly while maintaining quality — including writing tests and documenting key implementations.\nWork with Product Managers and operational staff to develop new features.\nYou should get in touch if:\nYou have hands-on experience building production software with FHIR and HL7.\nYou have been a Software Engineer for 5+ years and have experience in Python, Javascript, or Go.\nYou have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database systems.\nYou are comfortable working as a data engineer cleaning, normalizing, and improving data quality.\nYou can create and call Restful APIs, experience with gRPC is a plus.\nYou have experience working with cloud services such as GCP or AWS\nYou will love this job if:\nYou are excited by big, complicated problems and try to solve them with pragmatic, well-engineered solutions. You have a natural curiosity that drives you to find out how things work and if they can work better.\nYou enjoy working in a fluid, collaborative environment, defining and owning priorities that add to our larger goals. You can bring clarity to ambiguity while remaining open-minded to new information that might change your mind.\nYou are not hesitant to jump in to help fix things that are broken and you feel great responsibility to make sustainable systems. You are happy to fill in the gaps to reach a goal where necessary, even if it does not always fit your job description.\nYou have a genuine interest in what good technology can do to help people and have a positive attitude about tackling hard problems in an important industry.\nBenefits Overview :\nFinancial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.\nPhysical Well-Being : We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.\nMental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.\nProfessional Development : We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.\nAdditional Perks:\nReimbursement for office setup expenses\nFlexibility to work from home, enabling collaboration with global teams\nPaid parental leave for all new parents\nAnd much more!\nAbout Counterpart Health: In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.\nYears later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.\nWith an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.\nCounterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.\nFinal pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.\nA reasonable estimate of the base salary range for this role is:\n$169,200 — $220,000 USD\nTo apply: https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
+   "status": "Awaiting Review",
+   "id": "7b7ff2eb-c388-4d76-a725-0dee6daf12e3",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "senior, engineer, interoperability, headquarters, remote, usa, clover, reinventing, health, insurance, working, keep",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "bba5fd9a04b37317",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 65,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 50,
     "preference": 100
    },
    "priority": "C",
@@ -1322,7 +1488,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-software-engineer",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 65,
@@ -1365,17 +1531,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc-latam",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 65,
@@ -1418,7 +1584,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-i-costing-budgeting-mis-factory-mj-group/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 64,
@@ -1461,7 +1627,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-operations-mouchak-factory-marico-bangladesh/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 64,
@@ -1477,49 +1643,6 @@
     "Gazipur is about 26.4 km out, past your 10 km limit"
    ],
    "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Senior Software Engineer, Partner Integrations",
-   "company": "Airbnb",
-   "description": "Headquarters: Remote, USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join:\nThe Partner Integration team is responsible for integrating new business partners and functionality into Airbnb’s product. We work to improve both the supply and demand side of Airbnb’s Stays, Experiences and Services businesses through thoughtfully designed product experiences for Guest and Hosts.\nWe recently launched exciting new features such as grocery delivery and airport transfers, as well as integrations with smart lock providers, rewards programs and more. We are looking to rapidly expand our offerings.\nYou will be working closely with a strong, fast-moving team integrating new product functionality into the Guest experience of Airbnb’s core product. This role also interacts with a large cross-functional team of partners across product and design, business and partnerships, customer support and more\nThe Difference You Will Make:\nAs an Engineer on the Partner Integrations team, you will:\nContribute directly to company growth in new areas as we explore partnerships outside of Airbnb.\nLead projects end-to-end – from working with partners directly, to clicking that launch button.\nIdentify patterns that allow us to scale new partnerships quickly in the future.\nHave attention to detail about the user experience.\nA Typical Day:\nDesign, write and test new APIs and integrations with partners.\nWrite documents to propose, align and document changes to the system.\nDebug external integrations and join the team on-call rotation.\nCollaborate with cross-functional partners such as Product, Program, Design and Engineers, and directly with external partners.\nProvide input in team roadmap and technical direction.\nBuild large scale backend solutions that are efficient, reliable, performant and scalable.\nYour Expertise:\n6+ years of experience\nExperience designing scalable and resilient large-scale service-oriented architectures\nExperience leading projects\nPrevious experience working with third party API’s is a plus.\nPrevious experience with authentication or secure signing mechanisms is a plus.\nPassionate about reliability, efficiency, availability, and system quality.\nGood judgment in making and communicating tradeoffs to balance short-term business needs with long-term technical quality.\nHigh sense of user empathy and the ability to identify and solve for user needs and friction.\nEnd-to-end mentality that transcends team boundaries and helps find globally optimal solutions.\nExcellent communication skills and the ability to work well within a team and with teams across the engineering organization.\nYour Location:\nThis position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.\nOur Commitment To Inclusion & Belonging:\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: reasonableaccommodations@airbnb.com . Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\nEqual Employment Opportunity :\nAirbnb values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, gender expression, sexual orientation, or any other legally protected characteristic.\nHow We'll Take Care of You:\nOur job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.\nPay Range\n$190,000 — $220,000 USD\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-partner-integrations",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-partner-integrations",
-   "status": "Awaiting Review",
-   "id": "3f41d138-7c05-46a7-8e20-be4146006f1e",
-   "createdAt": "2026-11-24T20:57:42+00:00",
-   "requiredSkills": "senior, engineer, partner, integrations, headquarters, remote, usa, airbnb, was, born, 2007, when",
-   "postedAt": "2026-11-24",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "ce820fc03f64c13a",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-partner-integrations",
-     "found_at": "2026-11-30T23:52:04+00:00"
-    }
-   ],
-   "matchScore": 61,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Staff Software Engineer, Cloud Infrastructure",
@@ -1547,7 +1670,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 61,
@@ -1561,6 +1684,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior Software Engineer, Agentic AI",
+   "company": "Clover Health",
+   "description": "Headquarters: Remote - USA\nClover is reinventing health insurance by working to keep people healthier.\nWe value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth.\nWe are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience.\nAs a Senior Software Engineer, you will:\nSimplify the complexities of healthcare by building systems that multiply human efforts.\nBuild and maintain customer-facing agentic AI software, with ownership from data ingestion through to the user interface.\nDevelop retrieval-augmented generation, or RAG, pipelines for ingestion, ETL, storage, indexing, retrieval, and context assembly.\nBuild agent workflows that call tools and use application services, with clear permissions, execution limits, and human review where needed.\nChoose models, storage, retrieval, and orchestration patterns based on product needs and measured results.\nProtect PHI and tenant boundaries across data, prompts, retrieval, tools, and outputs in a HIPAA-regulated environment.\nUse customer feedback and failure analysis to improve answers and tool execution.\nMeasure and improve quality, reliability, latency, and cost.\nMaster new tools and technologies to solve concrete user problems while keeping the system simple enough for the team to maintain and operate.\nHelp the team define development practices that support fast iteration and quality, including tests and documentation of key implementations.\nWork with Product Managers and operational staff to choose useful workflows, define success, and deliver features to customers.\nYou should get in touch if:\nYou have personally owned a production agentic system used by external customers. You can explain your contribution across ingestion, ETL, storage, retrieval, the tool-calling loop, inference, and UI integration.\nYou have used evaluations to improve a live system. Can explain the test data, failure categories, release criteria, and limits of automated or LLM-as-judge scoring.\nYou bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript or JavaScript experience are useful, as is comparable experience in another production language.\nYou have experience with SQL, APIs, data pipelines, and cloud services such as GCP or AWS.\nYou have handled practical LLM limitations, such as context-window limits, unsupported answers, retrieval failures, and incorrect tool calls.\nExperience with healthcare or another regulated industry is a plus. Experience with tools such as LangGraph, Langfuse, pgvector, or OpenSearch is useful, but we care more about your engineering decisions and production results than a particular framework. Using AI coding assistants, building demos, or shipping internal tools alone does not meet the production AI experience required for this role.\nYou will love this job if:\nYou are curious about how systems work and use pragmatic engineering to solve complicated problems. You test whether an AI approach improves the workflow and use simpler software when it is the better choice.\nYou enjoy a collaborative environment where you help define priorities and own delivery. You bring clarity to ambiguity and change your view when new evidence calls for it.\nYou take responsibility for what reaches customers. You investigate broken behavior, fix the cause, and improve the tests and evaluations that should catch it.\nYou care about what good technology can do for people and want to work with healthcare professionals on tools they can trust.\nBenefits Overview :\nFinancial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.\nPhysical Well-Being : We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.\nMental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.\nProfessional Development : We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.\nAdditional Perks:\nReimbursement for office setup expenses\nFlexibility to work from home, enabling collaboration with global teams\nPaid parental leave for all new parents\nAnd much more!\nAbout Counterpart Health: In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.\nYears later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.\nWith an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.\nCounterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.\n#LI-REMOTE\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.\nFinal pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.\nA reasonable estimate of the base salary range for this role is:\n$169,200 — $220,000 USD\nTo apply: https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
+   "status": "Awaiting Review",
+   "id": "e845009f-bc9a-4c1a-bcdc-6796f516c53b",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "senior, engineer, agentic, headquarters, remote, usa, clover, reinventing, health, insurance, working, keep",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "76a28c03efb788b0",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 61,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
   },
@@ -1590,17 +1756,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 61,
@@ -1643,7 +1809,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 61,
@@ -1686,7 +1852,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1729,7 +1895,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1743,6 +1909,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Principal)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Engineer, Identity Platform",
+   "company": "Maven Clinic",
+   "description": "Headquarters: New York, NY; Remote, US (Hub cities)\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nAbout the Role\nAs a staff level software engineer at Maven Clinic, you will be responsible for driving the technical vision and roadmap for our Identity Platform. You will lead the design, development, and maintenance of highly scalable, performant, and reliable authentication and authorization systems that secure access across Maven's growing product and platform ecosystem. You will work closely with cross-functional teams to ensure the delivery of high-quality identity solutions that meet the needs of our customers and adhere to Maven's quality and security standards.\nAs a Staff Software Engineer at Maven, you will:\nLead the design, development, and maintenance of highly scalable, performant, and reliable authentication and authorization systems, including login flows, session management, token issuance, and access control.\nPropose, design, develop and implement cloud-based identity solutions that ensure the agility, flexibility, and scalability of our auth infrastructure including SSO, MFA, and federated identity integrations.\nOwn and evolve Maven's auth platform, setting standards for how authentication and authorization are implemented consistently across services and client applications.\nDrive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles for security-sensitive systems.\nCollaborate with and lead cross-functional teams — including product, security, and compliance — to drive the development of new auth features and ensure they meet the needs of our customers and adhere to Maven's quality standards.\nMentor and guide mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.\nIdentify and evaluate emerging technologies, tools, and trends in identity and access management that can drive innovation and improve the efficiency and effectiveness of our engineering processes.\nWe're looking for you to bring:\nBachelor's or Master's degree in Computer Science or related field, or equivalent experience.\nMinimum of 8 years of experience in backend development, with a proven track record of building highly scalable, performant, and reliable systems — including at least 3 years focused on authentication, authorization, or identity management.\nDeep expertise in modern auth protocols and standards: OAuth 2.0, OpenID Connect (OIDC), SAML, JWT, and MFA/passwordless flows.\nExperience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.\nStrong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.\nExperience building distributed systems with microservices and relational and NoSQL databases, with a strong understanding of secure data handling for PII and credentials.\nFamiliarity with security and compliance requirements relevant to identity systems (SOC 2, HIPAA, or similar) is a plus.\nExperience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.\nStrong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.\nExcellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.\nThe base salary range for this role is $230,000 - $270,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+   "status": "Awaiting Review",
+   "id": "8421635d-b841-44ea-b953-6a38f2fdd56b",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "staff, engineer, identity, platform, headquarters, new, york, remote, hub, cities, maven, clinic",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "be7e876ee28ec3d3",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 61,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -1772,7 +1981,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 61,
@@ -1815,7 +2024,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-     "found_at": "2026-11-30T23:52:00+00:00"
+     "found_at": "2026-12-01T20:16:52+00:00"
     }
    ],
    "matchScore": 61,
@@ -1858,7 +2067,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe",
-     "found_at": "2026-11-30T23:52:20+00:00"
+     "found_at": "2026-12-01T20:17:13+00:00"
     }
    ],
    "matchScore": 61,
@@ -1901,7 +2110,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics",
-     "found_at": "2026-11-30T23:52:20+00:00"
+     "found_at": "2026-12-01T20:17:13+00:00"
     }
    ],
    "matchScore": 61,
@@ -1944,7 +2153,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-digital-marketing-consumer-engagement-aarong-dairy-brac-enterprises/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:45+00:00"
     }
    ],
    "matchScore": 58,
@@ -1987,50 +2196,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
-     "found_at": "2026-11-30T23:52:04+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Senior Software Engineer Guest & Host",
-   "company": "Airbnb",
-   "description": "Headquarters: Remote, USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join:\nAirbnb’s mission is to create a world where anyone can belong anywhere. Essential to this mission is the ability to have authentic conversations with members of a global community. The Messaging Foundations team builds the platform that powers these conversations. As a Senior Software Engineer on the team, you will build innovative products, architect scalable solutions, collaborate across organizations, and help shape our roadmap - ensuring that our global community of guests and hosts can communicate seamlessly, wherever they are.\nThe Difference You Will Make:\nYou will build and operate the reliable, performant, and scalable infrastructure that powers all messaging experiences across Airbnb. You will build a platform that enables product teams across Airbnb to innovate new conversational experiences faster. You will support and deliver AI-powered features as part of the messaging intelligence platform, driving improvements in trip quality and reducing host effort through contextual assistance.\nA Typical Day:\nLead multiple projects that improve the messaging experience\nMentor, guide, advocate and support the career growth of individual contributors\nWrite and review technical designs that solve large, open-ended foundational technical problems without clearly-known solutions\nCollaborate with other engineers and cross-functional partners across Messaging and other organizations across the company to align on long-term technical solutions\nBuild knowledge of leading edge practices and trends\nDrive key technical deliverables for the larger Communications organization\nYour Expertise:\n5+ years of relevant engineering hands-on work experience\nBachelor’s, Master’s or PhD in CS or related field\nExceptional architecture abilities and experience with architectural patterns of large, high-scale applications\nShipped several large scale projects with multiple dependencies across teams\nHas technical leadership and strong communication skills with ability to lead other experienced engineers\nYour Location:\nThis position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.\nOur Commitment To Inclusion & Belonging:\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: reasonableaccommodations@airbnb.com. Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
-   "status": "Awaiting Review",
-   "id": "5797c18e-cc2a-4e35-a7de-2185bd6194a6",
-   "createdAt": "2026-11-24T13:11:11+00:00",
-   "requiredSkills": "senior, engineer, guest, headquarters, remote, usa, airbnb, was, born, 2007, when, two",
-   "postedAt": "2026-11-24",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "b7607de46881a251",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 57,
@@ -2073,7 +2239,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 57,
@@ -2090,92 +2256,6 @@
     "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
-  },
-  {
-   "title": "Officer – MIS, CPV-Retail IRM",
-   "company": "Al-Arafah Islami Bank",
-   "description": "Position: Officer-MIS, CPV-Retail IRM (EO-PO)\nCompany: Al-Arafah Islami Bank PLC\nJob Location: Dhaka\nEducation: Bachelor/Honors, Masters\nExperience: At least 5 years in banking, including 3 years in a related field\nSalary: Negotiable\nDeadline: 30 November 2026\nAbout the Role\nAl-Arafah Islami Bank is hiring an Officer – MIS for its Retail Investment Risk Management unit.\nCore Responsibilities\nKeep accurate MIS for the credit card and retail investment portfolio\nCollect and validate data from branches, sales teams and risk units\nGenerate CIB reports from the Bangladesh Bank server and coordinate CPV with third-party agents\nPrepare MIS for management, the Board Risk Committee and the CRO\nRequirements\nBachelor/Honors and Masters\nAt least 5 years in banking, 3 of them in a related field\nKnowledge of retail investment and card products\nStrong Word, Excel and PowerPoint\nGood communication and presentation skills\nAbout Al-Arafah Islami Bank\nAl-Arafah Islami Bank PLC is a Shariah-based bank in Bangladesh with 226 branches and 76 sub branches.\nHow to Apply\nInterested candidates can apply through the Apply online through the bdjobs circular using the Apply Now button. The application deadline is 30 November 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , Apply online through the bdjobs circular\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "MIS",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/officer-mis-cpv-retail-irm-al-arafah-islami-bank/",
-   "status": "Awaiting Review",
-   "id": "0082cc3f-7f8d-406b-bd02-58f7ab839086",
-   "createdAt": "2026-11-21T10:32:43+00:00",
-   "requiredSkills": "officer, mis, cpv, retail, irm, arafah, islami, bank, plc, location, dhaka, education",
-   "postedAt": "2026-11-21",
-   "deadline": "2026-11-30",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "Negotiable",
-   "employmentType": "Full Time",
-   "experienceText": "5 Years",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "60b77500fd93ecc0",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/officer-mis-cpv-retail-irm-al-arafah-islami-bank/",
-     "found_at": "2026-11-30T23:51:55+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Senior Business Analyst – Manufacturing",
-   "company": "Avery Dennison",
-   "description": "Position: Senior Business Analyst – Manufacturing\nCompany: Avery Dennison\nJob Location: Gulshan, Dhaka\nEmployment Type: Full-time\nExperience: 5+ years as a Business Analyst on MES / WMS in manufacturing, warehousing or apparel\nEducation: Bachelor’s degree or higher\nDeadline: Not stated, apply early\nAbout the Role\nAvery Dennison is hiring a Senior Business Analyst for its IT Manufacturing 4.0 team in Dhaka to lead MES, APS and WMS rollouts at its apparel sites.\nKey Responsibilities\nLead apparel MES/APS/WMS solution design and site rollouts from a business process view\nTurn business objectives into requirements and functional specifications\nRun testing, defect resolution, training plans and user training\nAct as IT project coordinator for site builds: charters, schedules, resources and hand-over\nBridge site stakeholders, the MFG 4.0 team, IT and external vendors\nRequirements\nBachelor’s degree or higher\n5+ years of hands-on Business Analyst experience with MES / WMS\nWMS/MES integration with Oracle Fusion ERP or SAP S/4HANA\nIT project coordination of multi-site rollouts\nPMP, PRINCE2 or Agile/Scrum an advantage\nFluent English\nAbout Avery Dennison\nAvery Dennison (NYSE: AVY) is a global materials science and digital identification company with apparel solutions operations in Bangladesh.\nHow to Apply\nInterested candidates can apply through the Avery Dennison Careers using the Apply Now button. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nMake Your ATS-Friendly CV",
-   "category": "Business Analysis",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/senior-business-analyst-manufacturing-avery-dennison/",
-   "status": "Awaiting Review",
-   "id": "006ffdb1-29e6-4f81-a600-0cc170a68d60",
-   "createdAt": "2026-10-31T09:10:46+00:00",
-   "requiredSkills": "senior, business, analyst, manufacturing, avery, dennison, location, gulshan, dhaka, employment, type, full",
-   "postedAt": "2026-10-31",
-   "deadline": "2026-11-30",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "5 Years",
-   "area": "Gulshan",
-   "distanceKm": 3.5,
-   "fingerprint": "0e8f3faa3b4f227d",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/senior-business-analyst-manufacturing-avery-dennison/",
-     "found_at": "2026-11-30T23:51:59+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Sr Staff Software Development Engineer",
@@ -2203,22 +2283,22 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 57,
@@ -2262,12 +2342,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 57,
@@ -2310,7 +2390,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 57,
@@ -2324,6 +2404,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Principal)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Engineer - Product Security",
+   "company": "Maven Clinic",
+   "description": "Headquarters: New York, NY; Remote, US (Hub cities)\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nWhat You’ll Do\nSecurity Platform Engineering\nDesign and implement scalable infrastructure supporting HIPAA, SOC 2, and ISO 27001 compliance\nBuild and maintain systems for identity, authentication, and access management (Okta / GCP IAM / Auth0/ OPA)\nImplement observability and anomaly detection across microservices, data stores, and SaaS platforms\nEstablish Zero Trust principles and enforce least-privilege access company-wide\nDevelop compliance observability dashboards and automated evidence collection\nSecurity Automation & Tooling\nCreate self-service security tools that integrate with developer workflows (GitLab CI/CD, Terraform)\nAutomate onboarding/offboarding, access reviews, and approvals\nIntegrate software-supply-chain security (SBOM, dependency scanning)\nDevelop or adopt AI-assisted security tooling to proactively identify risks\nAutomate policy enforcement, SAST/DAST scans, and compliance verification\nApplication & Data Security\nLead threat modeling and security architecture reviews for new products and services\nPartner with product and data teams to embed secure-by-default design patterns\nEnsure encryption, access tracking, and secure data handling across PHI workflows\nContribute to incident response, post-mortems, and continual improvement of security posture\nLeadership & Collaboration\nAct as Maven’s technical authority for security engineering\nMentor peers and promote secure coding and architecture practices\nPartner cross-functionally (Engineering, Compliance, Clinical, Legal) to align on security strategy\nChampion an engineering culture of transparency, accountability, and continuous improvement\nWhat You’ll Bring\nRequired\n8+ years of software engineering experience, including 3+ in security infrastructure or application security\nProven ability to design and implement large-scale, distributed, cloud-native systems\nStrong coding proficiency in Python, TypeScript, Go and/or Rust\nDeep understanding of cloud security (GCP preferred; AWS/Azure welcome)\nExperience with Kubernetes, containers, and infrastructure-as-code (Terraform)\nFamiliarity with security testing frameworks and secure SDLC principles\nExcellent communication and documentation skills\nPreferred\nExpertise in Zero Trust architectures, authentication/authorization frameworks, and data-loss prevention\nExperience with security compliance automation (SOC 2, ISO 27001, PCI-DSS, NIST)\nBackground in data security telemetry and threat detection\nFamiliarity with AI/ML security and AI-assisted analysis tools\nExposure to supply-chain security and CI/CD pipeline hardening\nCertifications (CISSP, GCP Professional Cloud Security Engineer, OSCP) a plus\nWhat Makes You a Great Fit\nYou take a pragmatic, automation-first approach to solving security problems\nYou balance rigor with velocity, enabling teams to move quickly without compromising trust\nYou communicate clearly with both technical and non-technical stakeholders\nYou’re curious, adaptable, and eager to lead initiatives from concept to production\nYou care deeply about our mission—building safer, smarter healthcare for women and families\nThe base salary range for this role is $221,000 - $260,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
+   "status": "Awaiting Review",
+   "id": "359e8422-2a7e-44d1-8253-1aaf197fc294",
+   "createdAt": "2026-12-01T20:17:00+00:00",
+   "requiredSkills": "staff, engineer, security, headquarters, new, york, remote, hub, cities, maven, clinic, world",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "2272f1fd0a09e526",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
+     "found_at": "2026-12-01T20:17:00+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -2353,7 +2476,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 57,
@@ -2367,6 +2490,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior Data Analyst - Reconciliation",
+   "company": "Mercury",
+   "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\nMercury is building a complete finance stack for startups. We work hard to create the easiest and safest banking* experience possible to simplify entrepreneurs' and business owners' financial lives.\nUnderneath Mercury’s products is a network of banking partners, internal systems, payment rails, and funds flows that enable a powerful, streamlined customer experience. The Financial Data Reconciliation team enables the Mercury system by ensuring end-to-end tracking of transactions across partner banks and internal systems, protecting customer funds through timely, rigorous, and efficient reconciliation. The team owns the full reconciliation lifecycle — from building the data pipelines that transform and enrich transaction data, to matching and investigating exceptions, to reporting on reconciliation health across the business.\n*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.\nWe’re looking for a Senior Financial Data Reconciliation Analyst who will help operationalize, standardize, and scale reconciliation across Mercury’s banking partners and internal systems. As a senior member of the team, you’ll lead cross-functional initiatives from design through delivery and help other analysts grow. You’ll collaborate with internal and external partners to account for, reconcile, and investigate edge cases in the underlying money movements that power Mercury’s financial products.\nYou will:\nOwn the design and implementation of end-to-end reconciliations for new and existing products and funds flows, setting standards that other analysts can build against\nDevelop and maintain data transformations, enrichment logic, and matching rules that support accurate and scalable reconciliation across internal and external systems\nMonitor and investigate reconciliation exceptions, leading root-cause analysis and coordinating with Product, Engineering, Finance, and banking partners to resolve complex breaks and implement durable fixes\nBuild monitoring, alerting, and reporting that surface reconciliation risks, trends, and improvement opportunities across the team’s portfolio\nDefine reconciliation requirements and technical specifications for new products and funds flows, partnering with Product, Engineering, Data, and Finance early in the design process\nPartner with Accounting to support month-end close and audit readiness by preparing timely reconciliation analyses, summaries, and supporting documentation\nShape and execute the reconciliation control roadmap, leading cross-functional initiatives and representing the Reconciliation team’s perspective as product coverage and operational complexity grow\nMentor other analysts through hands-on coaching, helping them strengthen their technical and investigative skills\nYou have:\n6+ years of experience working with complex transactional and financial data in fintech or financial services, including areas such as reconciliation, settlement, payment operations, and accounting\nWorking knowledge of banking payment rails and card networks, such as ACH, wire transfers, RTP, FedNow, Visa, and Mastercard, with an understanding of transaction flows, clearing, settlement, returns, and exception handling\nAdvanced SQL skills and hands-on experience developing and maintaining data transformation pipelines (e.g., dbt or similar)\nStrong analytical skills, with a background investigating and resolving complex financial data discrepancies\nFamiliarity with enterprise reconciliation or matching tools (e.g., Blackline) or similar platforms\nExperience building monitoring or BI dashboards to communicate operational and financial metrics using tools such as Omni, Looker, or Tableau\nA track record of leading cross-functional initiatives and driving alignment across technical and non-technical partners\nExperience mentoring or developing other analysts, and a genuine interest in helping others grow\nExperience supporting audits, regulatory reporting, or financial-control testing\nMercury values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\n#LI-RA1\nTotal Rewards\nThe total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.\nOur salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.\nOur target new hire base salary ranges for this role are the following :\nUS employees in New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$192,300 — $235,100 USD\nUS employees outside of New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$173,100 — $211,600 USD\nCanadian employees (any location):\n$181,700 — $222,200 CAD\nTo apply: https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation",
+   "category": "Data & Reporting",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation",
+   "status": "Awaiting Review",
+   "id": "178f3068-8e97-4f6d-bad4-8948663ff7e6",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "senior, analyst, reconciliation, headquarters, san, francisco, new, york, portland, remote, within, canada",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "a52529115b95c82b",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
   },
@@ -2396,7 +2562,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:44+00:00"
     }
    ],
    "matchScore": 57,
@@ -2440,7 +2606,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-mis-runner-motors/",
-     "found_at": "2026-11-30T23:51:55+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 57,
@@ -2482,7 +2648,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 57,
@@ -2525,7 +2691,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 57,
@@ -2568,7 +2734,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-executive-assistant-manager-digital-marketing-public-relation-tecno/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:45+00:00"
     }
    ],
    "matchScore": 57,
@@ -2613,7 +2779,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data",
-     "found_at": "2026-11-30T23:52:20+00:00"
+     "found_at": "2026-12-01T20:17:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2656,7 +2822,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:44+00:00"
     }
    ],
    "matchScore": 53,
@@ -2700,7 +2866,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sr-executive-medico-marketing-aci/",
-     "found_at": "2026-11-30T23:51:55+00:00"
+     "found_at": "2026-12-01T20:16:50+00:00"
     }
    ],
    "matchScore": 53,
@@ -2744,7 +2910,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 53,
@@ -2787,7 +2953,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -2830,7 +2996,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -2873,12 +3039,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 53,
@@ -2892,6 +3058,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "Clover Health",
+   "description": "Headquarters: Remote - USA\nAt Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.\nWe are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve real-world health outcomes.\nAs a Senior Software Engineer, you will:\nSimplify the complexities of healthcare by building scalable, efficient systems that enhance human efforts.\nStay up-to-date with new tools and technologies to solve challenges and advance our goals.\nHelp define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations.\nCollaborate with Product Managers and operational teams to conceptualize and develop new features.\nYou should get in touch if:\nYou have 5+ years of experience as a Software Engineer with proficiency in Python, Ruby, Go, C, or Java.\nYou approach building and maintaining systems with maturity, rigor, and attention to scalability.\nyou are comfortable working across different technical systems and concerns.\nYou have experience building and refactoring complex (often distributed) systems.\nBenefits Overview :\nFinancial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.\nPhysical Well-Being : We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.\nMental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.\nProfessional Development : We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.\nAdditional Perks:\nReimbursement for office setup expenses\nFlexibility to work from home, enabling collaboration with global teams\nPaid parental leave for all new parents\nAnd much more!\nAbout Counterpart Health: In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.\nYears later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.\nWith an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.\nCounterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.\nFinal pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.\nA reasonable estimate of the base salary range for this role is:\n$169,200 — $220,000 USD\nTo apply: https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
+   "status": "Awaiting Review",
+   "id": "7fc81fb6-6419-4cc6-b89f-e36a8c239afa",
+   "createdAt": "2026-12-01T20:16:56+00:00",
+   "requiredSkills": "senior, engineer, headquarters, remote, usa, counterpart, health, transforming, healthcare, improving, patient, care",
+   "postedAt": "2026-12-01",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "f45fa2d02e8fcb8a",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
+     "found_at": "2026-12-01T20:16:56+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
   },
@@ -2921,7 +3130,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership",
-     "found_at": "2026-11-30T23:52:17+00:00"
+     "found_at": "2026-12-01T20:17:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -2963,7 +3172,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 53,
@@ -3006,7 +3215,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform",
-     "found_at": "2026-11-30T23:52:20+00:00"
+     "found_at": "2026-12-01T20:17:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3049,7 +3258,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering",
-     "found_at": "2026-11-30T23:52:20+00:00"
+     "found_at": "2026-12-01T20:17:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3092,7 +3301,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 53,
@@ -3135,7 +3344,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -3178,7 +3387,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-senior-executive-sales-marketing-mjl-bangladesh/",
-     "found_at": "2026-11-30T23:51:52+00:00"
+     "found_at": "2026-12-01T20:16:44+00:00"
     }
    ],
    "matchScore": 53,
@@ -3221,7 +3430,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible",
-     "found_at": "2026-11-30T23:52:08+00:00"
+     "found_at": "2026-12-01T20:17:00+00:00"
     }
    ],
    "matchScore": 53,
@@ -3263,7 +3472,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible",
-     "found_at": "2026-11-30T23:52:04+00:00"
+     "found_at": "2026-12-01T20:16:56+00:00"
     }
    ],
    "matchScore": 53,
@@ -3305,7 +3514,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace",
-     "found_at": "2026-11-30T23:52:20+00:00"
+     "found_at": "2026-12-01T20:17:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3348,7 +3557,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
-     "found_at": "2026-11-30T23:52:00+00:00"
+     "found_at": "2026-12-01T20:16:52+00:00"
     }
    ],
    "matchScore": 53,
@@ -3391,7 +3600,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-senior-officer-product-management-marketing-rahimafrooz/",
-     "found_at": "2026-11-30T23:51:59+00:00"
+     "found_at": "2026-12-01T20:16:51+00:00"
     }
    ],
    "matchScore": 39,
