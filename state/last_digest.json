@@ -30,7 +30,7 @@
   "bdrecruit": {
    "found": 24,
    "errors": [],
-   "raw": 262
+   "raw": 290
   },
   "jsonld": {
    "found": 0,
@@ -40,9 +40,9 @@
    "raw": 0
   },
   "rss": {
-   "found": 75,
+   "found": 74,
    "errors": [],
-   "raw": 1289
+   "raw": 1320
   },
   "careers": {
    "found": 0,
@@ -56,12 +56,12 @@
   }
  },
  "counts": {
-  "total": 79,
-  "new": 3,
+  "total": 80,
+  "new": 2,
   "expired": 2,
-  "duplicatesFolded": 18,
+  "duplicatesFolded": 16,
   "priorityA": 17,
-  "priorityB": 8,
+  "priorityB": 9,
   "priorityC": 54
  },
  "filters": {
@@ -73,5 +73,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-03T01:28:13+00:00"
+ "ranAt": "2026-12-03T13:04:29+00:00"
 }
