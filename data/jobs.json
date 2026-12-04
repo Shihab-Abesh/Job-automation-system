@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-03T13:04:30+00:00",
+ "generatedAt": "2026-12-04T03:49:50+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -33,7 +33,7 @@
    "bdrecruit": {
     "found": 24,
     "errors": [],
-    "raw": 290
+    "raw": 278
    },
    "jsonld": {
     "found": 0,
@@ -43,9 +43,9 @@
     "raw": 0
    },
    "rss": {
-    "found": 74,
+    "found": 75,
     "errors": [],
-    "raw": 1320
+    "raw": 1350
    },
    "careers": {
     "found": 0,
@@ -59,11 +59,11 @@
    }
   },
   "counts": {
-   "total": 80,
-   "new": 2,
+   "total": 81,
+   "new": 1,
    "expired": 2,
    "duplicatesFolded": 16,
-   "priorityA": 17,
+   "priorityA": 18,
    "priorityB": 9,
    "priorityC": 54
   },
@@ -76,7 +76,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-03T13:04:29+00:00"
+  "ranAt": "2026-12-04T03:49:49+00:00"
  },
  "jobs": [
   {
@@ -105,7 +105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
-     "found_at": "2026-12-03T13:03:44+00:00"
+     "found_at": "2026-12-04T03:49:06+00:00"
     }
    ],
    "matchScore": 87,
@@ -147,7 +147,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 83,
@@ -189,7 +189,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 83,
@@ -232,7 +232,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 83,
@@ -274,32 +274,32 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico",
-     "found_at": "2026-12-03T13:03:56+00:00"
+     "found_at": "2026-12-04T03:49:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam",
-     "found_at": "2026-12-03T13:03:56+00:00"
+     "found_at": "2026-12-04T03:49:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile",
-     "found_at": "2026-12-03T13:03:56+00:00"
+     "found_at": "2026-12-04T03:49:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil",
-     "found_at": "2026-12-03T13:03:56+00:00"
+     "found_at": "2026-12-04T03:49:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina",
-     "found_at": "2026-12-03T13:03:56+00:00"
+     "found_at": "2026-12-04T03:49:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience",
-     "found_at": "2026-12-03T13:03:56+00:00"
+     "found_at": "2026-12-04T03:49:18+00:00"
     }
    ],
    "matchScore": 83,
@@ -341,7 +341,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-square-health/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 83,
@@ -384,7 +384,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-category-management-pran-group/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 79,
@@ -426,7 +426,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 79,
@@ -442,6 +442,48 @@
     "Narayanganj is about 19.0 km out, past your 10 km limit"
    ],
    "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "QA Analyst, Console",
+   "company": "Keeper Security",
+   "description": "Headquarters: Remote, US\nKeeper Security is hiring an experienced QA Analyst to join our Console team and help ensure the quality, reliability and usability of Keeper’s enterprise Admin Console applications. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.\nKeeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help deliver secure, reliable administrative experiences to enterprise customers worldwide.\nAbout Keeper\nKeeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.\nAbout the Role\nAs a QA Analyst on the Admin Console team, you will test Keeper’s web-based administrative experiences and the backend APIs that support our enterprise solutions. You will work closely with Engineering, Product and other QA professionals to validate new features, identify defects and ensure console functionality remains secure, reliable and intuitive.\nThis role requires strong attention to detail, experience testing enterprise web applications and familiarity with modern web and API testing practices. You will help maintain comprehensive test coverage across frontend functionality, administrative workflows, access controls and backend integrations.\nResponsibilities\nTest Keeper’s web-based Admin Console applications for functionality, reliability, usability and regression issues\nValidate backend APIs that support console functionality using tools such as Postman or similar platforms\nCreate, execute and maintain test cases based on product requirements, technical specifications and user stories\nTest enterprise administrative workflows including authentication, authorization, permissions and role-based access controls\nPerform cross-browser testing to ensure consistent behavior across supported desktop browsers\nReproduce, document and track defects with clear technical detail and steps to reproduce\nMaintain test coverage and execution results using tools such as TestRail, Jira and Confluence\nCollaborate closely with developers, Product and other QA team members to identify issues and validate fixes\nParticipate in requirement reviews, release validation and regression testing activities\nIdentify gaps in test coverage and recommend improvements to QA processes and test strategy\nUse AI-assisted tools such as Claude, ChatGPT or similar platforms to support test design, defect analysis, troubleshooting and documentation\nRequirements\n3+ years of experience in software quality assurance, web application testing or a related QA role\nHands-on experience testing enterprise web applications, administrative consoles or SaaS platforms\nFamiliarity with web technologies including HTML, CSS, JavaScript and modern browser behavior\nExperience validating backend APIs using Postman or similar API testing tools\nStrong understanding of authentication, authorization, permissions and role-based access control concepts\nAbility to create clear, detailed and reproducible test cases and defect reports\nExperience with Jira, TestRail, Confluence or similar test and defect management platforms\nStrong troubleshooting and analytical skills\nStrong written and verbal communication skills and ability to collaborate across Engineering, Product and QA teams\nFamiliarity with enterprise identity technologies such as Active Directory, LDAP or similar platforms\nAbility and willingness to use AI-assisted tools effectively to improve testing, troubleshooting, analysis and documentation\nDue to this role’s involvement in GovCloud environments, qualified candidates must be a U.S. Person, defined as a U.S. citizen or lawful permanent resident\nPreferred Requirements\nExperience testing identity, cybersecurity or other security-sensitive enterprise applications\nFamiliarity with cloud environments such as AWS or Azure\nExposure to identity and access management protocols such as SAML, SCIM or SSO\nFamiliarity with virtualization or containerization tools such as Docker or VMware\nExperience with automated web or API testing tools\nBenefits\nMedical, Dental & Vision (inclusive of domestic partnerships)\nEmployer Paid Life Insurance & Employee/Spouse/Child Supplemental life\nVoluntary Short/Long Term Disability Insurance\n401K (Roth/Traditional)\nA generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)\nAbove market annual bonuses\nKeeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.\nClassification: Exempt\nKeeper Candidate Privacy Notice\nThis notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).\n1. Data We Collect\nInformation You provide:\nContact details, CV/resume, cover letter\nEmployment history, qualifications, work eligibility\nApplication responses and uploaded documents\nInformation We generate:\nInterview notes, assessments, communications\nScheduling information\nInformation From Others:\nRecruiter/referral information who submit your profile\nReferences (with your consent, before final offer)\nPublic professional profiles\nBackground verification (post offer)\nVoluntary Diversity and Equal Opportunity Information\nWe may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements\n2. How We Use Your Data\nAssess your application and suitability\nManage interviews and recruitment workflow\nConsider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)\nComply with employment law obligations\n3. Legal Basis\nLegitimate Interests (recruitment management, security and integrity of the hiring process)\nContracting steps (for progressed candidates)\nLegal and regulatory compliance obligations; explicit consent where required\n4. Who We Share Information With\nInternal:\nHR, hiring managers, interviewers*, IT support for system administration\n*Note - diversity and equal opportunity data is not shared with hiring managers.\nThird Parties:\nService providers who assist with:\nApplicant tracking, recruitment systems and assessment providers\nBackground verification vendors (post offer)\nRecruitment agencies (where applicable)\nTools to support communication, collaboration and to securely store your data\nKeeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.\n5. International Transfers\nYour data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.\n6. Security\nWe implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.\n7. Retention\nWe keep your data for 24 months from your last application activity, then delete or anonymize it.\nExceptions:\nYou opt into our talent database for further retention by providing consent (extended retention)\nYou're hired (transfers to employee records)\n8. Your Rights\nYou have the following rights and can contact us at the email below to exercise them:\nAccess, correct, or delete your data, subject to applicable law and retention requirements\nObject to or restrict processing\nWithdraw consent (where applicable)\nRequest data portability\nLodge a complaint with your data protection authority\nIf you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.\nWhen you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.\n9. Automated Decisions\nKeeper does not make hiring decisions using solely automated processing.\n10. Contact - Candidates can send privacy questions to: privacy@keepersecurity.com\nTo apply: https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
+   "category": "Software Quality Assurance",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
+   "status": "Awaiting Review",
+   "id": "c787004c-a5b2-4d1b-9313-76daaefc7d11",
+   "createdAt": "2026-12-04T03:49:14+00:00",
+   "requiredSkills": "analyst, console, headquarters, remote, keeper, security, hiring, experienced, team, help, ensure, reliability",
+   "postedAt": "2026-12-03",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "c50b149c96d765df",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
+     "found_at": "2026-12-04T03:49:14+00:00"
+    }
+   ],
+   "matchScore": 78,
+   "scoreParts": {
+    "title": 67,
+    "level": 65,
+    "skills": 100,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "rss"
   },
   {
    "title": "Trainee Territory Officer / Territory Officer",
@@ -469,7 +511,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-territory-officer-territory-officer-aci/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 75,
@@ -511,7 +553,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 75,
@@ -553,7 +595,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-cbb-nexgen-community-bank/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 75,
@@ -595,7 +637,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-sales-market-audit-pran-group/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 75,
@@ -637,7 +679,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 75,
@@ -679,7 +721,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 75,
@@ -721,7 +763,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 75,
@@ -763,7 +805,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 75,
@@ -805,7 +847,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-programme-shanta/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 75,
@@ -848,7 +890,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 71,
@@ -890,7 +932,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 71,
@@ -932,7 +974,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
-     "found_at": "2026-12-03T13:03:44+00:00"
+     "found_at": "2026-12-04T03:49:06+00:00"
     }
    ],
    "matchScore": 71,
@@ -974,7 +1016,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 71,
@@ -1016,7 +1058,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 66,
@@ -1058,7 +1100,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 66,
@@ -1100,7 +1142,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 66,
@@ -1142,7 +1184,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sales-marketing-front-office-support-service-epyllion-group/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 62,
@@ -1184,7 +1226,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mis-officer-card-retail-recovery-jo-to-officer-premier-bank/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 62,
@@ -1227,7 +1269,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 71,
@@ -1269,7 +1311,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 69,
@@ -1312,12 +1354,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 65,
@@ -1360,7 +1402,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 65,
@@ -1403,7 +1445,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 65,
@@ -1446,17 +1488,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc-latam",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 65,
@@ -1499,7 +1541,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-i-costing-budgeting-mis-factory-mj-group/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 64,
@@ -1542,7 +1584,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-operations-mouchak-factory-marico-bangladesh/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 64,
@@ -1585,7 +1627,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1628,7 +1670,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1671,17 +1713,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 61,
@@ -1724,7 +1766,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 61,
@@ -1767,7 +1809,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 61,
@@ -1810,7 +1852,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 61,
@@ -1853,7 +1895,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1896,7 +1938,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 61,
@@ -1939,7 +1981,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe",
-     "found_at": "2026-12-03T13:04:05+00:00"
+     "found_at": "2026-12-04T03:49:26+00:00"
     }
    ],
    "matchScore": 61,
@@ -1982,7 +2024,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics",
-     "found_at": "2026-12-03T13:04:05+00:00"
+     "found_at": "2026-12-04T03:49:26+00:00"
     }
    ],
    "matchScore": 61,
@@ -2025,7 +2067,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-digital-marketing-consumer-engagement-aarong-dairy-brac-enterprises/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 58,
@@ -2068,7 +2110,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 57,
@@ -2111,7 +2153,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 57,
@@ -2155,17 +2197,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 57,
@@ -2209,12 +2251,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 57,
@@ -2257,7 +2299,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 57,
@@ -2300,7 +2342,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 57,
@@ -2343,7 +2385,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 57,
@@ -2386,7 +2428,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 57,
@@ -2429,7 +2471,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 57,
@@ -2472,7 +2514,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 57,
@@ -2516,7 +2558,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-mis-runner-motors/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 57,
@@ -2558,7 +2600,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 57,
@@ -2601,7 +2643,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 57,
@@ -2644,7 +2686,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-executive-assistant-manager-digital-marketing-public-relation-tecno/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 57,
@@ -2689,7 +2731,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data",
-     "found_at": "2026-12-03T13:04:05+00:00"
+     "found_at": "2026-12-04T03:49:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -2732,7 +2774,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 53,
@@ -2776,7 +2818,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sr-executive-medico-marketing-aci/",
-     "found_at": "2026-12-03T13:03:41+00:00"
+     "found_at": "2026-12-04T03:49:00+00:00"
     }
    ],
    "matchScore": 53,
@@ -2820,7 +2862,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -2863,7 +2905,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -2906,7 +2948,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 53,
@@ -2949,7 +2991,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 53,
@@ -2992,12 +3034,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 53,
@@ -3040,7 +3082,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -3083,7 +3125,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership",
-     "found_at": "2026-12-03T13:04:01+00:00"
+     "found_at": "2026-12-04T03:49:23+00:00"
     }
    ],
    "matchScore": 53,
@@ -3125,7 +3167,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 53,
@@ -3168,7 +3210,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform",
-     "found_at": "2026-12-03T13:04:05+00:00"
+     "found_at": "2026-12-04T03:49:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -3211,7 +3253,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering",
-     "found_at": "2026-12-03T13:04:05+00:00"
+     "found_at": "2026-12-04T03:49:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -3254,7 +3296,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 53,
@@ -3297,7 +3339,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 53,
@@ -3340,7 +3382,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-senior-executive-sales-marketing-mjl-bangladesh/",
-     "found_at": "2026-12-03T13:03:29+00:00"
+     "found_at": "2026-12-04T03:48:56+00:00"
     }
    ],
    "matchScore": 53,
@@ -3383,7 +3425,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 53,
@@ -3425,7 +3467,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible",
-     "found_at": "2026-12-03T13:03:52+00:00"
+     "found_at": "2026-12-04T03:49:14+00:00"
     }
    ],
    "matchScore": 53,
@@ -3467,7 +3509,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible",
-     "found_at": "2026-12-03T13:03:49+00:00"
+     "found_at": "2026-12-04T03:49:11+00:00"
     }
    ],
    "matchScore": 53,
@@ -3509,7 +3551,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace",
-     "found_at": "2026-12-03T13:04:05+00:00"
+     "found_at": "2026-12-04T03:49:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -3552,7 +3594,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-senior-officer-product-management-marketing-rahimafrooz/",
-     "found_at": "2026-12-03T13:03:43+00:00"
+     "found_at": "2026-12-04T03:49:05+00:00"
     }
    ],
    "matchScore": 39,
