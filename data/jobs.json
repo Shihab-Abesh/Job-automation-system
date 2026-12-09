@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-08T22:11:22+00:00",
+ "generatedAt": "2026-12-09T15:51:47+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 21,
+    "found": 19,
     "errors": [],
     "raw": 300
    },
@@ -45,7 +45,7 @@
    "rss": {
     "found": 88,
     "errors": [],
-    "raw": 1642
+    "raw": 1630
    },
    "careers": {
     "found": 0,
@@ -59,11 +59,11 @@
    }
   },
   "counts": {
-   "total": 87,
-   "new": 1,
+   "total": 86,
+   "new": 2,
    "expired": 1,
-   "duplicatesFolded": 21,
-   "priorityA": 14,
+   "duplicatesFolded": 20,
+   "priorityA": 13,
    "priorityB": 9,
    "priorityC": 64
   },
@@ -76,7 +76,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-08T22:11:22+00:00"
+  "ranAt": "2026-12-09T15:51:47+00:00"
  },
  "jobs": [
   {
@@ -105,7 +105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:40+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 87,
@@ -147,7 +147,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 83,
@@ -189,7 +189,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 83,
@@ -232,7 +232,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 83,
@@ -274,62 +274,62 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-08T22:10:53+00:00"
+     "found_at": "2026-12-09T15:51:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-08T22:10:53+00:00"
+     "found_at": "2026-12-09T15:51:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-08T22:10:53+00:00"
+     "found_at": "2026-12-09T15:51:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-08T22:10:53+00:00"
+     "found_at": "2026-12-09T15:51:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-08T22:10:53+00:00"
+     "found_at": "2026-12-09T15:51:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-08T22:10:53+00:00"
+     "found_at": "2026-12-09T15:51:17+00:00"
     }
    ],
    "matchScore": 83,
@@ -371,7 +371,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-category-management-pran-group/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 79,
@@ -384,49 +384,6 @@
    "priority": "A",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Management Trainee Officer, Export",
-   "company": "RFL Group",
-   "description": "Position: Management Trainee Officer – Export (10 vacancies)\nCompany: RFL Group (PRAN-RFL Group)\nJob Location: RFL Industrial Park, Gazipur, Narayanganj and Habiganj\nEducation: MBA in Marketing, International Business, Finance, Management, SCM, MIS or relevant; M.Sc. or B.Sc. in Engineering, Statistics or Social Science also encouraged\nAge: At least 22 years\nHow to Apply: Online through the circular on bdjobs.com\nDeadline: 14 December 2026\nAbout the Role\nPRAN-RFL Group is hiring 10 Management Trainee Officers for its export business, a gateway into international trade at one of Bangladesh’s largest groups.\nCore Responsibilities\nCoordinate end-to-end export orders for accurate, timely shipment\nResearch export opportunities and global trade trends\nCommunicate with international clients on orders, delivery and issues\nWork with production, procurement and warehousing on export planning\nRequirements\nMBA in Marketing, International Business, Finance, Management, SCM, MIS or relevant\nM.Sc. / B.Sc. in Engineering, Statistics or Social Science with strong communication also encouraged\nAge at least 22\nBenefits\nMarket standard salary, reviewed after 6 months’ probation\nAccommodation at factory locations; mobile bill, tour allowance, provident fund\nTwo festival bonuses, yearly salary review, leave encashment\nAbout RFL Group\nRFL Group, part of PRAN-RFL, is one of Bangladesh’s largest and most diversified manufacturing conglomerates.\nHow to Apply\nInterested candidates can apply through the RFL Group (PRAN-RFL)’s circular on bdjobs.com (apply online there) using the Apply Now button. The application deadline is 14 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , RFL Group (PRAN-RFL)’s circular on bdjobs.com (apply online there)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Anywhere in Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-   "status": "Awaiting Review",
-   "id": "d2a9a464-dd88-4160-bb6f-67d4f36f2639",
-   "createdAt": "2026-11-15T10:16:30+00:00",
-   "requiredSkills": "trainee, officer, export, vacancies, rfl, group, pran, location, industrial, park, gazipur, narayanganj",
-   "postedAt": "2026-11-15",
-   "deadline": "2026-12-14",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "Fresher",
-   "area": "Narayanganj",
-   "distanceKm": 19.0,
-   "fingerprint": "68b33b01a75583dc",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-     "found_at": "2026-12-08T22:10:39+00:00"
-    }
-   ],
-   "matchScore": 79,
-   "scoreParts": {
-    "title": 100,
-    "level": 100,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Narayanganj is about 19.0 km out, past your 10 km limit"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -456,7 +413,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 78,
@@ -498,7 +455,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 75,
@@ -540,7 +497,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 75,
@@ -582,7 +539,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 75,
@@ -624,7 +581,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 75,
@@ -666,7 +623,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 75,
@@ -708,7 +665,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-programme-shanta/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 75,
@@ -751,7 +708,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 71,
@@ -793,7 +750,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 71,
@@ -835,7 +792,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:40+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 66,
@@ -877,7 +834,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 66,
@@ -919,7 +876,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 66,
@@ -961,12 +918,12 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-eo-to-favp-sbac-bank-investment/",
-     "found_at": "2026-12-08T22:10:32+00:00"
+     "found_at": "2026-12-09T15:50:59+00:00"
     },
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
-     "found_at": "2026-12-08T22:10:32+00:00"
+     "found_at": "2026-12-09T15:50:59+00:00"
     }
    ],
    "matchScore": 64,
@@ -1008,7 +965,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-     "found_at": "2026-12-08T22:10:32+00:00"
+     "found_at": "2026-12-09T15:50:59+00:00"
     }
    ],
    "matchScore": 64,
@@ -1051,7 +1008,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sales-marketing-front-office-support-service-epyllion-group/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 62,
@@ -1093,7 +1050,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mis-officer-card-retail-recovery-jo-to-officer-premier-bank/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 62,
@@ -1136,7 +1093,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 71,
@@ -1178,7 +1135,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 69,
@@ -1192,49 +1149,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Lead)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Senior Software Engineer, Interoperability",
-   "company": "Clover Health",
-   "description": "Headquarters: Remote - USA\nClover is reinventing health insurance by working to keep people healthier.\nWe value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only strong in their own aptitudes but care deeply about supporting each other's growth.\nWe are looking for senior software engineers that want to solve many different kinds of problems. You will work with other engineers, data scientists, and healthcare professionals and build tools to improve the health of real people.\nAs a Senior Software Engineer, you will:\nBe responsible for simplifying the complexities of healthcare by building systems that multiply human efforts.\nBuild and maintain production software that implements healthcare interoperability standards such as FHIR and HL7:\nDevelop and test the APIs, services, and data pipelines that work with FHIR resources and HL7 messages.\nTranslate standards and implementation guides into code, data models, validation logic, and automated tests.\nPreserve clinical meaning and data quality as information moves between systems.\nMaster new tools and technologies to solve problems and move our goals forward.\nHelp the team define and maintain development practices that let us iterate quickly while maintaining quality — including writing tests and documenting key implementations.\nWork with Product Managers and operational staff to develop new features.\nYou should get in touch if:\nYou have hands-on experience building production software with FHIR and HL7.\nYou have been a Software Engineer for 5+ years and have experience in Python, Javascript, or Go.\nYou have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database systems.\nYou are comfortable working as a data engineer cleaning, normalizing, and improving data quality.\nYou can create and call Restful APIs, experience with gRPC is a plus.\nYou have experience working with cloud services such as GCP or AWS\nYou will love this job if:\nYou are excited by big, complicated problems and try to solve them with pragmatic, well-engineered solutions. You have a natural curiosity that drives you to find out how things work and if they can work better.\nYou enjoy working in a fluid, collaborative environment, defining and owning priorities that add to our larger goals. You can bring clarity to ambiguity while remaining open-minded to new information that might change your mind.\nYou are not hesitant to jump in to help fix things that are broken and you feel great responsibility to make sustainable systems. You are happy to fill in the gaps to reach a goal where necessary, even if it does not always fit your job description.\nYou have a genuine interest in what good technology can do to help people and have a positive attitude about tackling hard problems in an important industry.\nBenefits Overview :\nFinancial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.\nPhysical Well-Being : We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.\nMental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.\nProfessional Development : We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.\nAdditional Perks:\nReimbursement for office setup expenses\nFlexibility to work from home, enabling collaboration with global teams\nPaid parental leave for all new parents\nAnd much more!\nAbout Counterpart Health: In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.\nYears later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.\nWith an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.\nCounterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.\nFinal pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.\nA reasonable estimate of the base salary range for this role is:\n$169,200 — $220,000 USD\nTo apply: https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "7b7ff2eb-c388-4d76-a725-0dee6daf12e3",
-   "createdAt": "2026-12-01T20:16:56+00:00",
-   "requiredSkills": "senior, engineer, interoperability, headquarters, remote, usa, clover, reinventing, health, insurance, working, keep",
-   "postedAt": "2026-12-01",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "bba5fd9a04b37317",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
-    }
-   ],
-   "matchScore": 65,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 50,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
   },
@@ -1264,7 +1178,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 65,
@@ -1307,7 +1221,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 65,
@@ -1321,59 +1235,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Senior QA Automation Engineer (HELOC)",
-   "company": "Upgrade",
-   "description": "Headquarters: United States (Remote)\nUpgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We’re backed by some of the most prominent technology investors and were most recently valued at $7.3B.\nWe’re consistently recognized for our collaborative and inclusive culture. Most recently, we were named one of the World’s Top Fintech Companies by CNBC, Best Places to Work by Built In, Best Places to Work by the San Francisco Business Times, America’s Greatest Workplaces by Newsweek, Best Startup Employer by Forbes, and Healthiest Employers by Phoenix Business Journal.\nWe’re looking for new team members who get excited about designing and delivering new and better products. Come join us and help build a better financial future for millions of people.\nAbout the Role:\nWe are seeking a Senior QA Automation Engineer to join our team who has end-to-end ownership to build a new quality product. Through automation and functional testing, they validate a variety of products to offer our customers a seamless banking experience. As a Senior QA Engineer, you will work directly with our product teams and will participate in application specification reviews and architectural design sessions by providing input from a quality standpoint. You will also identify testing strategies for various features and functionalities. Within your first year, you will develop an understanding of how to deliver high performing software at pace of development. You will work in an environment that promotes ownership at all levels including configuring and monitoring apps in production.\nThis is a fully remote position to candidates who are based in the US.\nOur Core Technologies Include:\nJava, Selenium Webdriver, Playwright, Claude Code, TestNG, Maven, Git, Jenkins, ArgoCD, SQL, REST Assured, OkHttp, SumoLogic, Docker, Kubernetes, Gatling, Linux etc\nWhat You’ll Do:\nDevelop test automation at the pace of feature development utilizing AI tools and our functional and performance test frameworks\nUtilize LLMs to create feature test plans and internal knowledge stores for streamlining AI tools usage for Automation and Deep testing efforts\nDefine custom AI workflows to enable all developers to test new features using existing automation tests, evaluate test failures, and troubleshoot environment issues\nExecute functional/performance tests by spinning up disposable environments on demand to deploy microservices with different versions and configurations, and customize database content\nCustomize, configure, patch services, and deploy infrastructure and code changes all the way through to production\nAnalyze log files and troubleshoot production issues by automating and reproducing them in a non-production environment\nCollaborate with QA platform to create solutions for feature validations and test automation for your product\nWhat We Look For:\nAbility to develop test automation in Java using Selenium/Playwright to utilize Integrated Development environments (IDE) such as IntelliJ or Eclipse, with and without Coding assistants\nExperience in deploying services in various environments such as Kubernetes, using deployment tools like ArgoCD and Jenkins\nCapability to improve efficiency of existing test infrastructure using Docker, Playwright and headless browser executions\nFamiliarity with log aggregators such as SumoLogic or Kibana, and app monitoring tools such as Honeycomb or Grafana\nPassion for automating tests and delivering high quality features in a fast paced environment\nComfortable working in Agile methodology\nWhat We Offer You:\nCompetitive salary and stock option plan\nPaid coverage of medical, dental and vision insurance\nFlexible PTO\nOpportunities for professional growth and development\nPaid parental leave\nHealth & wellness initiatives\nEnvironmental & Working Conditions\nWork is performed indoors in a fast-paced environment that requires the ability to manage multiple priorities and meet established workflows, schedules, and service expectations.\nEmployees regularly input, retrieve, and exchange information accurately using digital systems and applications to support operational and customer service objectives.\nThe role requires the ability to receive and exchange information with customers, peers, supervisors, and cross-functional partners through available communication channels, which may include meetings, email, phone, and digital collaboration tools, and may involve real-time, verbal, or in-person exchanges depending on business need.\nJob duties may involve managing a high volume of inbound and/or outbound customer interactions and work activities using telecommunications and computer systems. The role requires the ability to read, analyze, and interpret information displayed on computer screens and remain in a working posture for extended periods, consistent with the demands of the position.\nWork may be performed in a contact center, office, or remote environment, depending on business needs and the nature of the role. Onsite work environments may include shared workspaces, standard office lighting, and moderate background noise typical of customer service or operational settings.\nEmployees working remotely are responsible for maintaining a secure and productive workspace with reliable internet connectivity that supports company systems and safeguards the confidentiality of company and customer information.\nReasonable accommodations may be made to enable qualified individuals with disabilities to perform the essential functions of the position in accordance with the Americans with Disabilities Act (ADA) and applicable state and local laws.\nWe are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nUpgrade does not accept unsolicited resumes from staffing agencies, search firms, or any third parties. Any resume submitted to any employee of Upgrade without a prior written agreement in place will be considered the property of Upgrade, and Upgrade will not be obligated to pay any referral or placement fee. Agencies must obtain advance written approval from Upgrade's Talent Acquisition department to submit resumes and only in conjunction with a valid, fully executed agreement.\nTo apply: https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Quality Assurance",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "68c25840-0fde-4aaf-8342-a0975b8ac4a5",
-   "createdAt": "2026-11-21T10:32:59+00:00",
-   "requiredSkills": "senior, automation, engineer, heloc, headquarters, united, states, remote, upgrade, helps, customers, move",
-   "postedAt": "2026-11-21",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "f3de4b00f31ffeb1",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
-    },
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
-    },
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-heloc?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
-    }
-   ],
-   "matchScore": 65,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 50,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
   },
@@ -1403,7 +1264,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-i-costing-budgeting-mis-factory-mj-group/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 64,
@@ -1446,7 +1307,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-operations-mouchak-factory-marico-bangladesh/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 64,
@@ -1489,7 +1350,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 61,
@@ -1532,7 +1393,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 61,
@@ -1575,12 +1436,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 61,
@@ -1623,7 +1484,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1666,7 +1527,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1709,7 +1570,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1752,7 +1613,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 61,
@@ -1795,7 +1656,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1838,7 +1699,50 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
+    }
+   ],
+   "matchScore": 61,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior QA Automation Engineer (Platform)",
+   "company": "Upgrade",
+   "description": "Headquarters: United States (Remote)\nUpgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We’re backed by some of the most prominent technology investors and were most recently valued at $7.3B.\nWe’re consistently recognized for our collaborative and inclusive culture. Most recently, we were named one of the World’s Top Fintech Companies by CNBC, Best Places to Work by Built In, Best Places to Work by the San Francisco Business Times, America’s Greatest Workplaces by Newsweek, Best Startup Employer by Forbes, and Healthiest Employers by Phoenix Business Journal.\nWe’re looking for new team members who get excited about designing and delivering new and better products. Come join us and help build a better financial future for millions of people.\nAbout the Role:\nOur QA-Core team exists so every engineering team at Upgrade can test their software quickly and trust the result. We are seeking a Senior QA Automation Engineer on the team to architect and build test automation infrastructure, tooling, and agentic solutions to increase engineering productivity. This is not a traditional product QA role - it’s a build role. You will work closely with our product teams to understand their automation requirements, design services from scratch, ship them to production clusters and own them.\nThis is a fully remote position open to candidates who are based in the US.\nOur Core Technologies Include:\nJava, Python, Kubernetes, Selenium WebDriver, Playwright, TestNG, Maven, Git, Jenkins, ArgoCD, SQL, Grafana, SumoLogic, Docker, Gatling, Claude Code, MCP server\nWhat You’ll Do:\nDesign and own automation framework for functional and performance testing.\nBuild agents to automate existing QA/testing workflows and remove engineering friction.\nBuild the applications and services that automation depends on, deploy them, and operate them in production environments.\nTake prototypes all the way. Build demos in a timely manner, gather feedback from the teams who'd use it, and iterate through successive versions until it's hardened, monitored, and running with matured quality.\nIdentify gap areas in existing frameworks and tools, and iterate toward solutions that close them.\nWhat We Look For:\n5-7+ years building production software, with demonstrated depth across test infrastructure, test frameworks, and developer tooling, and working knowledge of platform engineering.\nProven track record building agentic solutions and test automation frameworks from the ground up — designed, shipped, iterated on, and adopted as part of how other engineers work.\nFluency with agentic coding tools as part of your daily workflow: ability to orchestrate multiple agents to execute, review agent-generated PRs.\nHands-on experience with micro-services, Kubernetes and managing deployment lifecycle\nAbility to take an ambiguous problem statement to a scoped, defensible solution independently.\nWhat We Offer You:\nCompetitive salary and stock option plan\nPaid coverage of medical, dental and vision insurance\nFlexible PTO\nOpportunities for professional growth and development\nPaid parental leave\nHealth & wellness initiatives\nEnvironmental & Working Conditions\nWork is performed indoors in a fast-paced environment that requires the ability to manage multiple priorities and meet established workflows, schedules, and service expectations.\nEmployees regularly input, retrieve, and exchange information accurately using digital systems and applications to support operational and customer service objectives.\nThe role requires the ability to receive and exchange information with customers, peers, supervisors, and cross-functional partners through available communication channels, which may include meetings, email, phone, and digital collaboration tools, and may involve real-time, verbal, or in-person exchanges depending on business need.\nJob duties may involve managing a high volume of inbound and/or outbound customer interactions and work activities using telecommunications and computer systems. The role requires the ability to read, analyze, and interpret information displayed on computer screens and remain in a working posture for extended periods, consistent with the demands of the position.\nWork may be performed in a contact center, office, or remote environment, depending on business needs and the nature of the role. Onsite work environments may include shared workspaces, standard office lighting, and moderate background noise typical of customer service or operational settings.\nEmployees working remotely are responsible for maintaining a secure and productive workspace with reliable internet connectivity that supports company systems and safeguards the confidentiality of company and customer information.\nReasonable accommodations may be made to enable qualified individuals with disabilities to perform the essential functions of the position in accordance with the Americans with Disabilities Act (ADA) and applicable state and local laws.\nWe are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nUpgrade does not accept unsolicited resumes from staffing agencies, search firms, or any third parties. Any resume submitted to any employee of Upgrade without a prior written agreement in place will be considered the property of Upgrade, and Upgrade will not be obligated to pay any referral or placement fee. Agencies must obtain advance written approval from Upgrade's Talent Acquisition department to submit resumes and only in conjunction with a valid, fully executed agreement.\nTo apply: https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "category": "Software Quality Assurance",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "status": "Awaiting Review",
+   "id": "68c25840-0fde-4aaf-8342-a0975b8ac4a5",
+   "createdAt": "2026-11-21T10:32:59+00:00",
+   "requiredSkills": "senior, automation, engineer, platform, headquarters, united, states, remote, upgrade, helps, customers, move",
+   "postedAt": "2026-11-22",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "f3de4b00f31ffeb1",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 61,
@@ -1881,7 +1785,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
     }
    ],
    "matchScore": 61,
@@ -1897,49 +1801,6 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
-  },
-  {
-   "title": "Executive, Digital Marketing & Consumer Engagement (Aarong Dairy)",
-   "company": "BRAC Enterprises",
-   "description": "Position: Executive, Digital Marketing & Consumer Engagement (Aarong Dairy)\nCompany: BRAC Enterprises\nJob Location: Dhaka\nExperience: At least 3 years (FMCG manufacturing, dairy)\nEducation: Graduate with minimum CGPA 2.50 / 2nd class; marketing background preferred\nDeadline: 08 December 2026\nAbout the Role\nBRAC Enterprises is hiring an Executive, Digital Marketing & Consumer Engagement for Aarong Dairy.\nKey Responsibilities\nFollow up with agencies and vendors on digital campaigns\nUpload, schedule and monitor content across social media\nTrack consumer comments, messages and complaints on digital channels\nPrepare digital performance and competitor reports\nRequirements\nGraduate with minimum CGPA 2.50 or 2nd class in all examinations; marketing background preferred\nAt least 3 years of experience, FMCG manufacturing or dairy\nSocial media page management and campaign monitoring\nBasic knowledge of AI tools, Meta Business Suite, Google Analytics and Google Ads\nAbout BRAC Enterprises\nBRAC Enterprises runs BRAC’s social enterprises, including Aarong and Aarong Dairy.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com using the Apply Now button. The application deadline is 08 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Data & Reporting",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/executive-digital-marketing-consumer-engagement-aarong-dairy-brac-enterprises/",
-   "status": "Awaiting Review",
-   "id": "116f66dc-9840-4f79-879e-fea50a540b01",
-   "createdAt": "2026-11-27T11:40:20+00:00",
-   "requiredSkills": "executive, digital, marketing, consumer, engagement, aarong, dairy, brac, enterprises, location, dhaka, least",
-   "postedAt": "2026-11-27",
-   "deadline": "2026-12-08",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "3 Years",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "79c6f06cfaa8e99e",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/executive-digital-marketing-consumer-engagement-aarong-dairy-brac-enterprises/",
-     "found_at": "2026-12-08T22:10:39+00:00"
-    }
-   ],
-   "matchScore": 58,
-   "scoreParts": {
-    "title": 100,
-    "level": 30,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting"
-   ],
-   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Senior Mobile Software Engineer, Quality Engineering",
@@ -1967,7 +1828,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 57,
@@ -2010,7 +1871,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2054,7 +1915,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2098,7 +1959,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2140,17 +2001,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 57,
@@ -2194,12 +2055,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2242,7 +2103,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2285,7 +2146,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2328,7 +2189,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2371,7 +2232,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2414,7 +2275,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 57,
@@ -2458,7 +2319,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2501,7 +2362,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 57,
@@ -2545,7 +2406,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-mis-runner-motors/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 57,
@@ -2560,6 +2421,49 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Senior Software Engineer, Security Platform",
+   "company": "Sezzle",
+   "description": "Headquarters: Argentina, Remote\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD)\nAbout Sezzle:\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!\nCompensation :\nFor this senior role, with 6+ years of experience, the compensation range is $5,000 - $9,500 USD based on experience level per month and in gross amount. This range acknowledges the strong expertise and significant contributions expected at this level. This is a fully remote role. We believe the best engineers can do world-class work from anywhere, and we hire accordingly. Work from where you do your best work.\nAbout the Role:\nWe are seeking a hands-on Senior Software Engineer, Security Platform, to build and own the platform the security team runs on: the services that discover, scan, triage and route security findings, the event-driven bus that connects them, and the CI security gates every team's pipeline runs through.\nThis is a development role on the security team, not a security-analyst role. Most of your time goes into designing, building and operating services in Go and Python on Kubernetes: new services where the programme needs them, the existing fleet where it has grown faster than its upkeep, and the NATS-based event platform that moves findings, inventory changes and notifications between them. The security gates in our GitLab CI (SAST, SCA, secret detection, container and IaC scanning) and the agentic triage and review workflows are part of that platform, not the whole of it. Your job is to make these systems fast, low-noise, and reliable enough to be trusted by default without slowing delivery.\nYou will report to the Director of Information Security and work alongside the engineers who own detection and response and network and zero trust — your platform is what their work composes with.\nAt Sezzle, AI-assisted engineering is a standard part of how we build. In this role you will build reusable agentic workflows (Claude Code skills, CI review agents, automated triage and verification) that multiply what the team can cover, and hold that review discipline in the platform code you own.\nWhat You’ll Do:\nDesign, build, and operate security engineering services primarily in Golang and Python, on AWS and Kubernetes: new services where the programme needs them, and the upkeep, hardening and retirement of the existing ones.\nOwn the event-driven platform between the security services: the NATS bus, its contracts and consumers, delivery guarantees and observability — so a finding, an inventory change or an alert reaches every service that acts on it.\nIntegrate the platform end-to-end: scanners → finding system-of-record → tickets → metrics, so remediation state is visible and exam evidence is a by-product of engineering.\nOwn delivery of the security gates — SAST, SCA, secret detection, container and IaC scanning: scanner selection and tuning, suppression workflow mechanics, false-positive burn-down, and the rollout tooling that takes a gate from advisory reporting to enforcing without blocking delivery.\nBuild agentic security workflows: CI review agents, automated finding triage and verification, remediation helpers — tooling other engineers actually adopt.\nBuild the triage-to-remediation automation: validate true positives by hand enough to prove the tooling right, then automate the loop — reproduction context, fix guidance, and routing to the owning teams and to vulnerability-management operations.\nParticipate in threat modeling and secure design reviews for the services you build and the pipelines you own.\nParticipate in the on-call rotation for the services you own.\nWhat We Look For:\n6+ years of professional software engineering experience, including significant backend experience.\nDeployed significant changes to a production application in the past 30 days.\nStrong proficiency in Golang, plus working proficiency in Python.\nHands-on experience building and operating event-driven or message-based systems (NATS, Kafka, or similar): contracts, idempotent consumers, replay, back-pressure.\nHands-on experience building and operating CI/CD pipeline tooling — jobs, shared templates, runners — GitLab CI at fleet scale is a strong plus.\nHands-on web application security knowledge: the OWASP Top 10 in real code — able to find these issues, fix them yourself, and encode the detection so they stop recurring.\nHands-on experience with SAST, SCA, and secret-scanning tooling (e.g., Semgrep, CodeQL, Snyk, Trivy, Grype, gitleaks), including tuning them to a signal-to-noise ratio developers will tolerate.\nDemonstrated AI-forward engineering: you actively use AI tooling (e.g., Claude Code, Codex, Cursor, or custom LLM integrations) in your development work today, have opinions grounded in practice about where it helps and where it doesn't, and have built agentic workflows that other engineers adopted.\nWorking knowledge of AWS and Kubernetes as deployment targets for the services you build.\nPreferred Knowledge and Skills:\nExperience in fintech, payments, BNPL, or consumer lending, especially with systems in cardholder-data or regulated scope.\nWorking knowledge of PCI DSS and SOC 2 as they apply to software development and change management — the platform you build is what produces that evidence.\nSoftware supply-chain integrity: SBOM pipelines, dependency governance, artifact signing and provenance (Sigstore, SLSA).\nFamiliarity with policy-as-code and admission control (OPA, Kyverno, conftest) — your gates compose with the cluster's runtime policy-enforcement layer.\nExposure to bug bounty or external vulnerability report triage — enough to know what the automation you build has to get right.\nExperience with threat modeling at a system level.\nAbout You:\nYou measure yourself by other teams' code - a fix you shipped is good; a vulnerability class that stopped appearing across the fleet is better.\nYou'd rather ship a gate than publish a policy - you know that enforcement changes behavior and documents do not, and you build the enforcement so well that engineers want to keep it.\nYou have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.\nYou're not bound by convention - your success—and much of the fun—lies in developing new ways to do things.\nYou need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.\nYou earn trust - you listen attentively, speak candidly, and treat others respectfully.\nYou have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting.\nYou do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.\nYou deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.\nSezzle’s Technology Stack:\nLanguages: Golang, Typescript, Python\nFrontend: Typescript - React and React Native\nBackend: Golang\nDatabase: MySQL, Postgres, Elasticsearch\nDevOps & Cloud: AWS, Kubernetes\nVersion Control: Git\nCI/CD: Gitlab\nTesting: Developer and AI-driven, focus on automated end-to-end, integration, and unit tests\nOpen Source: Sezzle is focused on using open source, and we build what we can before buying!\nWhat Makes Working at Sezzle Awesome?\nAt Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.\n#Li-remote #Full-time\nTo apply: https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "status": "Awaiting Review",
+   "id": "0575435f-e1ca-4972-85b9-8674767292f0",
+   "createdAt": "2026-12-09T15:51:13+00:00",
+   "requiredSkills": "senior, engineer, security, platform, headquarters, argentina, remote, salary, range, 000, 500, month",
+   "postedAt": "2026-12-09",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "882ccedac451ef3c",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+     "found_at": "2026-12-09T15:51:13+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
   },
   {
    "title": "Staff Software Engineer, Data",
@@ -2587,7 +2491,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2630,7 +2534,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2673,7 +2577,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
     }
    ],
    "matchScore": 57,
@@ -2716,7 +2620,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 53,
@@ -2760,7 +2664,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sr-executive-medico-marketing-aci/",
-     "found_at": "2026-12-08T22:10:39+00:00"
+     "found_at": "2026-12-09T15:51:05+00:00"
     }
    ],
    "matchScore": 53,
@@ -2804,7 +2708,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -2847,7 +2751,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -2890,7 +2794,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -2933,7 +2837,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -2976,12 +2880,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3024,7 +2928,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-officer-executive-officer-it-governance-information-technology-city-bank-plc/",
-     "found_at": "2026-12-08T22:10:32+00:00"
+     "found_at": "2026-12-09T15:50:59+00:00"
     }
    ],
    "matchScore": 53,
@@ -3068,7 +2972,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3111,7 +3015,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-     "found_at": "2026-12-08T22:10:57+00:00"
+     "found_at": "2026-12-09T15:51:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -3153,7 +3057,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3196,7 +3100,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
     }
    ],
    "matchScore": 53,
@@ -3239,7 +3143,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
     }
    ],
    "matchScore": 53,
@@ -3282,7 +3186,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3325,7 +3229,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -3367,8 +3271,13 @@
    "sources": [
     {
      "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+     "found_at": "2026-12-09T15:51:09+00:00"
+    },
+    {
+     "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3411,7 +3320,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3454,7 +3363,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3497,7 +3406,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3540,7 +3449,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-senior-executive-sales-marketing-mjl-bangladesh/",
-     "found_at": "2026-12-08T22:10:35+00:00"
+     "found_at": "2026-12-09T15:51:01+00:00"
     }
    ],
    "matchScore": 53,
@@ -3583,7 +3492,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3627,7 +3536,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3671,7 +3580,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3713,7 +3622,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3755,7 +3664,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-08T22:10:44+00:00"
+     "found_at": "2026-12-09T15:51:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -3797,7 +3706,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
     }
    ],
    "matchScore": 53,
@@ -3840,7 +3749,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-08T22:11:00+00:00"
+     "found_at": "2026-12-09T15:51:25+00:00"
     }
    ],
    "matchScore": 53,
@@ -3883,7 +3792,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-08T22:10:48+00:00"
+     "found_at": "2026-12-09T15:51:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -3896,6 +3805,49 @@
    "priority": "C",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior QA Analyst, Privileged Access Management",
+   "company": "Keeper Security",
+   "description": "Headquarters: Remote, US\nDescription\nKeeper is hiring a talented Senior QA Analyst to join our Privileged Access Management (PAM) team, working closely with platform-level integrations that span Keeper Secrets Manager (KSM). This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.\nKeeper’s cybersecurity software is trusted by millions of users and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help ensure the quality, reliability, and security of Keeper’s enterprise access management platform.\nAbout Keeper\nKeeper Security is transforming cybersecurity for organizations globally with zero-trust privileged access management built with end-to-end encryption. Keeper’s cybersecurity solutions are FedRAMP and StateRAMP Authorized, SOC 2 compliant, FIPS 140-2 validated, as well as ISO 27001, 27017 and 27018 certified. Keeper deploys in minutes, not months, and seamlessly integrates with any tech stack to prevent breaches, reduce help desk costs and ensure compliance. Trusted by millions of individuals and thousands of organizations, Keeper is the leader for password, passkey and secrets management, privileged access, secure remote access and encrypted messaging. Learn how our zero-trust and zero-knowledge solutions defend against cyber threats at KeeperSecurity.com .\nAbout the Role\nAs a Senior QA Analyst focused on Privileged Access Management, you will validate complex workflows that span cloud infrastructure, identity providers, CI/CD systems, and enterprise operating environments. This role emphasizes integration testing, security-focused validation, and system-level quality across PAM and KSM capabilities, rather than isolated feature testing. You will design and execute comprehensive test strategies, analyze system behavior across environments, and collaborate closely with engineering, product, and security teams to ensure Keeper’s PAM platform meets high standards for reliability, interoperability, and security.\nResponsibilities\nDevelop, execute, and maintain comprehensive test plans and test cases for PAM and platform-level KSM integrations\nPerform integration testing across cloud providers (AWS, Azure, GCP), IAM platforms (Okta, Ping Identity, Active Directory), and CI/CD systems (Jenkins, GitLab, Azure DevOps)\nValidate PAM functionality across Windows, Linux, databases, and hybrid infrastructure environments\nIdentify, document, and validate defects, collaborating with engineering and product teams to drive resolution\nExecute security-focused validation workflows to ensure expected access controls, policy enforcement, and audit behaviors\nPerform reliability, stress, and fault-tolerance testing for PAM services and workflows\nAnalyze logs, errors, and system behavior to diagnose failures and identify root causes\nContribute to automated test coverage in collaboration with engineering teams\nRecommend improvements to enhance product usability, resilience, and security\nMaintain clear documentation of testing procedures, results, and reproducible steps\nStay current with industry trends and best practices in privileged access and secrets management\nRequirements\n5+ years of experience in QA or software testing, including at least 2 years focused on security, PAM, or infrastructure-oriented products\nStrong understanding of PAM concepts, secrets management, and enterprise security practices\nExperience testing integrations with cloud platforms (AWS, Azure, GCP) and CI/CD systems\nFamiliarity with IAM solutions such as Okta, Ping Identity, or Active Directory\nWorking knowledge of Windows and Linux operating systems\nAbility to read and reason about code in languages such as Java, JavaScript, Python, Go, or .NET for validation purposes\nStrong analytical, troubleshooting, and communication skills\nAbility to collaborate effectively across engineering, QA, product, and security teams\nBachelor’s degree in Computer Science, MIS, or equivalent practical experience\nPreferred Qualifications\nExperience with cloud-native or serverless environments\nFamiliarity with secure software development and data protection practices\nExperience with scripting languages or test automation frameworks\nExperience working in Agile development environments\nBenefits\nMedical, Dental & Vision (inclusive of domestic partnerships)\nEmployer Paid Life Insurance & Employee/Spouse/Child Supplemental life\nVoluntary Short/Long Term Disability Insurance\n401K (Roth/Traditional)\nA generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)\nAbove market annual bonuses\nKeeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.\nClassification: Exempt\nKeeper Candidate Privacy Notice\nThis notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).\n1. Data We Collect\nInformation You provide:\nContact details, CV/resume, cover letter\nEmployment history, qualifications, work eligibility\nApplication responses and uploaded documents\nInformation We generate:\nInterview notes, assessments, communications\nScheduling information\nInformation From Others:\nRecruiter/referral information who submit your profile\nReferences (with your consent, before final offer)\nPublic professional profiles\nBackground verification (post offer)\nVoluntary Diversity and Equal Opportunity Information\nWe may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements\n2. How We Use Your Data\nAssess your application and suitability\nManage interviews and recruitment workflow\nConsider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)\nComply with employment law obligations\n3. Legal Basis\nLegitimate Interests (recruitment management, security and integrity of the hiring process)\nContracting steps (for progressed candidates)\nLegal and regulatory compliance obligations; explicit consent where required\n4. Who We Share Information With\nInternal:\nHR, hiring managers, interviewers*, IT support for system administration\n*Note - diversity and equal opportunity data is not shared with hiring managers.\nThird Parties:\nService providers who assist with:\nApplicant tracking, recruitment systems and assessment providers\nBackground verification vendors (post offer)\nRecruitment agencies (where applicable)\nTools to support communication, collaboration and to securely store your data\nKeeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.\n5. International Transfers\nYour data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.\n6. Security\nWe implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.\n7. Retention\nWe keep your data for 24 months from your last application activity, then delete or anonymize it.\nExceptions:\nYou opt into our talent database for further retention by providing consent (extended retention)\nYou're hired (transfers to employee records)\n8. Your Rights\nYou have the following rights and can contact us at the email below to exercise them:\nAccess, correct, or delete your data, subject to applicable law and retention requirements\nObject to or restrict processing\nWithdraw consent (where applicable)\nRequest data portability\nLodge a complaint with your data protection authority\nIf you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.\nWhen you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.\n9. Automated Decisions\nKeeper does not make hiring decisions using solely automated processing.\n10. Contact - Candidates can send privacy questions to: privacy@keepersecurity.com\nTo apply: https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "category": "Software Quality Assurance",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "status": "Awaiting Review",
+   "id": "992e6e73-b2af-4602-a64d-dee589500396",
+   "createdAt": "2026-12-09T15:51:13+00:00",
+   "requiredSkills": "senior, analyst, privileged, access, headquarters, remote, description, keeper, hiring, talented, pam, team",
+   "postedAt": "2026-12-09",
+   "deadline": null,
+   "salaryMin": 2000,
+   "salaryMax": 140000,
+   "salaryText": "Tk 2,000 - 140,000",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "31dd1970ae07ed33",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+     "found_at": "2026-12-09T15:51:13+00:00"
+    }
+   ],
+   "matchScore": 48,
+   "scoreParts": {
+    "title": 67,
+    "level": 10,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Starts at Tk 2,000, below your Tk 20,000 floor",
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
