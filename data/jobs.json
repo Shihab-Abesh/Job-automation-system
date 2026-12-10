@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-10T01:14:45+00:00",
+ "generatedAt": "2026-12-10T17:36:17+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 19,
+    "found": 17,
     "errors": [],
     "raw": 300
    },
@@ -43,9 +43,9 @@
     "raw": 0
    },
    "rss": {
-    "found": 94,
+    "found": 89,
     "errors": [],
-    "raw": 1715
+    "raw": 1674
    },
    "careers": {
     "found": 0,
@@ -59,13 +59,13 @@
    }
   },
   "counts": {
-   "total": 91,
-   "new": 5,
+   "total": 84,
+   "new": 1,
    "expired": 1,
    "duplicatesFolded": 21,
-   "priorityA": 14,
+   "priorityA": 13,
    "priorityB": 12,
-   "priorityC": 65
+   "priorityC": 59
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -76,7 +76,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-10T01:14:44+00:00"
+  "ranAt": "2026-12-10T17:36:16+00:00"
  },
  "jobs": [
   {
@@ -105,7 +105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:13:59+00:00"
+     "found_at": "2026-12-10T17:35:33+00:00"
     }
    ],
    "matchScore": 87,
@@ -147,7 +147,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 83,
@@ -189,7 +189,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-12-10T01:13:58+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 83,
@@ -232,7 +232,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
-     "found_at": "2026-12-10T01:13:58+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 83,
@@ -274,62 +274,62 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-10T01:14:11+00:00"
+     "found_at": "2026-12-10T17:35:45+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-10T01:14:11+00:00"
+     "found_at": "2026-12-10T17:35:45+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-10T01:14:11+00:00"
+     "found_at": "2026-12-10T17:35:45+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-10T01:14:11+00:00"
+     "found_at": "2026-12-10T17:35:45+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-10T01:14:11+00:00"
+     "found_at": "2026-12-10T17:35:45+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-10T01:14:11+00:00"
+     "found_at": "2026-12-10T17:35:45+00:00"
     }
    ],
    "matchScore": 83,
@@ -371,7 +371,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-category-management-pran-group/",
-     "found_at": "2026-12-10T01:13:54+00:00"
+     "found_at": "2026-12-10T17:35:29+00:00"
     }
    ],
    "matchScore": 79,
@@ -386,91 +386,6 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Management Trainee Officer, Export",
-   "company": "RFL Group",
-   "description": "Position: Management Trainee Officer – Export (10 vacancies)\nCompany: RFL Group (PRAN-RFL Group)\nJob Location: RFL Industrial Park, Gazipur, Narayanganj and Habiganj\nEducation: MBA in Marketing, International Business, Finance, Management, SCM, MIS or relevant; M.Sc. or B.Sc. in Engineering, Statistics or Social Science also encouraged\nAge: At least 22 years\nHow to Apply: Online through the circular on bdjobs.com\nDeadline: 14 December 2026\nAbout the Role\nPRAN-RFL Group is hiring 10 Management Trainee Officers for its export business, a gateway into international trade at one of Bangladesh’s largest groups.\nCore Responsibilities\nCoordinate end-to-end export orders for accurate, timely shipment\nResearch export opportunities and global trade trends\nCommunicate with international clients on orders, delivery and issues\nWork with production, procurement and warehousing on export planning\nRequirements\nMBA in Marketing, International Business, Finance, Management, SCM, MIS or relevant\nM.Sc. / B.Sc. in Engineering, Statistics or Social Science with strong communication also encouraged\nAge at least 22\nBenefits\nMarket standard salary, reviewed after 6 months’ probation\nAccommodation at factory locations; mobile bill, tour allowance, provident fund\nTwo festival bonuses, yearly salary review, leave encashment\nAbout RFL Group\nRFL Group, part of PRAN-RFL, is one of Bangladesh’s largest and most diversified manufacturing conglomerates.\nHow to Apply\nInterested candidates can apply through the RFL Group (PRAN-RFL)’s circular on bdjobs.com (apply online there) using the Apply Now button. The application deadline is 14 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , RFL Group (PRAN-RFL)’s circular on bdjobs.com (apply online there)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Anywhere in Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-   "status": "Awaiting Review",
-   "id": "d39f66b0-ca6b-4f2b-861c-fb8cfefef721",
-   "createdAt": "2026-11-15T10:16:30+00:00",
-   "requiredSkills": "trainee, officer, export, vacancies, rfl, group, pran, location, industrial, park, gazipur, narayanganj",
-   "postedAt": "2026-11-15",
-   "deadline": "2026-12-14",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "Fresher",
-   "area": "Narayanganj",
-   "distanceKm": 19.0,
-   "fingerprint": "68b33b01a75583dc",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group/",
-     "found_at": "2026-12-10T01:13:58+00:00"
-    }
-   ],
-   "matchScore": 79,
-   "scoreParts": {
-    "title": 100,
-    "level": 100,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Narayanganj is about 19.0 km out, past your 10 km limit"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "QA Analyst, Console",
-   "company": "Keeper Security",
-   "description": "Headquarters: Remote, US\nKeeper Security is hiring an experienced QA Analyst to join our Console team and help ensure the quality, reliability and usability of Keeper’s enterprise Admin Console applications. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.\nKeeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help deliver secure, reliable administrative experiences to enterprise customers worldwide.\nAbout Keeper\nKeeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.\nAbout the Role\nAs a QA Analyst on the Admin Console team, you will test Keeper’s web-based administrative experiences and the backend APIs that support our enterprise solutions. You will work closely with Engineering, Product and other QA professionals to validate new features, identify defects and ensure console functionality remains secure, reliable and intuitive.\nThis role requires strong attention to detail, experience testing enterprise web applications and familiarity with modern web and API testing practices. You will help maintain comprehensive test coverage across frontend functionality, administrative workflows, access controls and backend integrations.\nResponsibilities\nTest Keeper’s web-based Admin Console applications for functionality, reliability, usability and regression issues\nValidate backend APIs that support console functionality using tools such as Postman or similar platforms\nCreate, execute and maintain test cases based on product requirements, technical specifications and user stories\nTest enterprise administrative workflows including authentication, authorization, permissions and role-based access controls\nPerform cross-browser testing to ensure consistent behavior across supported desktop browsers\nReproduce, document and track defects with clear technical detail and steps to reproduce\nMaintain test coverage and execution results using tools such as TestRail, Jira and Confluence\nCollaborate closely with developers, Product and other QA team members to identify issues and validate fixes\nParticipate in requirement reviews, release validation and regression testing activities\nIdentify gaps in test coverage and recommend improvements to QA processes and test strategy\nUse AI-assisted tools such as Claude, ChatGPT or similar platforms to support test design, defect analysis, troubleshooting and documentation\nRequirements\n3+ years of experience in software quality assurance, web application testing or a related QA role\nHands-on experience testing enterprise web applications, administrative consoles or SaaS platforms\nFamiliarity with web technologies including HTML, CSS, JavaScript and modern browser behavior\nExperience validating backend APIs using Postman or similar API testing tools\nStrong understanding of authentication, authorization, permissions and role-based access control concepts\nAbility to create clear, detailed and reproducible test cases and defect reports\nExperience with Jira, TestRail, Confluence or similar test and defect management platforms\nStrong troubleshooting and analytical skills\nStrong written and verbal communication skills and ability to collaborate across Engineering, Product and QA teams\nFamiliarity with enterprise identity technologies such as Active Directory, LDAP or similar platforms\nAbility and willingness to use AI-assisted tools effectively to improve testing, troubleshooting, analysis and documentation\nDue to this role’s involvement in GovCloud environments, qualified candidates must be a U.S. Person, defined as a U.S. citizen or lawful permanent resident\nPreferred Requirements\nExperience testing identity, cybersecurity or other security-sensitive enterprise applications\nFamiliarity with cloud environments such as AWS or Azure\nExposure to identity and access management protocols such as SAML, SCIM or SSO\nFamiliarity with virtualization or containerization tools such as Docker or VMware\nExperience with automated web or API testing tools\nBenefits\nMedical, Dental & Vision (inclusive of domestic partnerships)\nEmployer Paid Life Insurance & Employee/Spouse/Child Supplemental life\nVoluntary Short/Long Term Disability Insurance\n401K (Roth/Traditional)\nA generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)\nAbove market annual bonuses\nKeeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.\nClassification: Exempt\nKeeper Candidate Privacy Notice\nThis notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).\n1. Data We Collect\nInformation You provide:\nContact details, CV/resume, cover letter\nEmployment history, qualifications, work eligibility\nApplication responses and uploaded documents\nInformation We generate:\nInterview notes, assessments, communications\nScheduling information\nInformation From Others:\nRecruiter/referral information who submit your profile\nReferences (with your consent, before final offer)\nPublic professional profiles\nBackground verification (post offer)\nVoluntary Diversity and Equal Opportunity Information\nWe may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements\n2. How We Use Your Data\nAssess your application and suitability\nManage interviews and recruitment workflow\nConsider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)\nComply with employment law obligations\n3. Legal Basis\nLegitimate Interests (recruitment management, security and integrity of the hiring process)\nContracting steps (for progressed candidates)\nLegal and regulatory compliance obligations; explicit consent where required\n4. Who We Share Information With\nInternal:\nHR, hiring managers, interviewers*, IT support for system administration\n*Note - diversity and equal opportunity data is not shared with hiring managers.\nThird Parties:\nService providers who assist with:\nApplicant tracking, recruitment systems and assessment providers\nBackground verification vendors (post offer)\nRecruitment agencies (where applicable)\nTools to support communication, collaboration and to securely store your data\nKeeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.\n5. International Transfers\nYour data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.\n6. Security\nWe implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.\n7. Retention\nWe keep your data for 24 months from your last application activity, then delete or anonymize it.\nExceptions:\nYou opt into our talent database for further retention by providing consent (extended retention)\nYou're hired (transfers to employee records)\n8. Your Rights\nYou have the following rights and can contact us at the email below to exercise them:\nAccess, correct, or delete your data, subject to applicable law and retention requirements\nObject to or restrict processing\nWithdraw consent (where applicable)\nRequest data portability\nLodge a complaint with your data protection authority\nIf you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.\nWhen you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.\n9. Automated Decisions\nKeeper does not make hiring decisions using solely automated processing.\n10. Contact - Candidates can send privacy questions to: privacy@keepersecurity.com\nTo apply: https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Quality Assurance",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "c787004c-a5b2-4d1b-9313-76daaefc7d11",
-   "createdAt": "2026-12-04T03:49:14+00:00",
-   "requiredSkills": "analyst, console, headquarters, remote, keeper, security, hiring, experienced, team, help, ensure, reliability",
-   "postedAt": "2026-12-03",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "c50b149c96d765df",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
-    }
-   ],
-   "matchScore": 78,
-   "scoreParts": {
-    "title": 67,
-    "level": 65,
-    "skills": 100,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Software Engineer",
@@ -498,7 +413,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 75,
@@ -540,7 +455,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-12-10T01:13:54+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 75,
@@ -582,7 +497,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-12-10T01:13:54+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 75,
@@ -624,7 +539,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 75,
@@ -666,7 +581,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 75,
@@ -708,7 +623,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-programme-shanta/",
-     "found_at": "2026-12-10T01:13:58+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 75,
@@ -722,6 +637,48 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee – Retail Sales",
+   "company": "Singer Bangladesh",
+   "description": "Position: Management Trainee – Retail Sales\nCompany: Singer Bangladesh Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Contractual\nDeadline: 8 January 2027\nExperience: Fresh graduates or 1 to 2 years\nEducation: Bachelor of Business Administration (BBA)\nAbout the Role\nSinger Bangladesh is hiring a Management Trainee – Retail Sales to build a pipeline of future sales leaders for its nationwide retail sales operations.\nKey Responsibilities\nSupport district-level retail sales operations under the guidance of the Area Manager\nGain hands-on exposure to showroom operations, field sales execution and market coverage\nAssist in sales planning, target tracking and daily operations\nSupport local trade marketing and promotional activities\nAnalyse market feedback and prepare basic sales and performance reports\nRequirements\nBachelor of Business Administration (BBA); a bachelor’s in Business Administration, Marketing, Supply Chain or related disciplines is preferred\nFresh graduates or candidates with 1-2 years of relevant experience\nAge at most 28 years\nWillingness to work in field-based roles outside Dhaka\nStrong analytical skills, leadership potential and learning agility\nProgram lasts 6 months initially; high performers may move into District Manager-level roles, subject to business requirements\nAbout Singer Bangladesh\nSinger Bangladesh Limited is an electrical and electronics goods manufacturer and marketer.\nHow to Apply\nInterested candidates can apply through the apply online through Singer Bangladesh’s circular on bdjobs.com using the Apply Now button. The application deadline is 8 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through Singer Bangladesh’s circular on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
+   "status": "Awaiting Review",
+   "id": "2abfacf6-c753-4b4f-9611-d47c21cd9aa4",
+   "createdAt": "2026-12-10T17:35:26+00:00",
+   "requiredSkills": "trainee, retail, sales, singer, bangladesh, limited, location, anywhere, type, contractual, deadline, january",
+   "postedAt": "2026-12-10",
+   "deadline": "2027-01-08",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresh Graduate",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "7239fe995bc2fd29",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
+     "found_at": "2026-12-10T17:35:26+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -751,7 +708,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 71,
@@ -793,7 +750,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gitlab-executive-assistant-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:49+00:00"
     }
    ],
    "matchScore": 71,
@@ -835,7 +792,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 71,
@@ -877,7 +834,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:13:59+00:00"
+     "found_at": "2026-12-10T17:35:33+00:00"
     }
    ],
    "matchScore": 66,
@@ -919,7 +876,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 66,
@@ -961,7 +918,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 66,
@@ -1003,7 +960,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 66,
@@ -1045,12 +1002,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 66,
@@ -1092,12 +1049,12 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-eo-to-favp-sbac-bank-investment/",
-     "found_at": "2026-12-10T01:13:52+00:00"
+     "found_at": "2026-12-10T17:35:26+00:00"
     },
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
-     "found_at": "2026-12-10T01:13:52+00:00"
+     "found_at": "2026-12-10T17:35:28+00:00"
     }
    ],
    "matchScore": 64,
@@ -1139,7 +1096,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-     "found_at": "2026-12-10T01:13:52+00:00"
+     "found_at": "2026-12-10T17:35:28+00:00"
     }
    ],
    "matchScore": 64,
@@ -1182,7 +1139,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sales-marketing-front-office-support-service-epyllion-group/",
-     "found_at": "2026-12-10T01:13:58+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 62,
@@ -1224,7 +1181,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mis-officer-card-retail-recovery-jo-to-officer-premier-bank/",
-     "found_at": "2026-12-10T01:13:54+00:00"
+     "found_at": "2026-12-10T17:35:29+00:00"
     }
    ],
    "matchScore": 62,
@@ -1267,7 +1224,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 71,
@@ -1280,49 +1237,6 @@
    "priority": "C",
    "gateNotes": [
     "Pay tops out at Tk 12,000, below your Tk 20,000 floor"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Lead QA Engineer, Enterprise Platform",
-   "company": "Keeper Security",
-   "description": "Headquarters: Remote, US\nDescription\nKeeper Security is hiring a Lead QA Engineer to join our Keeper Connection Manager team and help ensure the quality, reliability and security of our secure remote access capabilities. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA metro area.\nKeeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help deliver secure, reliable remote access experiences for enterprise customers worldwide.\nAbout Keeper\nKeeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.\nAbout the Role\nAs the Lead QA Engineer for Self-Managed Keeper (SMK), you will lead testing for Keeper’s customer-installable deployment, which includes KeeperApp, Vault, Admin Console and the PAM routing stack. You’ll validate installation, upgrades, integrations and secure remote access workflows across enterprise environments, including on-premises and air-gapped deployments. This role is highly hands-on and technical, with a focus on functional, integration, regression and system-level testing. You’ll work closely with Software Engineering, DevOps and Product teams to identify defects, expand automated test coverage and ensure SMK remains secure, reliable and performant across complex deployment scenarios.\nResponsibilities\nOwn and continuously evolve the end-to-end test strategy for Self-Managed Keeper (SMK), Keeper’s self-\ncontained, customer-installable deployment of KeeperApp, Vault, Admin Console and the PAM routing stack\nDesign and execute test plans covering install, backup/restore, and cross-version upgrade/migration\nworkflows, ensuring customer data and configuration integrity across releases\nLead functional, integration, regression, system and exploratory testing across SMK components, including\nlicensing enforcement, TLS/certificate management, and mail/SIEM/audit integrations\nValidate secure remote access workflows — PAM Connections, Tunnels and Remote Browser Isolation —including authentication, authorization, session recording/playback, encrypted communication and role-based access controls\nDrive and expand automated test coverage for the Vault and Admin Console web applications, partnering with front-end engineering on browser-based (Playwright) test suites\nBuild, maintain and mentor the team on the shared test harness and the CI gating strategy that runs it\nPartner with DevOps/Release engineering on CI/CD pipelines, container image and bundle builds, and multi-distro host preflight checks\nTest SMK behavior across different operating systems, network conditions, and enterprise/air-gapped environments\nReproduce, document and track defects with clear technical detail, logs and steps to reproduce across containerized, multi-service deployments\nWork closely with Engineering to troubleshoot complex issues involving networking, connectivity, container orchestration, performance and system behavior\nLead sprint planning, requirement reviews and release validation activities, and provide technical QA\nmentorship to other QA engineers\nUse AI-assisted tools such as Claude, ChatGPT or similar platforms to support test design, troubleshooting,defect analysis and documentation\nRequirements\n7+ years of experience in software quality assurance, QA engineering, or a related testing role, including prior experience leading QA efforts or mentoring other engineers\nExperience testing complex enterprise software, infrastructure products, or security-sensitive applications\nStrong understanding of networking concepts, client-server communication, and TLS/PKI fundamentals\nHands-on experience with Docker and Docker Compose, and working knowledge of Kubernetes or similar container orchestration platforms\nExperience testing modern web front ends (e.g., React/TypeScript single-page applications), including cross-\nbrowser functional testing and browser automation frameworks such as Playwright, Selenium, or Cypress\nExperience with functional, integration, regression and system-level testing\nStrong troubleshooting skills, including the ability to analyze logs across multi-service/containerized deployments, reproduce complex defects and isolate root causes\nExperience testing across Windows, Linux and/or macOS environments\nFamiliarity with cloud environments, virtualization and DevOps workflows (CI/CD pipelines, shell scripting, build tooling)\nExperience working with APIs, databases or backend services as part of end-to-end testing\nStrong understanding of authentication, authorization and secure access concepts\nExperience using defect tracking and test management tools such as Jira, TestRail or similar\nAbility to work closely with Engineering, DevOps and Product teams in an Agile development environment,and to lead cross-functional test planning\nAbility and willingness to use AI-assisted tools effectively to improve test development, analysis,troubleshooting and documentation\nBachelor’s degree in Computer Science, Engineering, Information Systems or a related field, or equivalent practical experience\nDue to this role’s involvement in GovCloud, qualified candidates must be a U.S. Person, defined as a U.S.citizen or lawful permanent resident\nPreferred Qualifications\nExperience testing privileged access management, secure remote access, or cybersecurity products\nExperience testing air-gapped, on-premises, or disconnected (no-internet) software deployments\nFamiliarity with automated testing or scripting using Python, JavaScript, Go, or similar languages\nExperience with Kubernetes, Helm, ECS, or container orchestration at scale\nExperience testing enterprise deployments involving proxies, firewalls, VPNs or restricted networks\nExperience designing or extending shared test harnesses/frameworks and defining test-coverage strategy\nExperience testing SIEM integrations, audit logging, or SMTP/email delivery pipelines\nFamiliarity with Apache Guacamole, remote session recording/playback, or Remote Browser Isolation technologies\nBenefits\nMedical, Dental & Vision (inclusive of domestic partnerships)\nEmployer Paid Life Insurance & Employee/Spouse/Child Supplemental life\nVoluntary Short/Long Term Disability Insurance\n401K (Roth/Traditional)\nA generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)\nAbove market annual bonuses\nKeeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.\nClassification: Exempt\nKeeper Candidate Privacy Notice\nThis notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).\n1. Data We Collect\nInformation You provide:\nContact details, CV/resume, cover letter\nEmployment history, qualifications, work eligibility\nApplication responses and uploaded documents\nInformation We generate:\nInterview notes, assessments, communications\nScheduling information\nInformation From Others:\nRecruiter/referral information who submit your profile\nReferences (with your consent, before final offer)\nPublic professional profiles\nBackground verification (post offer)\nVoluntary Diversity and Equal Opportunity Information\nWe may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements\n2. How We Use Your Data\nAssess your application and suitability\nManage interviews and recruitment workflow\nConsider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)\nComply with employment law obligations\n3. Legal Basis\nLegitimate Interests (recruitment management, security and integrity of the hiring process)\nContracting steps (for progressed candidates)\nLegal and regulatory compliance obligations; explicit consent where required\n4. Who We Share Information With\nInternal:\nHR, hiring managers, interviewers*, IT support for system administration\n*Note - diversity and equal opportunity data is not shared with hiring managers.\nThird Parties:\nService providers who assist with:\nApplicant tracking, recruitment systems and assessment providers\nBackground verification vendors (post offer)\nRecruitment agencies (where applicable)\nTools to support communication, collaboration and to securely store your data\nKeeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.\n5. International Transfers\nYour data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.\n6. Security\nWe implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.\n7. Retention\nWe keep your data for 24 months from your last application activity, then delete or anonymize it.\nExceptions:\nYou opt into our talent database for further retention by providing consent (extended retention)\nYou're hired (transfers to employee records)\n8. Your Rights\nYou have the following rights and can contact us at the email below to exercise them:\nAccess, correct, or delete your data, subject to applicable law and retention requirements\nObject to or restrict processing\nWithdraw consent (where applicable)\nRequest data portability\nLodge a complaint with your data protection authority\nIf you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.\nWhen you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.\n9. Automated Decisions\nKeeper does not make hiring decisions using solely automated processing.\n10. Contact - Candidates can send privacy questions to: privacy@keepersecurity.com\nTo apply: https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Quality Assurance",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "c8f4814a-16e5-4f31-92e7-82a25d11dc78",
-   "createdAt": "2026-11-30T12:48:47+00:00",
-   "requiredSkills": "lead, engineer, enterprise, platform, headquarters, remote, description, keeper, security, hiring, connection, team",
-   "postedAt": "2026-11-30",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "5945b46a1fc1c69e",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
-    }
-   ],
-   "matchScore": 69,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 67,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Lead)"
    ],
    "discoveredBy": "rss"
   },
@@ -1352,7 +1266,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 65,
@@ -1368,135 +1282,6 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, Machine Learning",
-   "company": "Ping Identity",
-   "description": "Headquarters: USA - Remote\nAbout Ping Identity:\nAt Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.\nOur intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.\nWhile protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture. We champion every identity. One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work.\nWe're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management.\nThe Ping Identity Data Platform team is building the next generation of enterprise AI governance capabilities to enable secure, scalable, and responsible adoption of AI agents. The team is evolving governance frameworks, platforms, and operational processes to manage AI agents across the enterprise, addressing key areas such as security, compliance, identity, risk management, and responsible AI.\nAs part of our data platform team, you will help define and implement capabilities for agent discovery, lifecycle governance, policy enforcement, observability, and secure integration of AI agents, tools, MCP servers, and enterprise resources. You will work on taking governance concepts from design to reality in a fast-paced, collaborative, cross-functional environment, partnering with engineering, security, compliance, and product teams to shape the future of AI adoption.\nYou Will:\nDesign, develop, and maintain AI agent governance capabilities across AI platforms like Amazon Bedrock, Google Vertex AI, Microsoft Copilot, Azure AI Foundry etc.\nLeverage AI coding assistants and agentic development tools to accelerate delivery while maintaining a strong focus on clear requirements, modular design, observability, maintainability, and code quality.\nDrive the evolution of core Identity Governance capabilities—including certifications, lifecycle management, workflows, and Separation of Duties (SoD)—by enhancing existing functionality, improving performance and scalability, and delivering incremental features that strengthen enterprise identity governance.\nPartner closely with Support and customer-facing teams to troubleshoot and resolve customer issues, drive timely solutions, improve product reliability, and deliver a positive customer experience that builds trust and customer delight.\nEnsure Ops readiness and observability for the features shipped, by implementing logging, metrics, monitoring, and alerts.\nDocument architecture, governance processes, operational procedures, and engineering best practices for AI agents.\nYou Have:\nBachelor's degree in Computer Science, Software Engineering, ML Engineering , or equivalent practical experience.\nHands-on coding experience in developing enterprise and cloud applications using Java and Python\n6+ years of experience in ML Engineering- related software engineering roles, with hands-on experience in ML algorithms such as FP-Growth , techniques such as Market Basket Analysis, data ingestion, data preparation, data processing, and building scalable data pipelines using frameworks such as Apache Spark, Apache Beam, or Apache Flink.\nExperience with BigQuery, SQL, NoSQL databases, and Elasticsearch .\nExperience designing, optimizing, and troubleshooting analytical queries.\nHands-on experience building and maintaining ETL pipelines and large-scale data processing solutions.\nFamiliarity with structured and unstructured data management concepts.\nGood understanding of distributed data systems and data integration patterns.\nStrong analytical, problem-solving, and communication skills.\nFamiliarity with AWS and/or GCP cloud platforms\nBonus Points If You Have:\nExposure to Identity Governance (IGA) concepts.\nExperience building MCP servers and AI agents using popular frameworks such as LangGraph and LlamaIndex.\nExperience with containerization and orchestration technologies such as Docker and Kubernetes.\nExperience with CI/CD pipelines and DevOps practices.\nExperience building enterprise-scale distributed systems.\nExperience mentoring engineers and leading technical initiatives.\nCompensation Range: $132,000–$170,000\nIn accordance with Colorado’s Equal Pay for Equal Work Act (SB 19-085) the approximate compensation range for this role in Colorado is listed above. Final compensation for this role will be determined by various factors, such as knowledge, skills, and abilities.\nLife at Ping:\nWe believe in and facilitate a flexible, collaborative work environment. We’re growing quickly, but remain true to the innovative, can-do startup values that got us here. Most importantly, we keep hiring talented, smart, fun, and genuinely nice people because that’s who we want to succeed with every day.\nHere are just a few of the things that make Ping special:\nA company culture that empowers you to do your best work.\nEmployee Resource Groups that create a sense of belonging for everyone.\nRegular company and team bonding events.\nCompetitive benefits and perks.\nGlobal volunteering and community initiatives\nOur Benefits:\nGenerous PTO & Holiday Schedule\nParental Leave\nProgressive Healthcare Options\nRetirement Programs\nOpportunity for Education Reimbursement\nCommuter Offset (Specific locations)\nPing is the collective sum of all our individual experiences, backgrounds and influences and we pride ourselves in growing and learning together. We are committed to building an inclusive and diverse environment where everyone’s individuality is respected and everyone has an Identity. In recruiting for new colleagues, we welcome the unique contributions you can bring and encourage you to be your best self.\nWe are an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected Veteran Status, or any other characteristic protected by applicable federal, state, or local law.\nTo apply: https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "d6baa3aa-f244-4757-8f4b-2e33a13520e8",
-   "createdAt": "2026-12-05T19:01:35+00:00",
-   "requiredSkills": "staff, engineer, machine, learning, headquarters, usa, remote, about, identity, believe, making, digital",
-   "postedAt": "2026-12-05",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "8c69c55cb03af259",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
-    }
-   ],
-   "matchScore": 65,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 50,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Executive I – Costing, Budgeting & MIS (Factory)",
-   "company": "M&J Group",
-   "description": "Position: Executive I – Costing, Budgeting & MIS (Factory)\nCompany: M&J Group\nJob Location: Gazipur\nEducation: B.Com / BBA / M.Com / MBA in Accounting, Finance or Management; CMA / CA (partly qualified or intermediate) is a plus\nExperience: 2 to 5 years in costing, budgeting or cost accounting in the RMG / textile sector\nHow to Apply: Online via the QR code on the circular, or email ishrat_jerin@mj-group.com / fahim_nabi@mj-group.com (subject: Executive I – Costing)\nDeadline: Not mentioned in the circular\nAbout the Role\nM&J Group, a denim and apparel manufacturer, is hiring an Executive I for costing, budgeting and MIS at its Gazipur factory.\nCore Responsibilities\nPrepare annual and monthly budgets for production, materials, wages, overheads and utilities\nPrepare monthly BvA reports and analyse variances\nPrepare pre-costing and post-costing for buyer orders (fabric, trims, CM, wastage, freight)\nCalculate cost per piece, per dozen and per style against buyer FOB prices\nPrepare MIS reports and dashboards for management and directors\nRequirements\nB.Com / BBA / M.Com / MBA in Accounting, Finance or Management\nCMA / CA (partly qualified or intermediate) is a plus\n2 to 5 years in costing, budgeting or cost accounting in RMG / textile\nAbout M&J Group\nM&J Group is a denim and apparel manufacturer in Bangladesh with eight sister concerns.\nHow to Apply\nInterested candidates can apply through the Apply online through the QR code on M&J’s circular, or email the resume to ishrat_jerin@mj-group.com / fahim_nabi@mj-group.com with the subject “Executive I – Costing” using the Apply Now button. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , Apply online through the QR code on M&J’s circular, or email the resume to ishrat_jerin@mj-group.com / fahim_nabi@mj-group.com with the subject “Executive I – Costing”\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "MIS",
-   "location": "Gazipur, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/executive-i-costing-budgeting-mis-factory-mj-group/",
-   "status": "Awaiting Review",
-   "id": "d78b1d79-3b16-4149-874f-f70c9c03ff7a",
-   "createdAt": "2026-11-17T11:24:48+00:00",
-   "requiredSkills": "executive, costing, budgeting, mis, factory, group, location, gazipur, education, b.com, bba, m.com",
-   "postedAt": "2026-11-17",
-   "deadline": "2026-12-17",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "2 Years",
-   "area": "Gazipur",
-   "distanceKm": 26.4,
-   "fingerprint": "d4707a1c14e98e11",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/executive-i-costing-budgeting-mis-factory-mj-group/",
-     "found_at": "2026-12-10T01:13:58+00:00"
-    }
-   ],
-   "matchScore": 64,
-   "scoreParts": {
-    "title": 100,
-    "level": 55,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Gazipur is about 26.4 km out, past your 10 km limit"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Executive, Operations (Mouchak Factory)",
-   "company": "Marico Bangladesh",
-   "description": "Position: Executive – Operations\nCompany: Marico Bangladesh Limited\nJob Location: Mouchak Factory (Kaliakair, Gazipur)\nEducation: B.Sc. in Electrical, Mechanical or Chemical Engineering\nExperience: 2+ years in manufacturing production\nHow to Apply: Marico Bangladesh’s own LinkedIn job listing\nDeadline: Not mentioned, apply early\nAbout the Role\nMarico Bangladesh is hiring an Executive – Operations at its Mouchak Factory to drive production, maintenance, safety and continuous improvement.\nCore Responsibilities\nLead shift-wise manufacturing operations and hit production targets through KPI monitoring\nDrive TPM, preventive maintenance and breakdown reduction (5 Why, FMECA)\nStrengthen workplace safety: risk assessment and incident investigation\nManage internal and external audits for quality and compliance\nWork with QA, HR and Commercial teams on continuous improvement\nRequirements\nB.Sc. in Electrical, Mechanical or Chemical Engineering\n2+ years of experience in manufacturing production\nStrong troubleshooting and maintenance skills\nAbout Marico Bangladesh\nMarico Bangladesh Limited is the Bangladesh arm of Marico, maker of Parachute and other leading consumer brands.\nHow to Apply\nInterested candidates can apply through the Marico Bangladesh’s own LinkedIn job listing (apply there) using the Apply Now button. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , Marico Bangladesh’s own LinkedIn job listing (apply there)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Application Support",
-   "location": "Gazipur, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/executive-operations-mouchak-factory-marico-bangladesh/",
-   "status": "Awaiting Review",
-   "id": "1f75bd68-1ad7-425b-b162-9340b85bde08",
-   "createdAt": "2026-11-16T20:45:43+00:00",
-   "requiredSkills": "executive, mouchak, factory, marico, bangladesh, limited, location, kaliakair, gazipur, education, b.sc., electrical",
-   "postedAt": "2026-11-16",
-   "deadline": "2026-12-16",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "2 Years",
-   "area": "Gazipur",
-   "distanceKm": 26.4,
-   "fingerprint": "ad4c538cfdb8b37e",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/executive-operations-mouchak-factory-marico-bangladesh/",
-     "found_at": "2026-12-10T01:13:58+00:00"
-    }
-   ],
-   "matchScore": 64,
-   "scoreParts": {
-    "title": 100,
-    "level": 55,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Gazipur is about 26.4 km out, past your 10 km limit"
-   ],
-   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Staff Software Engineer, Cloud Infrastructure",
@@ -1524,7 +1309,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1567,7 +1352,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1610,12 +1395,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1658,7 +1443,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1701,7 +1486,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1744,7 +1529,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1787,7 +1572,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1830,7 +1615,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 61,
@@ -1873,7 +1658,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1916,7 +1701,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 61,
@@ -1959,7 +1744,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -2002,7 +1787,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2045,7 +1830,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2089,7 +1874,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2133,7 +1918,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2175,17 +1960,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2229,12 +2014,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2277,7 +2062,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 57,
@@ -2320,7 +2105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 57,
@@ -2363,7 +2148,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2406,7 +2191,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2449,7 +2234,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 57,
@@ -2493,7 +2278,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 57,
@@ -2536,7 +2321,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-12-10T01:13:54+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 57,
@@ -2580,7 +2365,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-mis-runner-motors/",
-     "found_at": "2026-12-10T01:13:58+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 57,
@@ -2622,7 +2407,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 57,
@@ -2665,7 +2450,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 57,
@@ -2708,7 +2493,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 57,
@@ -2751,7 +2536,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2794,7 +2579,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-12-10T01:13:54+00:00"
+     "found_at": "2026-12-10T17:35:29+00:00"
     }
    ],
    "matchScore": 53,
@@ -2838,7 +2623,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sr-executive-medico-marketing-aci/",
-     "found_at": "2026-12-10T01:13:58+00:00"
+     "found_at": "2026-12-10T17:35:32+00:00"
     }
    ],
    "matchScore": 53,
@@ -2882,7 +2667,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -2925,7 +2710,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -2968,7 +2753,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3011,7 +2796,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3054,12 +2839,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 53,
@@ -3102,7 +2887,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-officer-executive-officer-it-governance-information-technology-city-bank-plc/",
-     "found_at": "2026-12-10T01:13:52+00:00"
+     "found_at": "2026-12-10T17:35:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -3146,7 +2931,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3189,7 +2974,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:49+00:00"
     }
    ],
    "matchScore": 53,
@@ -3231,7 +3016,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 53,
@@ -3274,7 +3059,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3317,7 +3102,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3360,7 +3145,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3403,7 +3188,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3446,12 +3231,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3494,7 +3279,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3537,7 +3322,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3580,7 +3365,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3623,7 +3408,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3667,7 +3452,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3711,50 +3496,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, Ads Agent Infra",
-   "company": "Pinterest",
-   "description": "Headquarters: San Francisco, CA, US; Remote, US\nAbout Pinterest:\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.\nAt Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.\nThrough our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here .\nAs a Staff Software Engineer on the Ads Agent Infrastructure team, you'll build and scale the foundation powering Pinterest's stateful AI agents across monetization and advertiser platforms. You'll drive the technical direction for distributed agent architectures, memory services and execution engines that enable engineering teams across Pinterest to deploy resilient agentic workflows.\nWhat you’ll do:\nArchitect, build and maintain durable execution platforms supporting crash-recoverable, stateful AI agent workflows.\nDesign standardized Model Context Protocol (MCP) servers, SDKs and agent runtime interfaces for cross-functional engineering adoption.\nEstablish LLM observability, execution tracing, prompt versioning and token-based cost governance across multi-agent systems.\nDrive technical strategy and write foundational design docs that align infrastructure, security and product teams.\nUse AI to accelerate design prototyping, documentation and code iteration while applying judgment and verification to ensure correctness and quality.\nAutomate repeatable testing, evaluation and grader pipelines for agent skills and memory services.\nWhat we’re looking for:\nMinimum of 8 years of software engineering experience with expertise in distributed systems, microservices and durable execution engines (e.g., Restate, Temporal or Step Functions).\nHands-on experience with LLM agent frameworks and runtime internals, including LangGraph, DeepAgents or Claude Agent SDK.\nExpertise in setting technical direction for platform abstractions and driving cross-functional alignment across infrastructure, security and product teams.\nExperience in service identity, multi-tenant security (mTLS, SPIFFE) and LLM observability or cost governance frameworks.\nDemonstrated ability to use AI to improve speed and quality in your day-to-day workflow for relevant outputs.\nStrong track record of critical evaluation and verification of AI-assisted work, including testing, source-checking and peer code review.\nHigh integrity and ownership: you protect sensitive data, avoid over-reliance on AI and remain accountable for final decisions and deliverables.\nBachelor’s or Master’s degree in Computer Science, a related field or equivalent experience.\nRelocation Statement :\nThis position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.\nIn-Office Requirement Statement :\nWe recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.\nThis role will need to be in the office for in-person collaboration 1-2 times every quarter and therefore needs to be in a commutable distance from the following office: San Francisco or Palo Alto Office.\n#LI-HYBRID\n#LI-KK6\nAt Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.\nInformation regarding the culture at Pinterest and benefits available for this position can be found here .\nUS based applicants only\n$208,454 — $364,795 USD\nOur Commitment to Inclusion:\nPinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.\nBy submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.\nTo apply: https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "484c6b03-2ecd-4062-9472-ef6d6e0582c6",
-   "createdAt": "2026-12-10T01:14:03+00:00",
-   "requiredSkills": "staff, engineer, ads, agent, infra, headquarters, san, francisco, remote, about, pinterest, millions",
-   "postedAt": "2026-12-09",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "cae90f30c68d8348",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 53,
@@ -3797,7 +3539,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 53,
@@ -3839,7 +3581,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 53,
@@ -3881,7 +3623,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-10T01:14:03+00:00"
+     "found_at": "2026-12-10T17:35:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -3923,7 +3665,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3966,7 +3708,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-10T01:14:22+00:00"
+     "found_at": "2026-12-10T17:35:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -4009,7 +3751,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
+     "found_at": "2026-12-10T17:35:41+00:00"
     }
    ],
    "matchScore": 53,
@@ -4022,49 +3764,6 @@
    "priority": "C",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Senior QA Analyst, Privileged Access Management",
-   "company": "Keeper Security",
-   "description": "Headquarters: Remote, US\nDescription\nKeeper is hiring a talented Senior QA Analyst to join our Privileged Access Management (PAM) team, working closely with platform-level integrations that span Keeper Secrets Manager (KSM). This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas.\nKeeper’s cybersecurity software is trusted by millions of users and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help ensure the quality, reliability, and security of Keeper’s enterprise access management platform.\nAbout Keeper\nKeeper Security is transforming cybersecurity for organizations globally with zero-trust privileged access management built with end-to-end encryption. Keeper’s cybersecurity solutions are FedRAMP and StateRAMP Authorized, SOC 2 compliant, FIPS 140-2 validated, as well as ISO 27001, 27017 and 27018 certified. Keeper deploys in minutes, not months, and seamlessly integrates with any tech stack to prevent breaches, reduce help desk costs and ensure compliance. Trusted by millions of individuals and thousands of organizations, Keeper is the leader for password, passkey and secrets management, privileged access, secure remote access and encrypted messaging. Learn how our zero-trust and zero-knowledge solutions defend against cyber threats at KeeperSecurity.com .\nAbout the Role\nAs a Senior QA Analyst focused on Privileged Access Management, you will validate complex workflows that span cloud infrastructure, identity providers, CI/CD systems, and enterprise operating environments. This role emphasizes integration testing, security-focused validation, and system-level quality across PAM and KSM capabilities, rather than isolated feature testing. You will design and execute comprehensive test strategies, analyze system behavior across environments, and collaborate closely with engineering, product, and security teams to ensure Keeper’s PAM platform meets high standards for reliability, interoperability, and security.\nResponsibilities\nDevelop, execute, and maintain comprehensive test plans and test cases for PAM and platform-level KSM integrations\nPerform integration testing across cloud providers (AWS, Azure, GCP), IAM platforms (Okta, Ping Identity, Active Directory), and CI/CD systems (Jenkins, GitLab, Azure DevOps)\nValidate PAM functionality across Windows, Linux, databases, and hybrid infrastructure environments\nIdentify, document, and validate defects, collaborating with engineering and product teams to drive resolution\nExecute security-focused validation workflows to ensure expected access controls, policy enforcement, and audit behaviors\nPerform reliability, stress, and fault-tolerance testing for PAM services and workflows\nAnalyze logs, errors, and system behavior to diagnose failures and identify root causes\nContribute to automated test coverage in collaboration with engineering teams\nRecommend improvements to enhance product usability, resilience, and security\nMaintain clear documentation of testing procedures, results, and reproducible steps\nStay current with industry trends and best practices in privileged access and secrets management\nRequirements\n5+ years of experience in QA or software testing, including at least 2 years focused on security, PAM, or infrastructure-oriented products\nStrong understanding of PAM concepts, secrets management, and enterprise security practices\nExperience testing integrations with cloud platforms (AWS, Azure, GCP) and CI/CD systems\nFamiliarity with IAM solutions such as Okta, Ping Identity, or Active Directory\nWorking knowledge of Windows and Linux operating systems\nAbility to read and reason about code in languages such as Java, JavaScript, Python, Go, or .NET for validation purposes\nStrong analytical, troubleshooting, and communication skills\nAbility to collaborate effectively across engineering, QA, product, and security teams\nBachelor’s degree in Computer Science, MIS, or equivalent practical experience\nPreferred Qualifications\nExperience with cloud-native or serverless environments\nFamiliarity with secure software development and data protection practices\nExperience with scripting languages or test automation frameworks\nExperience working in Agile development environments\nBenefits\nMedical, Dental & Vision (inclusive of domestic partnerships)\nEmployer Paid Life Insurance & Employee/Spouse/Child Supplemental life\nVoluntary Short/Long Term Disability Insurance\n401K (Roth/Traditional)\nA generous PTO plan that celebrates your commitment and seniority (including paid Bereavement/Jury Duty, etc)\nAbove market annual bonuses\nKeeper Security, Inc. is an equal opportunity employer and participant in the U.S. Federal E-Verify program. We celebrate diversity and are committed to creating an inclusive environment for all employees.\nClassification: Exempt\nKeeper Candidate Privacy Notice\nThis notice explains how Keeper Security processes your personal data during recruitment. Depending on the role and location, the Controller of personal data (the organization responsible for determining why and how personal data is processed) will be Keeper Security Inc. (US), Keeper Security EMEA Ltd. (Ireland), or Keeper Security APAC K.K (Japan).\n1. Data We Collect\nInformation You provide:\nContact details, CV/resume, cover letter\nEmployment history, qualifications, work eligibility\nApplication responses and uploaded documents\nInformation We generate:\nInterview notes, assessments, communications\nScheduling information\nInformation From Others:\nRecruiter/referral information who submit your profile\nReferences (with your consent, before final offer)\nPublic professional profiles\nBackground verification (post offer)\nVoluntary Diversity and Equal Opportunity Information\nWe may ask you to voluntarily provide diversity information including race/ethnicity, gender, disability status and veteran status (US). Providing this information is optional and Keeper collects this data in order to comply with EEOC and similar requirements\n2. How We Use Your Data\nAssess your application and suitability\nManage interviews and recruitment workflow\nConsider you for other/future roles (we may seek your consent to keep your information on our systems beyond the retention period specified)\nComply with employment law obligations\n3. Legal Basis\nLegitimate Interests (recruitment management, security and integrity of the hiring process)\nContracting steps (for progressed candidates)\nLegal and regulatory compliance obligations; explicit consent where required\n4. Who We Share Information With\nInternal:\nHR, hiring managers, interviewers*, IT support for system administration\n*Note - diversity and equal opportunity data is not shared with hiring managers.\nThird Parties:\nService providers who assist with:\nApplicant tracking, recruitment systems and assessment providers\nBackground verification vendors (post offer)\nRecruitment agencies (where applicable)\nTools to support communication, collaboration and to securely store your data\nKeeper ensures that all our third parties are contractually bound to protect your personal data with adequate safeguards in place.\n5. International Transfers\nYour data may be accessed by Keeper entities globally as needed for the purposes of hiring and decision making. We protect any such data transfer between Keeper entities using appropriate safeguards under applicable data protection laws.\n6. Security\nWe implement appropriate technical and organizational measures to protect your data, consistent with our industry leading security standards.\n7. Retention\nWe keep your data for 24 months from your last application activity, then delete or anonymize it.\nExceptions:\nYou opt into our talent database for further retention by providing consent (extended retention)\nYou're hired (transfers to employee records)\n8. Your Rights\nYou have the following rights and can contact us at the email below to exercise them:\nAccess, correct, or delete your data, subject to applicable law and retention requirements\nObject to or restrict processing\nWithdraw consent (where applicable)\nRequest data portability\nLodge a complaint with your data protection authority\nIf you become an employee, your rights regarding your employee record are governed by our internal Employee Privacy Notice and certain data will be retained as required under relevant laws such as employment or tax law.\nWhen you request access to your personal data, some information may be redacted if it includes the personal data of other individuals or information that we must protect in order to preserve their privacy rights.\n9. Automated Decisions\nKeeper does not make hiring decisions using solely automated processing.\n10. Contact - Candidates can send privacy questions to: privacy@keepersecurity.com\nTo apply: https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Quality Assurance",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "992e6e73-b2af-4602-a64d-dee589500396",
-   "createdAt": "2026-12-09T15:51:13+00:00",
-   "requiredSkills": "senior, analyst, privileged, access, headquarters, remote, description, keeper, hiring, talented, pam, team",
-   "postedAt": "2026-12-09",
-   "deadline": null,
-   "salaryMin": 2000,
-   "salaryMax": 140000,
-   "salaryText": "Tk 2,000 - 140,000",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "31dd1970ae07ed33",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-qa-analyst-privileged-access-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-10T01:14:07+00:00"
-    }
-   ],
-   "matchScore": 48,
-   "scoreParts": {
-    "title": 67,
-    "level": 10,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Starts at Tk 2,000, below your Tk 20,000 floor",
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
