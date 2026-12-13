@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-12T17:38:50+00:00",
+ "generatedAt": "2026-12-13T02:32:03+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 18,
+    "found": 19,
     "errors": [],
     "raw": 300
    },
@@ -43,9 +43,9 @@
     "raw": 0
    },
    "rss": {
-    "found": 90,
+    "found": 95,
     "errors": [],
-    "raw": 1679
+    "raw": 1715
    },
    "careers": {
     "found": 0,
@@ -59,13 +59,13 @@
    }
   },
   "counts": {
-   "total": 87,
-   "new": 1,
+   "total": 92,
+   "new": 4,
    "expired": 1,
-   "duplicatesFolded": 20,
-   "priorityA": 13,
+   "duplicatesFolded": 21,
+   "priorityA": 14,
    "priorityB": 11,
-   "priorityC": 63
+   "priorityC": 67
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -76,7 +76,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-12T17:38:50+00:00"
+  "ranAt": "2026-12-13T02:32:03+00:00"
  },
  "jobs": [
   {
@@ -105,7 +105,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 83,
@@ -147,7 +147,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-relationship-officer-branch-sales-retail-sme-banking-eastern-bank-plc/",
-     "found_at": "2026-12-12T17:37:57+00:00"
+     "found_at": "2026-12-13T02:31:07+00:00"
     }
    ],
    "matchScore": 83,
@@ -187,7 +187,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 83,
@@ -201,6 +201,48 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee Officer – SCM",
+   "company": "RFL Group",
+   "description": "Position: Management Trainee Officer – SCM\nCompany: RFL Group\nVacancies: 20\nJob Location: Anywhere in Bangladesh\nEducation: BSc in IPE/ME/EEE/ChE/MTE, or a bachelor’s / MBA in Supply Chain Management, Accounting, AIS, International Business, Finance & Banking, Management or a relevant discipline\nExperience: At most 2 years; freshers are encouraged\nAge: 22 to 30 years\nHow to Apply: Online through the bdjobs.com circular\nDeadline: 17 December 2026\nAbout the Role\nRFL Group is taking 20 Management Trainee Officers in supply chain: procurement, logistics, production planning and inventory.\nCore Responsibilities\nSupport and oversee end-to-end supply chain operations\nWork across procurement and logistics\nSupport production planning\nSupport inventory management in a manufacturing environment\nRequirements\nBSc in IPE, ME, EEE, ChE or MTE, or bachelor’s / MBA in SCM, Accounting, AIS, International Business, Finance & Banking or Management\nFreshers are encouraged; at most 2 years of experience\nAge 22 to 30 years\nStrong analytical, problem-solving and communication skills\nAbout RFL Group\nRFL Group, part of PRAN-RFL, is one of Bangladesh’s largest manufacturers of plastics, light engineering, bicycles, building materials and household goods.\nHow to Apply\nInterested candidates can apply through the bdjobs.com circular (online apply) using the Apply Now button. The application deadline is 17 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , bdjobs.com circular (online apply)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
+   "status": "Awaiting Review",
+   "id": "0b359d37-dfee-41ff-a0f0-273ad67b93b1",
+   "createdAt": "2026-11-18T10:57:55+00:00",
+   "requiredSkills": "trainee, officer, scm, rfl, group, vacancies, location, anywhere, bangladesh, education, bsc, ipe/me/eee/che/mte",
+   "postedAt": "2026-11-18",
+   "deadline": "2026-12-17",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "57f363f52bd75685",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-scm-rfl-group/",
+     "found_at": "2026-12-13T02:31:13+00:00"
+    }
+   ],
+   "matchScore": 83,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -230,62 +272,62 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-12T17:38:20+00:00"
+     "found_at": "2026-12-13T02:31:26+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-12T17:38:20+00:00"
+     "found_at": "2026-12-13T02:31:26+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-12T17:38:20+00:00"
+     "found_at": "2026-12-13T02:31:26+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-12T17:38:20+00:00"
+     "found_at": "2026-12-13T02:31:26+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-12T17:38:20+00:00"
+     "found_at": "2026-12-13T02:31:27+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-12T17:38:20+00:00"
+     "found_at": "2026-12-13T02:31:27+00:00"
     }
    ],
    "matchScore": 83,
@@ -327,7 +369,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/intern-business-analyst-anwar-group/",
-     "found_at": "2026-12-12T17:37:57+00:00"
+     "found_at": "2026-12-13T02:31:07+00:00"
     }
    ],
    "matchScore": 75,
@@ -369,7 +411,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 75,
@@ -411,7 +453,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 75,
@@ -453,7 +495,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 75,
@@ -495,7 +537,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 75,
@@ -537,7 +579,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 75,
@@ -579,7 +621,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 75,
@@ -621,7 +663,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-programme-shanta/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 75,
@@ -664,7 +706,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2026-12-12T17:37:57+00:00"
+     "found_at": "2026-12-13T02:31:07+00:00"
     }
    ],
    "matchScore": 75,
@@ -706,7 +748,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gitlab-executive-assistant-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-     "found_at": "2026-12-12T17:38:24+00:00"
+     "found_at": "2026-12-13T02:31:38+00:00"
     }
    ],
    "matchScore": 71,
@@ -748,7 +790,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:17+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 71,
@@ -790,7 +832,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:14+00:00"
     }
    ],
    "matchScore": 66,
@@ -832,7 +874,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-software-engineer-financial-data-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 66,
@@ -874,7 +916,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 66,
@@ -916,7 +958,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 66,
@@ -958,12 +1000,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 66,
@@ -1005,12 +1047,12 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-eo-to-favp-sbac-bank-investment/",
-     "found_at": "2026-12-12T17:38:00+00:00"
+     "found_at": "2026-12-13T02:31:10+00:00"
     },
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
-     "found_at": "2026-12-12T17:38:00+00:00"
+     "found_at": "2026-12-13T02:31:10+00:00"
     }
    ],
    "matchScore": 64,
@@ -1052,7 +1094,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-     "found_at": "2026-12-12T17:38:00+00:00"
+     "found_at": "2026-12-13T02:31:10+00:00"
     }
    ],
    "matchScore": 64,
@@ -1095,7 +1137,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-sales-marketing-front-office-support-service-epyllion-group/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 62,
@@ -1137,7 +1179,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mis-officer-card-retail-recovery-jo-to-officer-premier-bank/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:10+00:00"
     }
    ],
    "matchScore": 62,
@@ -1180,7 +1222,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-jr-executive-accounts-finance-snowtex-group/",
-     "found_at": "2026-12-12T17:37:57+00:00"
+     "found_at": "2026-12-13T02:31:07+00:00"
     }
    ],
    "matchScore": 75,
@@ -1222,7 +1264,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 71,
@@ -1264,7 +1306,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 65,
@@ -1307,7 +1349,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 65,
@@ -1350,7 +1392,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1393,7 +1435,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1436,12 +1478,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1484,7 +1526,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1527,7 +1569,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1570,7 +1612,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1613,7 +1655,50 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
+    }
+   ],
+   "matchScore": 61,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Engineer, Big Data Storage",
+   "company": "Pinterest",
+   "description": "Headquarters: Palo Alto, CA, US; Remote, US\nAbout Pinterest:\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.\nAt Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.\nThrough our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here .\nWe’re looking for a Staff Software Engineer to help build the next generation of Pinterest’s big data storage platform. You’ll work on some of the most exciting big data open source technologies — especially Apache Iceberg — at exabyte scale to power the data infrastructure that helps Pinners discover and do what they love.\nAs a Staff Software Engineer, you’ll serve as a technical leader and hands-on contributor, designing and building highly scalable storage systems for Pinterest’s data lake. You’ll partner closely with teams across data, ML/AI, analytics, and infrastructure to evolve our storage and metadata management capabilities, enabling efficient, reliable, and governed access to data at massive scale.\nWhat you’ll do:\nDesign, implement, and optimize Pinterest’s exabyte-scale data lake storage platform.\nLead complex technical projects and initiatives for data lake storage and metadata management, driving them from architecture through execution.\nCollaborate with stakeholders and partner teams across the organization to design storage and metadata layer technologies that unlock big data and ML/AI innovations.\nBuild storage capabilities that efficiently support large-scale ML/AI workloads, including high-throughput data access, schema evolution, and large-scale column backfills.\nShape the long-term technical direction for scalable, reliable, and efficient big data storage systems.\nEngage with and contribute to open source communities such as Apache Iceberg, Spark, and Flink to help address Pinterest’s scaling challenges.\nWhat we’re looking for:\n8+ years of relevant industry experience designing and building large-scale production distributed systems.\nStrong experience designing and maintaining scalable storage, metadata, or data lake infrastructure.\nExperience building storage capabilities for large-scale ML/AI or analytics workloads, including high-throughput data access, schema evolution, and large-scale column backfills.\nDeep knowledge with building distributed systems, data storage systems, and production infrastructure.\nExperience with big data technologies such as Apache Iceberg, Spark, Flink, Presto/Trino, Hive, or similar systems.\nProficiency in programming languages like Java, Scala, or Python.\nProven ability to lead complex technical initiatives and influence architecture across teams.\nStrong collaboration, communication, and problem-solving skills, with a drive for technical excellence and innovation.\nBachelor’s degree in a relevant field such as Computer Science, or equivalent experience\nIn-Office Requirement Statement:\nWe let the type of work you do guide the collaboration style. That means we're not always working in an office, but we continue to gather for key moments of collaboration and connection.\nThis role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.\nRelocation Statement:\nThis position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.\n#LI-HYBRID\n#LI-AH2\nAt Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.\nInformation regarding the culture at Pinterest and benefits available for this position can be found here .\nUS based applicants only\n$177,185 — $364,795 USD\nOur Commitment to Inclusion:\nPinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.\nBy submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.\nTo apply: https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "status": "Awaiting Review",
+   "id": "2bc837ba-1228-4000-92a8-0c563155faf4",
+   "createdAt": "2026-12-13T02:31:18+00:00",
+   "requiredSkills": "staff, engineer, big, storage, headquarters, palo, alto, remote, about, pinterest, millions, people",
+   "postedAt": "2026-12-12",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "6c38427a85e57335",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1656,7 +1741,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1699,7 +1784,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:29+00:00"
+     "found_at": "2026-12-13T02:31:39+00:00"
     }
    ],
    "matchScore": 61,
@@ -1742,7 +1827,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:17+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1785,7 +1870,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1828,7 +1913,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:29+00:00"
+     "found_at": "2026-12-13T02:31:39+00:00"
     }
    ],
    "matchScore": 61,
@@ -1871,7 +1956,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -1914,7 +1999,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -1957,7 +2042,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2001,7 +2086,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2045,7 +2130,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2087,17 +2172,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2141,12 +2226,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2189,7 +2274,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2232,7 +2317,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2275,7 +2360,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2318,7 +2403,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2332,6 +2417,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Quality Engineer",
+   "company": "Ping Identity",
+   "description": "Headquarters: CA - Remote\nAbout Ping Identity:\nAt Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.\nOur intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.\nWhile protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture. We champion every identity. One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work.\nWe're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management.\nWe’re looking for an experienced Staff Software Quality Engineer to join the PingOne Neo team and help elevate the quality of our backend services, frontend SDKs, and applications (native and web). In this role, you’ll collaborate closely with engineers across disciplines to enhance existing automation frameworks and develop new ones from the ground up. You’ll play a critical part in ensuring product stability and performance by designing and implementing robust automated tests, while also contributing to manual testing efforts when needed. Reporting to the Engineering Manager, you’ll help define quality standards, mentor peers, and promote a culture of engineering excellence.\nYou Will:\nDesign and develop test automation frameworks for mobile SDKs and applications, Backend APIs and Web UI components\nWrite clean, maintainable test code and review both automation and product code to uphold best practices\nPerform manual testing to ensure comprehensive coverage and product stability\nTroubleshoot and reproduce complex issues across distributed systems and collaborate with third-party vendors on support and resolution\nCommunicate test strategies, plans, and quality metrics effectively to stakeholders\nOperate in an Agile/Scrum environment, contributing to fast-paced product delivery\nYou Have:\nBachelor’s or Master’s degree in Computer Science, Engineering, or equivalent technical experience\n5-8 years of experience building automated test suites for distributed systems, public APIs, or HTTP/REST/JSON-based services in a CI environment\n5+ years of hands-on development experience with Java\n3+ years of experience with testing tools and frameworks such as Postman, Selenium, Appium, JUnit/TestNG, and JSON\nFamiliarity with the full SDLC and related tools, including version control, build systems, issue tracking, and requirements management\nBonus Points If You Have:\nYou have experience designing and executing end-to-end and integration tests for complex systems\nProven experience testing native mobile applications and SDKs using cloud-based device farms\nYou have knowledge of Decentralized Identity (DCI) and Identity & Access Management (IAM)\nYou’re familiar with infrastructure technologies like Kubernetes, Cassandra, Kafka, or Redis\nIn accordance with Colorado’s Equal Pay for Equal Work Act (SB 19-085) the approximate compensation range for this role in Colorado is listed above. Final compensation for this role will be determined by various factors, such as knowledge, skills, and abilities.\nSalary Range\nIn accordance with Colorado’s Equal Pay for Equal Work Act (SB 19-085) the approximate compensation range for this role in Colorado is listed above. Final compensation for this role will be determined by various factors, such as knowledge, skills, and abilities.\nLife at Ping:\nWe believe in and facilitate a flexible, collaborative work environment. We’re growing quickly, but remain true to the innovative, can-do startup values that got us here. Most importantly, we keep hiring talented, smart, fun, and genuinely nice people because that’s who we want to succeed with every day.\nHere are just a few of the things that make Ping special:\nA company culture that empowers you to do your best work.\nEmployee Resource Groups that create a sense of belonging for everyone.\nRegular company and team bonding events.\nCompetitive benefits and perks.\nGlobal volunteering and community initiatives\nOur Benefits:\nGenerous PTO & Holiday Schedule\nParental Leave\nProgressive Healthcare Options\nRetirement Programs\nOpportunity for Education Reimbursement\nCommuter Offset (Specific locations)\nPing is the collective sum of all our individual experiences, backgrounds and influences and we pride ourselves in growing and learning together. We are committed to building an inclusive and diverse environment where everyone’s individuality is respected and everyone has an Identity. In recruiting for new colleagues, we welcome the unique contributions you can bring and encourage you to be your best self.\nWe are an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex including sexual orientation and gender identity, national origin, disability, protected Veteran Status, or any other characteristic protected by applicable federal, state, or local law.\nTo apply: https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "category": "Software Quality Assurance",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "status": "Awaiting Review",
+   "id": "ba43b1bd-bd16-4c7f-a910-be43990cb279",
+   "createdAt": "2026-12-13T02:31:22+00:00",
+   "requiredSkills": "staff, engineer, headquarters, remote, about, identity, believe, making, digital, experiences, both, secure",
+   "postedAt": "2026-12-12",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "cab205f7d3a3ea83",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+     "found_at": "2026-12-13T02:31:22+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -2361,7 +2489,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -2405,7 +2533,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2448,7 +2576,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2492,7 +2620,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-mis-runner-motors/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -2534,7 +2662,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2577,7 +2705,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:17+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2620,7 +2748,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2663,7 +2791,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:29+00:00"
+     "found_at": "2026-12-13T02:31:39+00:00"
     }
    ],
    "matchScore": 57,
@@ -2706,7 +2834,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-12-12T17:38:08+00:00"
+     "found_at": "2026-12-13T02:31:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -2750,7 +2878,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-sap-abap-berger-paints/",
-     "found_at": "2026-12-12T17:37:57+00:00"
+     "found_at": "2026-12-13T02:31:07+00:00"
     }
    ],
    "matchScore": 53,
@@ -2793,7 +2921,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -2836,7 +2964,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -2879,7 +3007,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -2922,7 +3050,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -2965,12 +3093,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:17+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -3013,7 +3141,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-officer-executive-officer-it-governance-information-technology-city-bank-plc/",
-     "found_at": "2026-12-12T17:38:00+00:00"
+     "found_at": "2026-12-13T02:31:10+00:00"
     }
    ],
    "matchScore": 53,
@@ -3057,7 +3185,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3100,7 +3228,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/collibra-vp-product-marketing-executive-thought-leadership?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-     "found_at": "2026-12-12T17:38:25+00:00"
+     "found_at": "2026-12-13T02:31:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -3142,7 +3270,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:17+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -3185,7 +3313,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:29+00:00"
+     "found_at": "2026-12-13T02:31:39+00:00"
     }
    ],
    "matchScore": 53,
@@ -3228,7 +3356,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:28+00:00"
+     "found_at": "2026-12-13T02:31:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -3271,7 +3399,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-software-engineer-retirement-financial-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3314,7 +3442,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3357,12 +3485,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3405,7 +3533,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3448,7 +3576,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3491,7 +3619,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3534,7 +3662,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3578,7 +3706,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:12+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3622,7 +3750,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -3636,6 +3764,97 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Staff Software Engineer, Edge",
+   "company": "Pinterest",
+   "description": "Headquarters: Palo Alto, CA, US; Remote, US\nAbout Pinterest:\nMillions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\nDiscover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.\nAt Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.\nThrough our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here .\nJob Title: Staff Software Engineer, Edge Team.\nIntro : The Edge team owns the systems (including CDN, TLS, DNS, ingress/egress proxy fleet, and rate limiting) that connect 600M+ users to Pinterest. We're looking for a Staff Software Engineer to lead our efforts to manage automation traffic (such as bots and crawlers) at the Edge, while shaping the future of our rate limiting platform..\nWhat you’ll do:\nBuild Edge systems that combine in-house implementation, open-source software like Envoy proxy, and multiple CDN & DNS providers. Balance what to build, what to leverage from the community, and what to orchestrate across vendors.\nDrive automation traffic management efforts in the Edge space, designing solutions to manage bots and crawlers at scale.\nDesign and implement request processing logic in Envoy to support Edge capabilities such as routing, traffic classification, and enforcement. Write, review, and maintain code written in C++, Golang, and Python.\nCollaborate with CDN vendors and internal platform teams to define integration points.\nStudy internal user pain points with the rate limiting platform and translate findings into a prioritized roadmap.\nMentor engineers within the team and demonstrate technical leadership through design reviews, pairing, and coaching.\nUse AI to accelerate prototyping, analysis, and operational tasks, while applying engineering judgment to verify correctness and production-readiness\nParticipate in oncall for Edge systems and drive incident response, post-mortems, and reliability improvements.\nWhat we’re looking for:\n6+ years of experience in infrastructure, networking, or platform engineering, with a deep focus on traffic management systems (CDN, HTTP gateways, service mesh, or load balancing).\nExperience with bot detection, scraping prevention, or automation traffic management systems is a plus.\nProficiency in C++, Golang, or Python, with experience developing L7 HTTP proxies such as Envoy, Nginx, Varnish, and Traefik.\nDeep understanding of network protocols across L3-L7 and hands-on experience debugging production networking issues at scale.\nExperience gathering requirements from internal users, aligning cross-functional stakeholders, and delivering credible technical plans.\nProven ability to design distributed systems architectures and drive them from proposal through proof of concept to production.\nDemonstrated experience using AI to accelerate engineering workflows (design exploration, code generation, operational analysis), with a clear approach to validating correctness and quality.\nBachelor's, Master's, or PhD degree in Computer Science, Computer Engineering, or a related field, or equivalent experience.\nRelocation Statement :\nThis position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.\nIn-Office Requirement Statement :\nWe recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.\nThis role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in the country.\n#LI-REMOTE\n#LI-KBF\nAt Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.\nInformation regarding the culture at Pinterest and benefits available for this position can be found here .\nUS based applicants only\n$177,185 — $364,795 USD\nOur Commitment to Inclusion:\nPinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.\nBy submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.\nTo apply: https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "status": "Awaiting Review",
+   "id": "b1946275-708f-4c8b-a9d7-42573362cab5",
+   "createdAt": "2026-12-13T02:31:18+00:00",
+   "requiredSkills": "staff, engineer, edge, headquarters, palo, alto, remote, about, pinterest, millions, people, around",
+   "postedAt": "2026-12-12",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "c282fb05b7c9a746",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+     "found_at": "2026-12-13T02:31:18+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Staff)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior Software Engineer, Ads",
+   "company": "Reddit",
+   "description": "Headquarters: Remote - Ontario, Canada\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\nReddit has a flexible workforce! If you happen to live close to one of our physical office locations our doors are open for you to come into the office as often as you'd like. Don't live near one of our offices? No worries: You can apply to work remotely in any country in which we have a physical presence.\nTeam Description\nReddit is poised to rapidly innovate and grow like no other time in its history. We’re currently hiring across three distinct teams:\nAd Safety & Verification Team\nThe mission of the Ads Safety & Verification team is to protect the Reddit ads ecosystem so that users have a safe ads experience and legitimate advertisers trust Reddit. This team builds full stack, high scale products that span Reddit’s consumer-facing apps and ads systems. They own integrations with metrics verification and brand safety partners and operate services that scale to reliably handle tens of millions of requests per day.\nAds Creative Management (ACM) Team\nThe Ads Creative Management team focuses on the tools and systems advertisers use to create and manage their ad content. From images and videos to headlines and full post creatives, they enable efficient creative management and innovation across the campaign lifecycle. They work closely with AI teams to provide intelligent content suggestions and automation, helping advertisers launch high-quality campaigns faster and more effectively.\nBrand Innovation Team\nThe Brand Innovation team drives the development of new ad formats that help advertisers maximize reach and brand impact. They focus on high-visibility, awareness-driven solutions that create memorable experiences for Reddit users. By delivering guaranteed placements and engaging ad interactions, they support major brand initiatives and help advertisers achieve measurable outcomes. Their work includes evolving existing formats and launching entirely new ones to keep Reddit’s ad offerings fresh and competitive.\nRole Description:\nThis is a generalist mid-level backend position within the Ads Organization. Ads is the fuel that powers Reddit’s mission. As a backend engineer on the team, candidates might work on:\nMicroservices and APIs that power our advertiser-facing product, ads.reddit.com\nDistributed systems that ensure the right ad gets shown to the right user at the right time\nBackends that power interactive user experiences on our ads like Polls and Games\nReal time, data intensive systems that measure the performance of our ad campaigns\nInfrastructure that supports all of the above\nTechnologies used on the team include:\nLanguages: Go, Python, Scala\nFrameworks: Spark, Thrift, Baseplate, Kafka\nDatastores: Postgres, BigQuery, Redis, Druid\nTools: Kubernetes, Argo, Docker\nMid-level engineers are expected to absorb best practices and learn exceptionally quickly while being effective core contributors. Engineers at this level must be able to code independently, but may work with senior engineers on the design of complex solutions. The most important skills an engineer at this level must possess are 1) coachability and an eagerness to grow, 2) deep passion for coding, and 3) excellent independent learning skills, all while operating as a fully functioning member of an engineering team.\nResponsibilities:\nWork with product managers to design and implement Ads products.\nCollaborate closely with the platform and data teams while building new features.\nLead the processes needed to improve operational stability, including improving code quality, delivering dashboards and data visualizations.\nBuild extensible components that would align with the product objectives.\nSupport day to day project management tasks including communicating project updates, managing project timelines and overseeing project execution.\nRequired Qualifications:\n3+ years of software development experience in one or more general purpose programming languages (Java, Scala, Go, C++, Python).\nAble to take complete ownership of a feature or project.\nBonus Points:\nExperience working in the Ads domain\nExperience or interest in the advertising business and understanding customer needs\nBenefits:\nGlobal Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support\nFamily Planning Support\nGender-Affirming Care\nMental Health & Coaching Benefits\nComprehensive Medical Benefits & Health Care Spending Account\nRegistered Retirement Savings Plan with matching contributions\nIncome Replacement Programs\nFlexible Vacation & Paid Volunteer Time Off\nGenerous Paid Parental Leave\nIn select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.\nDuring the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors .\nReddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.\nTo apply: https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "status": "Awaiting Review",
+   "id": "2a916cfa-d4d0-458c-8f03-4935a2089f26",
+   "createdAt": "2026-12-13T02:31:18+00:00",
+   "requiredSkills": "senior, engineer, ads, headquarters, remote, ontario, canada, reddit, community, communities., shared, interests",
+   "postedAt": "2026-12-12",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "56056a1d4d3ffe07",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+     "found_at": "2026-12-13T02:31:18+00:00"
+    },
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+     "found_at": "2026-12-13T02:31:22+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
   },
@@ -3665,7 +3884,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -3707,7 +3926,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:17+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -3749,7 +3968,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-12T17:38:13+00:00"
+     "found_at": "2026-12-13T02:31:18+00:00"
     }
    ],
    "matchScore": 53,
@@ -3791,7 +4010,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer-capital-marketplace?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:29+00:00"
+     "found_at": "2026-12-13T02:31:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -3834,7 +4053,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-12T17:38:28+00:00"
+     "found_at": "2026-12-13T02:31:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -3877,7 +4096,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-12T17:38:16+00:00"
+     "found_at": "2026-12-13T02:31:22+00:00"
     }
    ],
    "matchScore": 53,
