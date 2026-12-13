@@ -40,9 +40,9 @@
    "raw": 0
   },
   "rss": {
-   "found": 95,
+   "found": 98,
    "errors": [],
-   "raw": 1715
+   "raw": 1710
   },
   "careers": {
    "found": 0,
@@ -57,11 +57,11 @@
  },
  "counts": {
   "total": 92,
-  "new": 4,
+  "new": 2,
   "expired": 1,
-  "duplicatesFolded": 21,
-  "priorityA": 14,
-  "priorityB": 11,
+  "duplicatesFolded": 24,
+  "priorityA": 13,
+  "priorityB": 12,
   "priorityC": 67
  },
  "filters": {
@@ -73,5 +73,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-13T02:32:03+00:00"
+ "ranAt": "2026-12-13T16:57:04+00:00"
 }
