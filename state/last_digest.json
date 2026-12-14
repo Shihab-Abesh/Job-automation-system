@@ -40,9 +40,9 @@
    "raw": 0
   },
   "rss": {
-   "found": 98,
+   "found": 104,
    "errors": [],
-   "raw": 1710
+   "raw": 1731
   },
   "careers": {
    "found": 0,
@@ -56,13 +56,13 @@
   }
  },
  "counts": {
-  "total": 92,
-  "new": 2,
+  "total": 98,
+  "new": 6,
   "expired": 1,
   "duplicatesFolded": 24,
   "priorityA": 13,
-  "priorityB": 12,
-  "priorityC": 67
+  "priorityB": 14,
+  "priorityC": 71
  },
  "filters": {
   "min_salary_bdt": 20000,
@@ -73,5 +73,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-13T16:57:04+00:00"
+ "ranAt": "2026-12-14T02:18:12+00:00"
 }
