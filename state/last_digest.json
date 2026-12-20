@@ -28,21 +28,19 @@
  ],
  "sources": {
   "bdrecruit": {
-   "found": 21,
+   "found": 24,
    "errors": [],
    "raw": 300
   },
   "jsonld": {
-   "found": 0,
-   "errors": [
-    "BD Tech Jobs: empty or refused response for https://www.bdtechjobs.com/"
-   ],
-   "raw": 0
+   "found": 5,
+   "errors": [],
+   "raw": 20
   },
   "rss": {
-   "found": 74,
+   "found": 71,
    "errors": [],
-   "raw": 1450
+   "raw": 1399
   },
   "careers": {
    "found": 0,
@@ -56,13 +54,13 @@
   }
  },
  "counts": {
-  "total": 80,
-  "new": 0,
-  "expired": 1,
-  "duplicatesFolded": 14,
-  "priorityA": 14,
-  "priorityB": 8,
-  "priorityC": 58
+  "total": 84,
+  "new": 5,
+  "expired": 3,
+  "duplicatesFolded": 13,
+  "priorityA": 15,
+  "priorityB": 10,
+  "priorityC": 59
  },
  "filters": {
   "min_salary_bdt": 20000,
@@ -73,5 +71,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-19T15:40:34+00:00"
+ "ranAt": "2026-12-20T08:57:14+00:00"
 }
