@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-20T15:56:18+00:00",
+ "generatedAt": "2026-12-21T09:59:34+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 24,
+    "found": 25,
     "errors": [],
     "raw": 300
    },
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 71,
+    "found": 67,
     "errors": [],
-    "raw": 1401
+    "raw": 1344
    },
    "careers": {
     "found": 0,
@@ -57,13 +57,13 @@
    }
   },
   "counts": {
-   "total": 84,
-   "new": 0,
+   "total": 80,
+   "new": 3,
    "expired": 3,
-   "duplicatesFolded": 13,
-   "priorityA": 15,
+   "duplicatesFolded": 14,
+   "priorityA": 14,
    "priorityB": 10,
-   "priorityC": 59
+   "priorityC": 56
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-20T15:56:18+00:00"
+  "ranAt": "2026-12-21T09:59:33+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 83,
@@ -145,7 +145,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-relationship-officer-branch-sales-retail-sme-banking-eastern-bank-plc/",
-     "found_at": "2026-12-20T15:55:31+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 83,
@@ -185,7 +185,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-program-daily-waadaa-mgh-media/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 83,
@@ -228,7 +228,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-r-pac/",
-     "found_at": "2026-12-20T15:55:31+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 83,
@@ -271,32 +271,32 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-20T15:55:48+00:00"
+     "found_at": "2026-12-21T09:59:01+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-20T15:55:48+00:00"
+     "found_at": "2026-12-21T09:59:01+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-20T15:55:48+00:00"
+     "found_at": "2026-12-21T09:59:01+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-20T15:55:48+00:00"
+     "found_at": "2026-12-21T09:59:01+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-20T15:55:48+00:00"
+     "found_at": "2026-12-21T09:59:01+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-20T15:55:48+00:00"
+     "found_at": "2026-12-21T09:59:01+00:00"
     }
    ],
    "matchScore": 83,
@@ -338,7 +338,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 75,
@@ -380,7 +380,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 75,
@@ -422,7 +422,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 75,
@@ -464,7 +464,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 75,
@@ -506,7 +506,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 75,
@@ -548,7 +548,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 75,
@@ -590,12 +590,12 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-assistant-officer-cds-project-shimanto-bank/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     },
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-assistant-officer-bangla-qr-merchant-acquisition-shimanto-bank/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 75,
@@ -637,7 +637,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2026-12-20T15:55:31+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 75,
@@ -651,46 +651,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time"
    ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "MTO / Jr. Executive, Transport",
-   "company": "Snowtex Group",
-   "description": "Position: Management Trainee (MTO) / Junior Executive – Transport Department\nCompany: SNOWTEX GROUP\nJob Location: Corporate Office, Mirpur DOHS, Dhaka\nJob Type: Full Time (Regular)\nDeadline: 20 December 2026\nSalary: BDT 25,000 – 30,000 per month\nExperience: 1-2 years in transport, fleet or vehicle management preferred for Junior Executive\nEducation: Bachelor’s degree; Automobile Engineering background preferred\nAbout the Role\nSNOWTEX Group is hiring a Management Trainee / Junior Executive for the Transport Department at its corporate office in Mirpur DOHS, Dhaka.\nKey Responsibilities\nCoordinate and manage passenger vehicle scheduling\nMonitor company vehicles and drivers for efficient use and discipline\nPrepare and verify monthly transportation bills, expenses and documents\nAnalyse monthly transportation reports and update management\nCoordinate with departments and drivers for uninterrupted transport services\nRequirements\nBachelor’s degree from a reputed university; Automobile Engineering or related background preferred\n1-2 years in transport, fleet or vehicle management preferred for the Junior Executive position\nPractical knowledge of vehicle scheduling, driver coordination and transport expenses preferred\nCompensation & Benefits\nSalary BDT 25,000 – 30,000 per month (based on qualifications)\nProvident Fund, performance bonus, two festival bonuses and annual salary review\nMobile bill allowance, partial lunch, earned leave encashment and in-house training\nAbout Snowtex Group\nSNOWTEX GROUP is a Bangladeshi apparel manufacturing group.\nHow to Apply\nInterested candidates can apply through the send your updated CV to recruitment@snowtex.org with “MTO/Jr. Executive – Transport Department” in the subject line using the Apply Now button. The application deadline is 20 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , send your updated CV to recruitment@snowtex.org with “MTO/Jr. Executive – Transport Department” in the subject line\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/mto-jr-executive-transport-snowtex-group/",
-   "status": "Awaiting Review",
-   "id": "23187a2f-f867-4f6a-bdc1-5743816e4726",
-   "createdAt": "2026-12-14T18:19:52+00:00",
-   "requiredSkills": "mto, jr., executive, transport, trainee, junior, department, snowtex, group, location, corporate, mirpur",
-   "postedAt": "2026-12-14",
-   "deadline": "2026-12-20",
-   "salaryMin": 25000,
-   "salaryMax": 30000,
-   "salaryText": "Tk 25,000 - 30,000",
-   "employmentType": "Full Time",
-   "experienceText": "1 Year",
-   "area": "Mirpur Dohs",
-   "distanceKm": 7.6,
-   "fingerprint": "4ea04205c27479e3",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/mto-jr-executive-transport-snowtex-group/",
-     "found_at": "2026-12-20T15:55:31+00:00"
-    }
-   ],
-   "matchScore": 75,
-   "scoreParts": {
-    "title": 100,
-    "level": 100,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [],
    "discoveredBy": "bdrecruit"
   },
   {
@@ -719,7 +679,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 75,
@@ -748,7 +708,7 @@
    "id": "e1e5551e-6169-4460-bd89-752dfc3b3d49",
    "createdAt": "2026-11-06T10:15:47+00:00",
    "requiredSkills": "driven, automation, engineer, riseup, labs., required, python, snowflake, dbt, airflow.",
-   "postedAt": "2026-12-20",
+   "postedAt": "2026-12-21",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -762,7 +722,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/50",
-     "found_at": "2026-12-20T15:55:36+00:00"
+     "found_at": "2026-12-21T09:58:49+00:00"
     }
    ],
    "matchScore": 71,
@@ -781,31 +741,31 @@
   },
   {
    "title": "Software Engineer",
-   "company": "Upsun",
-   "description": "Headquarters: Remote • UK, France, Spain, Germany or Canada\nAbout Upsun\nUpsun is the software factory for AI-human workflows. We build the tools that let engineering teams work with confidence, with AI agents and humans working together from the first idea all the way to production. Developers, DevOps engineers, and platform teams use Upsun to move faster without losing control.\nUpsun brings this together through two products: one that shapes the work, and one that runs it.\nUpsun DispatchTM: where your team and AI agents work together. Upsun Dispatch keeps the right humans in the loop at the right moments, with human approval built in, full visibility into what’s happening, and no surprises on the bill. Agents do the volume and your team holds the line.\nUpsun Cloud: where that software runs. Upsun Cloud handles building, deploying, and scaling what your team ships, with:\nPredictable performance, even at scale\nSecure, compliant environments by default\nReal-time observability and cost transparency\nCloning, configuration, and provisioning in seconds\nThe name says it all. \"Up\" means uptime, reliability, and acceleration. \"Sun\" reflects our follow-the-sun-support, a 24x7, globally distributed support team keeping the lights on while you rest. Our core belief is that software should power brighter solutions and greater innovation.\nWhat's our commonality, our cultural fabric? A curious spirit and a thirst for knowledge; an eagerness for innovative ideas and cultures. We believe we can build anything together in an environment that frees you to do your best work.\nOur values:\nWe make a positive impact.\nWe aim for the stars.\nWe care for each other.\nImpact of a Software Engineer\nAt Upsun, we build tools that shape how developers create, deploy, and run software. That can mean making an entire application environment available for testing or bringing AI agents and developers together in structured workflows. These challenges require thoughtful engineering: making powerful capabilities easy to use while giving teams control over how their software is built and operated.\nOur engineering work connects new possibilities with the demands of established systems. It takes curiosity to investigate beyond the obvious answer, technical judgment to weigh different approaches, and the drive to turn ideas into working software. Across technical backgrounds and time zones, we share expertise, question assumptions, and learn from one another to make decisions and move forward. There’s room for different strengths and perspectives to shape what we build next.\nWhat to expect\nEnd-to-end ownership: Design, build, and maintain software within your team’s area, working with teammates from implementation through release and production support.\nTechnical decisions: Bring your reasoning to design discussions, consider alternative approaches, and help the team move forward with sound trade-offs between delivery, maintainability, and risk.\nCross-functional collaboration: Work through interfaces, APIs, and user experience with Engineering, Product, Design, and Support, drawing on the expertise each team brings.\nAI-assisted engineering: Use AI tools to support development and share approaches that improve how the team works.\nQuality, security, and reliability: Build these considerations into your work from the outset, including the observability needed to understand its behaviour in production.\nShared engineering practice: Exchange knowledge through pairing, code reviews, team sessions, and feedback. Write documentation that gives colleagues the context to understand and build on your work.\nWhat you bring\nProduction experience: A track record of delivering reliable production software, with strong programming fundamentals and proficiency in Python, Go, or TypeScript. Depending on the team, your specific language experience might align best with a particular role, but we value the ability to learn new languages and technologies as needs evolve.\nSystems understanding: The ability to reason about how your work fits into a larger system, including dependencies, data flow, and component failures.\nAPIs and data: Experience building or consuming APIs and working with data stores such as relational databases.\nTesting and correctness: A habit of writing automated tests, including failure paths, with attention to the consequences of errors for users.\nSecurity: An understanding of security best practices in software development.\nCI/CD practices: Familiarity with cloud environments and CI/CD pipelines.\nCuriosity and persistence: A drive to understand difficult problems, learn from setbacks, and work with others to find a way forward.\nAI collaboration : Comfort working with AI as both a tool and a teammate, knowing when to delegate, how to review its output, and taking over when needed.\nBonus\nA background in cloud platforms or developer tools.\nExperience in areas such as identity and access management, billing, provisioning and orchestration, or frontend development for technical products.\nIntegrating complex third-party services with constraints on contracts, rate limits, and availability.\nDesigning highly available systems.\nContributions to developer experience improvements.\nWhere we hire\nAt Upsun, remote work isn’t just a trend. It’s our foundation. Upsunners are a global workforce, and we thrive in a multicultural team. We’re committed to open source and an open, welcoming environment. Our team spans more than 30 countries and a wide range of experience levels, and we’re currently hiring for this role in Canada, France, Germany, Spain, and the United Kingdom . We’re unable to provide visa sponsorship at this time, but we welcome applications from all qualified candidates who are legally authorized to work in these countries.\nHow we hire\nOur interview process is a chance for us to understand how you think, what you’ve built, and what you want to take on next, and for you to get to know us. Together, we’ll explore where your strengths and interests meet the challenges our teams are solving.\nWe know a great hire won’t meet every requirement above. If you can see yourself making the team better, we want to hear your story. Few of us would be here if someone hadn’t taken a chance on us.\nYou can expect interviews on Google Meet to follow the order below.\n45 Minutes with Talent Acquisition\n60 Minutes with Hiring Manager\n60 Minutes with Team (pair programming session in CoderPad)\nDepending on the scope of the role, the process may also include:\n60 Minutes with Team: Technical deep dive (system design challenge in CoderPad)\n45 Minutes with Executive\nAll roles require background checks.\nWhat we offer\nA product you can believe in - Join us in transforming how businesses build and manage web applications, driven making a positive impact as a proud B Corp .\nAn Award-Winning Workplace - We’ve been recognized by Forbes’ Top 30 Companies for Remote Jobs and France’s Best Workplaces for Women.\n️ A culture that values your voice - Join a flexible, open, and inclusive work environment where your voice is encouraged, and your ideas shape our growth and evolution.\nA global team - Collaborate with colleagues from diverse backgrounds across the world, embracing different perspectives\nBenefits and perks - Make the most of what matters to you\nFlexible PTO\nComprehensive healthcare coverage (UK, Canada, France, Spain, USA)\nCompany stock options\nProfessional development budget\nOffice equipment budget\n‍️ Wellness budget\nAnnual team gatherings\nInternet reimbursement\nInclusive parental leave\n️ Remote work travel program\nYou belong here\nAt Upsun, we celebrate diversity in all its forms and are committed to fostering an inclusive, equitable, and supportive workplace where everyone can thrive. We embrace and value different perspectives, backgrounds, and experiences, because they make us stronger as a team. Whoever you are, wherever you're from, and whatever path you've taken, you are welcome here. We encourage you to bring your whole self to work, connect with others, and share your passion. If you need accommodations at any stage of our hiring process, please let us know. We're here to ensure an accessible and comfortable experience for you.\nTo apply: https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "company": "Therap (BD)",
+   "description": "Position: Software Engineer\nCompany: Therap (BD) Ltd.\nJob Location: Banani, Dhaka\nJob Type: Full Time\nDeadline: Not stated in the circular\nEducation: Graduates or final semester students of Computer Science or a related technical field\nAbout the Role\nTherap (BD) Ltd. is hiring Software Engineers in Banani, Dhaka. Graduates and final semester students of Computer Science or a related field can apply.\nRequirements\nGraduates or final semester students of Computer Science or a related technical field\nGood programming skills in at least one of C/C++, C#, Java, Go, Rust or Python\nKnowledge of data structures and algorithms\nBasic knowledge of SQL and relational databases\nAble to explain technical concepts clearly\nAbout Therap (BD)\nTherap (BD) Ltd. is a US-based software company registered in Bangladesh, operating since 2004.\nHow to Apply\nInterested candidates can apply online on Therap’s job page. The Apply Now button opens the official link. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: therap.hire.trakstar.com , apply online on Therap’s job page\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
    "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "location": "Dhaka (Banani)",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
    "status": "Awaiting Review",
-   "id": "4389b3dc-3dae-472c-8723-c6122ff59e94",
-   "createdAt": "2026-11-20T18:56:14+00:00",
-   "requiredSkills": "engineer, headquarters, remote, france, spain, germany, canada, about, upsun, factory, human, workflows.",
-   "postedAt": "2026-11-20",
-   "deadline": null,
+   "id": "83fdaee0-4c58-40f4-91c3-c05403ffe295",
+   "createdAt": "2026-12-21T09:58:42+00:00",
+   "requiredSkills": "engineer, therap, location, banani, dhaka, type, full, time, deadline, not, stated, circular",
+   "postedAt": "2026-12-21",
+   "deadline": "2027-01-20",
    "salaryMin": null,
    "salaryMax": null,
    "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "cf86ed59abf78a9f",
+   "employmentType": "Full Time",
+   "experienceText": "Fresh Graduate",
+   "area": "Banani",
+   "distanceKm": 3.5,
+   "fingerprint": "cdfb64888085755c",
    "sources": [
     {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/upsun-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 71,
@@ -819,7 +779,7 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time"
    ],
-   "discoveredBy": "rss"
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Executive / Assistant, Marketing",
@@ -847,7 +807,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 70,
@@ -876,7 +836,7 @@
    "id": "1977a2c7-67ce-45e8-90f9-b7135312c720",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "aws, engineer, bdtask, limited., required, cloudformation, lambda, api, gateway, route, 53.",
-   "postedAt": "2026-12-20",
+   "postedAt": "2026-12-21",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -890,7 +850,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2026-12-20T15:55:36+00:00"
+     "found_at": "2026-12-21T09:58:49+00:00"
     }
    ],
    "matchScore": 66,
@@ -933,7 +893,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 66,
@@ -975,7 +935,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 66,
@@ -1017,12 +977,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 66,
@@ -1064,7 +1024,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-tax-vat-mis-anwar-group/",
-     "found_at": "2026-12-20T15:55:31+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 64,
@@ -1106,12 +1066,12 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-eo-to-favp-sbac-bank-investment/",
-     "found_at": "2026-12-20T15:55:31+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     },
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 64,
@@ -1153,7 +1113,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 64,
@@ -1196,7 +1156,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 79,
@@ -1239,7 +1199,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 75,
@@ -1281,7 +1241,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 71,
@@ -1323,7 +1283,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 65,
@@ -1366,7 +1326,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 65,
@@ -1409,7 +1369,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1438,7 +1398,7 @@
    "id": "0b9962da-51af-4b99-b56f-e662f71f35b9",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "sr., bdtask, limited., required, codeigniter, laravel, ajax.",
-   "postedAt": "2026-12-20",
+   "postedAt": "2026-12-21",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1452,7 +1412,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2026-12-20T15:55:36+00:00"
+     "found_at": "2026-12-21T09:58:49+00:00"
     }
    ],
    "matchScore": 61,
@@ -1496,7 +1456,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1539,7 +1499,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:49+00:00"
     }
    ],
    "matchScore": 61,
@@ -1582,7 +1542,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1625,7 +1585,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1668,7 +1628,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-20T15:55:56+00:00"
+     "found_at": "2026-12-21T09:59:09+00:00"
     }
    ],
    "matchScore": 61,
@@ -1711,7 +1671,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1725,6 +1685,49 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
+  },
+  {
+   "title": "Sr. Software Engineer I (Remote Eligible)",
+   "company": "Smartsheet",
+   "description": "Headquarters: -REMOTE, USA-\nFor over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\nAre you looking to solve challenging engineering problems impacting Enterprise customers with 10,000+ employees? How about building a platform that contributes to mission-critical projects such as launching a rover to Mars, reducing carbon footprint by launching energy-efficient warehouses, launching critical life-saving medicines in International markets, or planning a brick-and-mortar store deployment?\nThe Smartsheet Portfolio Management Pillar is looking for curious and passionate Frontend and Fullstack Software Engineers. You will help us build enterprise-grade applications within the Portfolio Collaborative Work Management space, an area that grew 4x year-over-year. Our applications manages three areas that serve our customers: A feature-rich config management tool that allows power users the ability to create their business processes; A fast and reliable orchestration engine that runs millions of distributed transactions per day; A global management service that alters the attributes of Project assets and ensures the state of the Portfolio is running and updates are managed at-scale.\nOur Engineering team members are passionate about working on multiple projects using several technologies. We are a self-operating service team and use a diverse set of Frontend (JavaScript, TypeScript, React), Backend (Ruby/Java), and Cloud-native services(AWS).\nIn 2005, Smartsheet was founded on the idea that teams and millions of people worldwide deserve a better way to deliver their very best work. Today, we deliver a leading cloud-based platform for work execution, empowering organizations to plan, capture, track, automate, and report on work at scale, resulting in more efficient processes and better business outcomes.\nYou will report to our Sr. Manager, Engineering, and may work remotely from anywhere in the US where Smartsheet is a registered employer.\nYou Will:\nDesign, implement, and deliver production complete solutions.\nPromote best practices in Software development and Software methodologies.\nAutomate repetitive tasks to increase productivity and efficiency.\nContribute concise documentation.\nPromote Agility as much as Reliability and Scalability.\nYou Have:\n5+ years of engineering experience in a team environment.\n3+ years of experience in service-oriented architecture, deployment systems, and cloud infrastructure.\nProficient in at least one high-level programming language, such as Ruby, Java, Go, Python, and TypeScript.\nExperience with modern client JS libraries, like React, and Redux.\nExperience in application migration patterns and tradeoff scenarios.\nYou have a knowledge of OOP and REST design principles.\nClear and objective writing and in-person communication.\nCuriosity to learn new technologies and systems.\nA degree in Computer Science, Engineering, or a related field or equivalent practical experience.\nLegally eligible to work in the U.S. on an ongoing basis.\nCurrent US Perks & Benefits:\nEmployer subsidized medical/vision and dental coverage for full-time employees\n401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)\nMonthly stipend to support your work and productivity\nFlexible Time Away Program, plus Sick Time Off\nUS employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans\nUS employees receive 12 paid holidays per year\nUp to 24 weeks of Parental Leave\nPersonal paid Volunteer Day to support our community\nOpportunities for professional growth and development including access to Udemy online courses\nCompany Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account\nTeleworking options from any registered location in the U.S. (role specific)\nSmartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.\nUS Base Salary Pay Range\n$145,000 — $210,000 USD\nGet to Know Us:\nAt Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.\nEqual Opportunity Employer:\nSmartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.\nIf there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.\nTo apply: https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "status": "Awaiting Review",
+   "id": "42144a9a-ed40-40e4-8b1d-191c219f92d5",
+   "createdAt": "2026-12-21T09:58:49+00:00",
+   "requiredSkills": "sr., engineer, remote, eligible, headquarters, usa, smartsheet, has, empowered, teams, work, seamlessly",
+   "postedAt": "2026-11-22",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "8ba75c5ac56ccd70",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+     "found_at": "2026-12-21T09:58:49+00:00"
+    }
+   ],
+   "matchScore": 61,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Sr)"
    ],
    "discoveredBy": "rss"
   },
@@ -1754,7 +1757,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-20T15:55:56+00:00"
+     "found_at": "2026-12-21T09:59:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1797,7 +1800,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1840,7 +1843,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 61,
@@ -1883,7 +1886,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-20T15:55:56+00:00"
+     "found_at": "2026-12-21T09:59:10+00:00"
     }
    ],
    "matchScore": 61,
@@ -1926,7 +1929,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/fraud-analyst-project-coordinator-card-center-commercial-bank-of-ceylon-plc/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 58,
@@ -1969,7 +1972,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2012,7 +2015,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2055,7 +2058,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2099,7 +2102,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2143,17 +2146,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2197,7 +2200,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 57,
@@ -2240,7 +2243,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 57,
@@ -2283,7 +2286,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2326,7 +2329,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2369,7 +2372,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 57,
@@ -2413,7 +2416,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 57,
@@ -2456,7 +2459,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 57,
@@ -2500,7 +2503,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 57,
@@ -2514,92 +2517,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, Data",
-   "company": "Stability AI",
-   "description": "Headquarters: Remote\nThe Team\nThe Data team builds and runs the systems that make Stability AI's data usable, both to operate the business and to train our models. We're a small, collaborative team that works closely with Finance, Marketing, SRE, Security, Product and Research. We focus on outcomes rather than hours, and you'll have deep technical access and the freedom to build.\nOur stack: AWS (S3, Athena, Glue, EMR, Step Functions, EventBridge), Iceberg, dbt, Postgres, Terraform, Helm, GitHub Actions, QuickSight, Stripe, Auth0, HubSpot, Customer.io, PostHog, OpenTelemetry and SLURM — or similar. We care about the judgement more than the logo.\nThe Work\nYou'll own our company data platform end to end: the AWS data lake, the transformation layer, the integrations between our business systems, and the Kubernetes-based infrastructure they run on. The data that runs the business (billing, usage telemetry, identity, CRM, ERP, cloud cost) lives in a dozen systems that were never wired together. You'll be the engineer who connects them and keeps them reliable.\nYou'll also be the data engineer for our research teams across audio, video, image and 3D, building the pipelines that turn raw media into training-ready datasets. This is a hands-on role with real ownership, not a data-prep or analyst seat.\nOwn the company data platform end to end: the S3/Athena/Glue lake, the dbt project and its daily build, ingestion from Stripe, Auth0, HubSpot, OpenTelemetry and product events, and the Postgres serving layer for dashboards and AI agents\nBuild and operate integrations between billing, CRM, ERP, identity and telemetry systems so revenue, usage, cost and customer identity reconcile automatically instead of through spreadsheets and tickets\nDesign and maintain the warehouse layer: dimensional models, data contracts with product engineering for event schemas, quality tests, lineage and a catalog\nEnforce PII tiering (open vs. restricted schemas) through access grants, working with Security and Legal\nProcess data at scale: billions of telemetry rows, terabyte log streams, Iceberg tables, partitioning and cost control\nOwn orchestration and infrastructure: orchestration on EKS, Helm, Terraform, CI/CD, monitoring and alerting, and join the business-hours on-call rotation for the daily pipelines\nDeliver operational reporting for Finance and leadership: revenue by business line, credits and prepaid liability, and cloud cost by department\nSupport the research teams across every modality: source, license-check, ingest and version large training datasets for audio, video, image and 3D\nBuild the generation, filtering, deduplication and captioning pipelines that turn raw or synthetic media into training-ready shards, and run them at scale on our SLURM cluster and cloud object storage\nKeep lineage, quality metrics and dataset documentation current so any researcher can reproduce a training set\nLead design reviews, mentor teammates and write the runbooks that remove single-person dependencies\nPartner with Finance, Marketing, SRE, Security, Product and Research on company-wide data initiatives\nWhat You Bring\nWe're looking for an engineer who pairs strong software engineering habits with warehouse. The ideal candidate combines strong software engineering habits with warehouse modelling depth, and the judgement to say what a number means and what it does not.\nExperience\n6+ years building and running production data platforms, including ownership of the architecture\nExperience integrating SaaS business systems (Stripe, HubSpot, an ERP, an identity provider) into a warehouse\nProduction experience preparing large multimodal training datasets and running batch workloads on HPC or cloud schedulers (SLURM, Kubernetes or similar)\nComfort working independently in a small team with real ownership\nSkills & Expertise\nExpert SQL and Python, with strong software engineering habits: tests, code review and CI\nWarehouse and lake experience with real modelling: Iceberg or Delta on S3, Athena/Trino, Snowflake or BigQuery, and dbt\nAn orchestrator in production (dbt, Airflow or Argo) and distributed processing (Spark or equivalent)\nAWS, Kubernetes (EKS), Helm and Terraform — you can debug a failing Glue job and a broken Helm release\nAdditional Strengths\nPrior 0-to-1 platform ownership at a startup\nExperience working with research teams on generative models, or hands-on exposure to audio, video, image or 3D data\nFinOps and cloud cost reporting\nFamiliarity with SOC 2 or similar compliance requirements for data access\nBenefits & Compensation\nOutside the United States\nCompensation and benefits are set for each country’s market and local practice. If you’re applying from outside the U.S., your recruiter will share the details for your country early in the process.\nUnited States\nA remote-first company with teammates across multiple countries who bring diverse perspectives, and flexibility built into how we collaborate.\nHealth coverage for you and your family. Choose from PPO and HMO plans, including select plans where Stability AI covers 100% of premiums for you and your eligible dependents.\nHSA and FSA accounts to set aside pre-tax dollars for healthcare and other eligible expenses.\nCompany-paid life insurance, with the option to add voluntary coverage for yourself, your spouse, and your children.\nShort- and long-term disability coverage, to protect part of your income if illness or injury keeps you from working.\n401(k) with company match of up to 4%.\nPaid parental leave to support you as your family grows.\nFlexible paid time off, plus paid company holidays.\nThe equipment you need to do your best work, provided by Stability AI.\nAt Stability AI, we aim to pay fairly and competitively, and we believe you should know what a role pays before you invest time in getting to know us. The annual base salary range for this role is $175,500 - $230,000 USD. It reflects our good-faith expectation for the role as posted and applies to candidates hired within the United States.\nWhere you fall within that range depends on the depth and relevance of your experience, your skills, and how you perform in our interview process. Because great candidates don’t always map neatly to a single level, we may also consider someone for a level above or below the one posted. If we do, the range will be adjusted to match, and we’ll talk it through with you openly.\nBase salary is also just one part of your total compensation. Eligible employees take part in our equity program and receive the benefits described above. We’d rather talk about all of this early than leave you guessing, so your recruiter is happy to walk you through the range, how offers come together, and anything else that matters to you, at any point in the process.\nPrivacy Policy\nTo learn how we collect, use, and protect your information during the hiring process, see our Privacy Policy .\nTo apply: https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "20c852f0-ee47-445a-aaa7-b81c3f6d6dcf",
-   "createdAt": "2026-11-21T10:32:59+00:00",
-   "requiredSkills": "staff, engineer, headquarters, remote, team, builds, runs, make, stability, usable, both, operate",
-   "postedAt": "2026-11-21",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "1317eeadcb87f1e3",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, AI Engineering",
-   "company": "Tebra",
-   "description": "Headquarters: United States - Remote\nTebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging.\nAbout the Role\nThe Revenue Cycle Management (RCM) team is seeking a Staff Software Engineer to lead the design, development, and adoption of AI-native capabilities across our billing and revenue cycle platform.\nThis role combines deep software engineering expertise with hands-on experience building production AI systems. You will help transform how healthcare organizations manage billing, payments, claims, and operational workflows by applying Large Language Models (LLMs), intelligent automation, retrieval systems, and agentic AI architectures to solve real-world business problems.\nAs a senior individual contributor, you will operate at the intersection of platform architecture, AI systems engineering, and business transformation. You will influence technical strategy across teams, design reusable AI capabilities, and establish engineering standards for building reliable, secure, and scalable AI-powered systems.\nYour impact will come through technical leadership, architectural ownership, hands-on implementation, and your ability to translate complex business challenges into intelligent software solutions that deliver measurable outcomes.\nYour Area of Focus\nIdentify and implement practical opportunities to embed AI into backend services and business workflows where it can improve efficiency, accuracy, or decision support .\nDesign and build production-ready AI-enabled services that combine application logic, APIs, and AI models to support real customer and operational use cases.\nIntegrate LLMs, ML models, and external AI services into existing systems using strong engineering patterns for reliability, observability, and maintainability.\nBuild workflows that use AI in a bounded, auditable way, with clear fallback behavior, evaluation, and human review where appropriate.\nPartner with product, design, data, and operational teams to turn workflow pain points into scalable software solutions with measurable impact .\nLead Software Development: Design, develop, test, and deploy scalable and maintainable software applications using Spring Boot, Java, React, and cloud technologies.\nArchitect and Design: Collaborate with product managers, designers, and cross-functional teams to architect robust and scalable solutions that meet business requirements. Provide input into the technical direction of the team and product.\nCloud Technology Expertise: Leverage experience with cloud platforms (AWS, Azure, Google Cloud, etc.) to design cloud-native applications. Ensure that applications are optimized for scalability, reliability, and cost-efficiency in a cloud environment.\nCode Reviews & Mentorship: Conduct thorough code reviews, ensuring that the team adheres to best practices for clean, maintainable, and efficient code. Mentor junior and mid-level engineers, fostering a culture of continuous learning and improvement.\nCollaboration and Communication: Work closely with product and design teams to define requirements, deliver timely solutions, and provide technical expertise throughout the product lifecycle.\nPerformance and Optimization: Monitor and optimize the performance of applications. Identify bottlenecks and implement performance improvements across both frontend (React) and backend (Java/Spring Boot) layers.\nAgile Development: Participate in Agile development processes, including sprint planning, daily standups, retrospectives, and backlog grooming. Contribute to defining and prioritizing work within the team.\nStay Current: Continuously research and apply emerging technologies and industry best practices to improve the development process and product quality.\nYour Professional Qualifications\nExperience & Seniority: 8+ years of professional software engineering experience building scalable distributed systems, with a track record of driving technical direction and architecture decisions without formal authority.\nCore Technical Stack: Absolute mastery of Java, Spring Boot, and Python for developing secure, high-throughput, cloud-native backend systems (AWS, Azure, or GCP).\nProduction AI Experience: 2–3+ years of hands-on experience designing, shipping, and maintaining production AI-enabled or AI-native applications (combining LLMs, core application logic, and business workflows).\nAI Orchestration & Architecture: Practical experience with orchestration frameworks (e.g., LangChain, LangGraph, LlamaIndex, CrewAI) and a deep understanding of RAG, tool calling, prompt engineering, context/state management, and human-in-the-loop patterns.\nSystems Infrastructure & Data: Strong background in distributed systems, event-driven architectures, asynchronous processing, and messaging platforms (e.g., Kafka).\nProduction Safeguards & MLOps: Proven experience implementing enterprise AI guardrails, including real-time observability, latency/cost monitoring, automated evaluation pipelines, and robust fallback mechanisms.\nCollaboration: Impact-driven mindset with excellent cross-functional communication skills to bridge Engineering, Product, Design, and Operations.\nAdvanced Agentic AI: Experience building autonomous, multi-step agentic systems utilizing multi-tier memory networks and recursive reasoning preferred.\nDomain Expertise: Prior background in Healthcare IT, Revenue Cycle Management (RCM), billing, claims processing, fintech, or similarly regulated, high-compliance transaction environments preferred.\nDeep Data Retrieval: Hands-on experience with vector databases, semantic search architectures, and enterprise knowledge graph construction preferred.\nAdvanced ML Tooling: Exposure to PyTorch, Hugging Face Transformers, custom embedding models, fine-tuning methodologies, or model serving optimization.\nLeadership Pedigree: Past experience serving as a Founding Engineer, Principal Architect, or early-stage platform lead driving organization-wide AI/ML adoption frameworks preferred.\n(For Recruiter use only) #LI-SS1 #LI-Remote\nWe are dedicated to attracting and retaining top talent with competitive and fair compensation. For this position, this range reflects our Zone 1 (National Average) pay band. Your specific compensation is thoughtfully determined by your experience, qualifications, the specific requirements of the role, and your Geo Zone. Our geo-zone system ensures your pay is competitive for your location, recognizing varying costs of labor across regions.\nOur four geo zones are designed to reflect this:\nZone 1: National Average\nZone 2: Moderately Higher Cost Regions\nZone 3: High-Cost Regions\nZone 4: Lower-Cost Regions\nBeyond base compensation, Tebra offers eligible employees the opportunity for variable pay and a robust benefits package, reflecting our commitment to your overall well-being. In compliance with California pay transparency laws, the specific compensation range applicable to your Geo Zone will be shared during your initial talent screen.\nZone 1 (National Average)\n$216,000 — $224,250 USD\nAbout Tebra\nTebra is the only all-in-one EHR+ platform built exclusively for independent healthcare practices. Designed to replace the clunky, fragmented tools built for corporate systems, Tebra connects EHR software, billing, automation, telehealth solution, and marketing — so providers can spend less time on admin and more time with patients. More than 42,000 private practices trust Tebra to streamline operations, increase revenue, and reduce burnout — helping clinicians leave work on time and rediscover their purpose. Learn more at www.tebra.com .\nOur Values\nStart with the Customer\nWe get to know our customers - and their patients - and look at the world through their lens.\nKeep It Simple\nHealthcare is too complex. We aim to simplify it for everyone.\nStay Entrepreneurial\nWe reject the status quo and solve problems with creativity, perseverance, and a bias to action.\nBetter Together\nWe are diverse, humble, and collaborative. We put the team first and win together.\nCelebrate Success\nLife is short and joy is underrated. We take time to have fun and celebrate success.\nPerks & Benefits\nUnited States: In addition to our healthcare benefits, we also offer amazing perks! Need work from home basics? We offer a discount through Dell! We also offer a number of resources to help you keep your mind and body healthy. Check out Gympass for a great workout, or TelusEmployee Assistance Program to find mental health resources, along with other resources for everyday occurrences.\nCosta Rica: To assist with all of life’s needs, Tebra also offers a wellness and childcare subsidy and a University/Education discount! We also offer a number of resources to help you keep your mind and body healthy. Check out Gympass for access to health and fitness apps, or Telus Employee Assistance Program to find mental health resources, along with other resources for everyday occurrences.\nCompliance & Privacy Disclosures\nNOTE: Tebra is an equal opportunity employer. All applicants will be considered for employment without attention to age, race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.\nCalifornia residents who apply or are recruited for a job with us: please carefully review our California-specific Privacy Notice under the California Consumer Protection Act here: https://www.tebra.com/privacy-policy/california-supplemental-notice/\nIf you would like to report a fraudulent Tebra job posting, please contact us at talentacquisition@tebra.com and consider reporting your experience to the FBI's Internet Crime Complaint Center or the Better Business Bureau to help keep others safe online, too.\nAs part of our commitment to a fair and efficient hiring process, Tebra utilizes Greenhouse Notetaker, Greenhouse's native interview intelligence tool, for our phone and video screenings. This technology records and transcribes interviews to help us ensure consistency, reduce bias, and make more informed hiring decisions. By applying for this position, you acknowledge that your interview may be recorded.\nTo apply: https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "d2da835f-dd85-4894-8561-0163b00dc7ef",
-   "createdAt": "2026-12-20T08:56:29+00:00",
-   "requiredSkills": "staff, engineer, engineering, headquarters, united, states, remote, tebra, only, initiates, contact, candidates",
-   "postedAt": "2026-11-21",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "f88c3735983746d8",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-     "found_at": "2026-12-20T15:55:36+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -2629,7 +2546,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-20T15:55:56+00:00"
+     "found_at": "2026-12-21T09:59:10+00:00"
     }
    ],
    "matchScore": 57,
@@ -2672,7 +2589,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-channel-development-and-distribution-management-brac-bank-plc/",
-     "found_at": "2026-12-20T15:55:31+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 55,
@@ -2715,7 +2632,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-12-20T15:55:35+00:00"
+     "found_at": "2026-12-21T09:58:48+00:00"
     }
    ],
    "matchScore": 53,
@@ -2759,7 +2676,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -2802,7 +2719,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -2845,7 +2762,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:42+00:00"
     }
    ],
    "matchScore": 53,
@@ -2888,7 +2805,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:49+00:00"
     }
    ],
    "matchScore": 53,
@@ -2931,7 +2848,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -2974,7 +2891,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -2988,49 +2905,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, Safety Platform",
-   "company": "Discord",
-   "description": "Headquarters: San Francisco Bay Area or Remote (U.S.)\nDiscord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.\nDiscord is used by over 200 million people every month for many different reasons, but there’s one thing that nearly everyone does on our platform: play video games. Over 90% of our users play games, spending a combined 1.5 billion hours playing thousands of unique titles on Discord each month. Discord plays a uniquely important role in the future of gaming. We are focused on making it easier and more fun for people to talk and hang out before, during, and after playing games.\nThe Safety Platform team is at the heart of keeping Discord safe for all users. We provide the infrastructure and services that enable scalable and reliable safety on Discord. We're looking for a Staff Software Engineer who will be a technical leader and force multiplier for the Safety Platform team. You'll autonomously deliver high-impact projects that are often ambiguous and open-ended, while setting the technical direction for safety systems that protect millions of users daily.\nAs a Staff Engineer on Safety Platform, you'll not only be a top code contributor but also help the entire team level up through technical mentorship, architectural guidance, and fostering a culture of excellence. You'll embrace an \"all problems are my problem\" mindset, helping teammates overcome obstacles while maintaining Discord's high quality bar.\nWhat You'll Be Doing\nServe as a technical lead and mentor, guiding ICs through design, experimentation, and implementation while raising the technical bar\nDefine and drive Safety Platform’s technical strategy and roadmap\nSet the bar in technical reviews, including code, design, and architecture, ensuring the team builds scalable, robust, and high-quality systems\nCollaborate cross-functionally with product, data science, policy, legal, and engineering partners to align on safety goals and deliver effective solutions\nTackle the most complex and high-impact challenges in safety, including adversarial abuse, harmful content detection, and evolving threat vectors\nInfluence the company’s direction on safety, clearly communicating trade-offs and technical constraints to senior leadership and stakeholders\nWhat you should have\n8+ years of professional experience in an infrastructure focused software development role\nStrong programming skills in languages like Python, Rust, Typescript\nExperience designing and deploying scalable services using components such as PubSub, GCP/AWS, and Kubernetes\nExperience with large-scale distributed systems serving millions of users, including deployment tools and infrastructure automations like Terraform\nExperience leading projects on cross-team and company-wide scale\nExperience scaling and migrating systems with little to no downtime\nExperience mentoring engineers at various stages in their careers\nExperience driving a culture of operational excellence, with a deep understanding of metrics, alerts, and dashboards\nBonus Points\nA strong passion for Discord and gaming\nExperience tackling safety problems in collaboration with ML teams at large-scale social platforms\nThe base salary range for this full-time position is listed below. This position will also be eligible for equity and benefits. Benefits include medical, dental, and vision insurance; a 401(k) plan; life and disability insurance; paid time off; and paid parental leave. Our salary ranges are determined by role and level. Within the range, individual pay is determined by additional factors, including job-related skills, experience, and relevant education or training. Please note that the compensation details listed in role postings reflect the base salary only, and do not include equity, or benefits. Applications for this role are accepted on an ongoing basis.\nBase Salary\n$279,000 — $341,000 USD\nWhy Discord?\nDiscord plays a uniquely important role in the future of gaming. We're a multiplatform, multigenerational and multiplayer platform that helps people deepen their friendships around games and shared interests, and helps developers build and grow their businesses. We believe games give us a way to have fun with our favorite people, whether listening to music together or grinding in competitive matches for diamond rank. Join us in our mission! Your future is just a click away!\nDiscord is committed to inclusion and providing reasonable accommodations during the interview process. We want you to feel set up for success, so if you are in need of reasonable accommodations, please let your recruiter know.\nPlease see our Applicant and Candidate Privacy Policy for details regarding Discord’s collection and usage of personal information relating to the application and recruitment process by clicking HERE.\nTo apply: https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "status": "Awaiting Review",
-   "id": "808917c5-8745-443a-a1a2-e0183ebb5b27",
-   "createdAt": "2026-11-20T18:56:26+00:00",
-   "requiredSkills": "staff, engineer, safety, platform, headquarters, san, francisco, bay, area, remote, u.s., discord",
-   "postedAt": "2026-11-20",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "0b031892ef685dbb",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-20T15:55:56+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -3060,12 +2934,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3108,7 +2982,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3151,7 +3025,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3194,7 +3068,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3210,6 +3084,50 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Executive / Sr. Executive, IT Support",
+   "company": "Omera Petroleum",
+   "description": "Position: Executive / Sr. Executive – IT Support\nCompany: Omera Petroleum Limited\nJob Location: Head Office, Dhaka\nDeadline: 24 December 2026\nSalary: Negotiable\nExperience: 3-6 years of relevant professional experience\nEducation: B.Sc. in Computer Science, EEE, ETE or a related discipline\nAbout the Role\nOmera Petroleum is hiring an Executive / Sr. Executive – IT Support at its Head Office in Dhaka.\nKey Responsibilities\nSet up and maintain LAN / Wi-Fi, switches, routers and firewalls at a basic level\nInstall and maintain desktops, laptops, printers and other hardware\nHandle helpdesk tickets within defined SLAs\nKeep security patches, updates and backups on time\nCoordinate vendors, AMC, warranty and purchase requisitions\nRequirements\nB.Sc. in Computer Science, EEE, ETE or a related discipline\n3-6 years of relevant professional experience\nA+, CCNA and NMS certifications add extra value\nAbout Omera Petroleum\nOmera Petroleum Limited markets Omera LPG in Bangladesh.\nHow to Apply\nInterested candidates can send the CV to career@omeralpg.com with the position title in the subject line. The Apply Now button opens the official link. The application deadline is 24 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , send the CV to career@omeralpg.com with the position title in the subject line\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Application Support",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/executive-sr-executive-it-support-omera-petroleum/",
+   "status": "Awaiting Review",
+   "id": "36ed513e-f150-4ef7-9728-e736dce1af4d",
+   "createdAt": "2026-12-21T09:58:42+00:00",
+   "requiredSkills": "executive, sr., omera, petroleum, limited, location, head, dhaka, deadline, december, 2026, salary",
+   "postedAt": "2026-12-21",
+   "deadline": "2026-12-24",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "3 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "9dfaf30aa609ffa7",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/executive-sr-executive-it-support-omera-petroleum/",
+     "found_at": "2026-12-21T09:58:42+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting",
+    "Title matches your excluded list (Sr)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Sr. Staff Software Engineer, AI Platform",
@@ -3237,7 +3155,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3281,7 +3199,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3325,7 +3243,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -3368,7 +3286,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     }
    ],
    "matchScore": 53,
@@ -3411,7 +3329,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 53,
@@ -3456,12 +3374,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:40+00:00"
+     "found_at": "2026-12-21T09:58:53+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -3504,91 +3422,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Software Engineer I (Remote Eligible)",
-   "company": "Smartsheet",
-   "description": "Headquarters: -REMOTE, USA-\nFor over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\nWe are hiring a Software Engineer I to join our Engineering team. You will get your hands on full-stack services, dig into distributed systems problems, and work right at the intersection of traditional software engineering and AI-driven development. We are not just dabbling in AI here. We use it to write better code, catch bugs faster, and troubleshoot smarter, and we want engineers who want to get good at that too and help their teammates do the same. You will ship real features, sit in on architectural conversations that actually shape the product, and grow alongside a team that cares as much about doing good work as they do about doing meaningful work.\nYou Will:\n● Build scalable front-end and back-end services for the next generation of applications at Smartsheet (Kotlin, Java, Typescript, React)\n● Solve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes) ● Take part in code reviews and architectural discussions as you work with other software engineers and product managers\n● Forge a strong partnership with product management and other key areas of the business\n● Enhance existing application code with new features and strike a balance when making technical decisions (build vs refactor vs simplify)\n● Actively use AI tools to improve personal and team efficiency across coding, testing, design, and troubleshooting, exploring AI integration opportunities within team processes and features, and coaching others on effective AI use\nYou Have:\n● 1+ years software development experience building highly scalable, highly available applications\n● 1+ years of programming experience with full stack technologies such Java, Kotlin, Python or TypeScript\n● 1+ years of experience with cloud technologies (AWS, Azure, etc.)\n● Experience developing, documenting, and supporting REST APIs\n● 6+ months professional experience leveraging AI to improve personal productivity in service of building complex SaaS feature sets\n● A degree in Computer Science, Engineering, or a related field or equivalent practical experience\n● Adaptable as priorities or problems change\n● Ready to take ownership of your work and grow into bigger challenges\n● A clear written and verbal communicator, able to explain your thinking in code reviews, documentation, and team discussions\n● Legally eligible to work in the U.S. on an ongoing basis\nCurrent US Perks & Benefits:\nEmployer subsidized medical/vision and dental coverage for full-time employees\n401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)\nMonthly stipend to support your work and productivity\nFlexible Time Away Program, plus Sick Time Off\nUS employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans\nUS employees receive 12 paid holidays per year\nUp to 24 weeks of Parental Leave\nPersonal paid Volunteer Day to support our community\nOpportunities for professional growth and development including access to Udemy online courses\nCompany Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account\nTeleworking options from any registered location in the U.S. (role specific)\nSmartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.\nUS Base Salary Pay Range\n$107,500 — $147,500 USD\nGet to Know Us:\nAt Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.\nEqual Opportunity Employer:\nSmartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.\nIf there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.\nTo apply: https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "a8610f99-03f9-4d10-abfc-09dc4516072d",
-   "createdAt": "2026-11-21T10:32:59+00:00",
-   "requiredSkills": "engineer, remote, eligible, headquarters, usa, smartsheet, has, empowered, teams, work, seamlessly, scale",
-   "postedAt": "2026-11-21",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "4589c6f9df6ef056",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Software Engineer II - Full Stack (Remote Eligible)",
-   "company": "Smartsheet",
-   "description": "Headquarters: -REMOTE, USA-\nFor over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\nAs a Software Engineer II at Smartsheet, you will help build the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor junior engineers as you grow in your own career. This role is a strong fit for someone with a couple of years of hands-on development experience who is ready to take on more ownership, sharpen their skills in cloud infrastructure, and help shape how the team uses AI tools to work smarter and faster .\nYou Will:\nBuild scalable back-end services for the next generation of applications at Smartsheet (Kotlin, Java)\nSolve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes)\nTake part in code reviews and architectural discussions as you work with other software engineers and product managers\nMentor junior engineers on code quality and other industry best practices\nForge a strong partnership with product management and other key areas of the business\nActively use AI tools to improve personal and team efficiency across coding, testing, design, and troubleshooting, exploring AI integration opportunities within team processes and features, and coaching others on effective AI use\nYou Have:\n2+ years software development experience building highly scalable, highly available applications\n2+ years of programming experience with full stack technologies such Java, Kotlin or TypeScript\n2+ years of experience with cloud technologies (AWS, Azure, etc.)\nExperience developing, documenting, and supporting REST APIs\n6+ months professional experience leveraging AI to improve personal productivity in service of building complex SaaS feature sets\nA degree in Computer Science, Engineering, or a related field or equivalent practical experience\nLegally eligible to work in the U.S. on an ongoing basis\nCurrent US Perks & Benefits:\nEmployer subsidized medical/vision and dental coverage for full-time employees\n401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)\nMonthly stipend to support your work and productivity\nFlexible Time Away Program, plus Sick Time Off\nUS employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans\nUS employees receive 12 paid holidays per year\nUp to 24 weeks of Parental Leave\nPersonal paid Volunteer Day to support our community\nOpportunities for professional growth and development including access to Udemy online courses\nCompany Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account\nTeleworking options from any registered location in the U.S. (role specific)\nSmartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.\nUS Base Salary Pay Range\n$125,000 — $175,000 USD\nGet to Know Us:\nAt Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.\nEqual Opportunity Employer:\nSmartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.\nIf there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.\nTo apply: https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "cb015289-c5dc-4f95-ba2b-1deaf7e3ec86",
-   "createdAt": "2026-11-21T10:32:55+00:00",
-   "requiredSkills": "engineer, full, stack, remote, eligible, headquarters, usa, smartsheet, has, empowered, teams, work",
-   "postedAt": "2026-11-21",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "1975a8de8ef3bc2f",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-20T15:55:36+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -3630,7 +3464,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-20T15:55:56+00:00"
+     "found_at": "2026-12-21T09:59:09+00:00"
     }
    ],
    "matchScore": 53,
@@ -3673,7 +3507,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-20T15:55:44+00:00"
+     "found_at": "2026-12-21T09:58:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -3716,7 +3550,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
-     "found_at": "2026-12-20T15:55:27+00:00"
+     "found_at": "2026-12-21T09:58:44+00:00"
     }
    ],
    "matchScore": 44,
