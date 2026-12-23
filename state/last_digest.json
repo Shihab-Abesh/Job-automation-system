@@ -28,11 +28,9 @@
  ],
  "sources": {
   "bdrecruit": {
-   "found": 0,
-   "errors": [
-    "BDRecruit: empty or refused response"
-   ],
-   "raw": 0
+   "found": 30,
+   "errors": [],
+   "raw": 300
   },
   "jsonld": {
    "found": 5,
@@ -42,7 +40,7 @@
   "rss": {
    "found": 58,
    "errors": [],
-   "raw": 1274
+   "raw": 1291
   },
   "careers": {
    "found": 0,
@@ -56,13 +54,13 @@
   }
  },
  "counts": {
-  "total": 47,
-  "new": 0,
+  "total": 75,
+  "new": 3,
   "expired": 4,
-  "duplicatesFolded": 12,
-  "priorityA": 5,
-  "priorityB": 4,
-  "priorityC": 38
+  "duplicatesFolded": 14,
+  "priorityA": 15,
+  "priorityB": 10,
+  "priorityC": 50
  },
  "filters": {
   "min_salary_bdt": 20000,
@@ -72,8 +70,6 @@
   "drop_expired": true,
   "allow_abroad": false
  },
- "blockedUrls": [
-  "https://bdrecruit.net/wp-json/wp/v2/job_listing?per_page=100&page=1&orderby=date&order=desc&_fields=id,date,link,title,content,metas"
- ],
- "ranAt": "2026-12-23T09:28:33+00:00"
+ "blockedUrls": [],
+ "ranAt": "2026-12-23T17:42:06+00:00"
 }

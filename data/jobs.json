@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-23T09:28:33+00:00",
+ "generatedAt": "2026-12-23T17:42:06+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,11 +31,9 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 0,
-    "errors": [
-     "BDRecruit: empty or refused response"
-    ],
-    "raw": 0
+    "found": 30,
+    "errors": [],
+    "raw": 300
    },
    "jsonld": {
     "found": 5,
@@ -45,7 +43,7 @@
    "rss": {
     "found": 58,
     "errors": [],
-    "raw": 1274
+    "raw": 1291
    },
    "careers": {
     "found": 0,
@@ -59,13 +57,13 @@
    }
   },
   "counts": {
-   "total": 47,
-   "new": 0,
+   "total": 75,
+   "new": 3,
    "expired": 4,
-   "duplicatesFolded": 12,
-   "priorityA": 5,
-   "priorityB": 4,
-   "priorityC": 38
+   "duplicatesFolded": 14,
+   "priorityA": 15,
+   "priorityB": 10,
+   "priorityC": 50
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -75,12 +73,138 @@
    "drop_expired": true,
    "allow_abroad": false
   },
-  "blockedUrls": [
-   "https://bdrecruit.net/wp-json/wp/v2/job_listing?per_page=100&page=1&orderby=date&order=desc&_fields=id,date,link,title,content,metas"
-  ],
-  "ranAt": "2026-12-23T09:28:33+00:00"
+  "blockedUrls": [],
+  "ranAt": "2026-12-23T17:42:06+00:00"
  },
  "jobs": [
+  {
+   "title": "Management Trainee Officer, HR",
+   "company": "PRAN Group",
+   "description": "Position: Management Trainee Officer – HR\nCompany: PRAN Group\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nVacancies: 20\nDeadline: 20 January 2027\nExperience: At most 2 years; freshers are encouraged to apply\nEducation: BBA / MBA or Bachelor’s & Master’s in Human Resource Management or a related field\nAge: 22 to 30 years\nAbout the Role\nPRAN Group is hiring 20 Management Trainee Officers for its HR function.\nKey Responsibilities\nManage end-to-end recruitment from requisition to onboarding\nSource, screen and interview candidates and coordinate assessments\nPartner with business units on workforce needs and HR support\nKeep employee and recruitment records in HRIS and prepare HR reports\nSupport engagement, training, employer branding and campus recruitment\nRequirements\nBBA / MBA or Bachelor’s & Master’s in HRM or a related field\nAt most 2 years of experience; freshers encouraged\nAge 22 to 30 years\nGood communication, analytical and problem-solving skills\nMS Office / Google Workspace and HRIS skills\nBenefits\nProvident fund and mobile bill\nPartially subsidised lunch, yearly salary review and two festival bonuses\nAbout PRAN Group\nPRAN-RFL Group is one of Bangladesh’s leading business conglomerates, serving domestic and international markets.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1569516). The Apply Now button opens the official link. The application deadline is 20 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1569516)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
+   "status": "Awaiting Review",
+   "id": "b41b0835-0898-4aa6-b88b-1cab2c36775a",
+   "createdAt": "2026-12-22T09:45:45+00:00",
+   "requiredSkills": "trainee, officer, pran, group, location, anywhere, bangladesh, type, full, time, vacancies, deadline",
+   "postedAt": "2026-12-22",
+   "deadline": "2027-01-20",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "ffd17a4a87021401",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 83,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee Officer",
+   "company": "r-pac",
+   "description": "Position: Management Trainee Officer (next batch)\nCompany: r-pac Bangladesh Group\nJob Type: Management Trainee (12-month programme)\nDeadline: 30 December 2026\nEducation: Degree in Industrial Production Engineering; fresh graduates encouraged\nAbout the Role\nr-pac Bangladesh Group is inviting applications for its next batch of Management Trainee Officers.\nWhat r-pac Offers\nAn intensive, structured 12-month training programme\nHands-on exposure to manufacturing and supply chain operations\nMentorship and professional development\nLeadership roles in Production and Supply Chain on successful completion of the programme\nRequirements\nGraduates with a degree in Industrial Production Engineering\nFresh graduates are encouraged to apply\nStrong analytical and problem-solving abilities\nExcellent communication and interpersonal skills\nLeadership potential, adaptability and a collaborative mindset\nPassion for operational excellence and continuous improvement\nAbout r-pac\nr-pac International Corporation is a global branding, packaging and labelling company with its own operation in Bangladesh.\nHow to Apply\nInterested candidates can apply through the email your CV to recruitments.bangladesh@r-pac.com (company mailbox) using the Apply Now button. The application deadline is 30 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , email your CV to recruitments.bangladesh@r-pac.com (company mailbox)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-r-pac/",
+   "status": "Awaiting Review",
+   "id": "da5db6f3-bb4b-440b-a940-0444fe1ce7a1",
+   "createdAt": "2026-12-15T08:10:20+00:00",
+   "requiredSkills": "trainee, officer, next, batch, bangladesh, group, type, month, programme, deadline, december, 2026",
+   "postedAt": "2026-12-15",
+   "deadline": "2026-12-30",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "",
+   "distanceKm": null,
+   "fingerprint": "3f6f2192f142469b",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-r-pac/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 83,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Junior Executive / Executive, MIS & Sales Administration",
+   "company": "Rangs Limited",
+   "description": "Position: Junior Executive / Executive, MIS & Sales Administration\nCompany: Rangs Limited (Mitsubishi Motors Bangladesh)\nJob Type: Full Time\nDeadline: 27 December 2026\nSalary: Competitive salary package\nExperience: Relevant experience preferred; fresh graduates are encouraged to apply\nEducation: Bachelor’s degree from a reputed university\nAbout the Role\nRangs Limited, a RANCON company, is hiring a Junior Executive / Executive for MIS & Sales Administration.\nKey Responsibilities\nBooking documents and payment collection when the sales person is absent\nOrder processing and invoicing; verify purchase orders and coordinate payment verification\nVehicle registration, fitness, tax token and bank hypothecation documents with transport authorities\nDelivery documentation, sales support and records management\nRequirements\nBachelor’s degree from a reputed university\nRelevant experience preferred; fresh graduates are encouraged to apply\nStrong communication and interpersonal skills\nProficiency in Microsoft Office\nBenefits\nCompetitive salary package\nAbout Rangs Limited\nRangs Limited is the distributor of Mitsubishi Motors vehicles in Bangladesh and a RANCON company.\nHow to Apply\nEmail your CV to career.mitsubishibd@rancon.com.bd , or use the Apply Now button, which opens your email app. The application deadline is 27 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nApply by email: career.mitsubishibd@rancon.com.bd\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "MIS",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/junior-executive-executive-mis-sales-administration-rangs-limited/",
+   "status": "Awaiting Review",
+   "id": "38478181-e571-4fae-b140-927f2cbfd71f",
+   "createdAt": "2026-12-23T17:41:16+00:00",
+   "requiredSkills": "junior, executive, mis, sales, administration, rangs, limited, mitsubishi, motors, bangladesh, type, full",
+   "postedAt": "2026-12-23",
+   "deadline": "2026-12-27",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "d270ce18bf3589d2",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/junior-executive-executive-mis-sales-administration-rangs-limited/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 83,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 33,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
   {
    "title": "Junior Software Engineer with Accounting Experience (Argentina)",
    "company": "Sezzle",
@@ -107,32 +231,32 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-23T09:28:04+00:00"
+     "found_at": "2026-12-23T17:41:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-23T09:28:04+00:00"
+     "found_at": "2026-12-23T17:41:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-23T09:28:04+00:00"
+     "found_at": "2026-12-23T17:41:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-23T09:28:04+00:00"
+     "found_at": "2026-12-23T17:41:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-23T09:28:04+00:00"
+     "found_at": "2026-12-23T17:41:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-23T09:28:04+00:00"
+     "found_at": "2026-12-23T17:41:35+00:00"
     }
    ],
    "matchScore": 83,
@@ -147,6 +271,49 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Management Trainee Officer, Product Development (Regal Furniture)",
+   "company": "PRAN-RFL Group",
+   "description": "Position: Management Trainee Officer – Product Development (Regal Furniture)\nCompany: PRAN-RFL Group\nJob Location: Lockpur, Bagerhat (Khulna) and Rupganj, Narayanganj\nJob Type: Full Time\nDeadline: 3 January 2027\nEducation: B.Sc. or M.Sc. in Wood Technology, Forestry or a related discipline\nAbout the Role\nPRAN-RFL Group is hiring Management Trainee Officers for the Product Development team of Regal Furniture.\nKey Responsibilities\nAssist in furniture production: wood processing, machining, assembly, finishing and packaging\nMonitor quality standards, productivity targets and schedules\nSupport efficient use of timber, plywood, MDF and other wood-based materials\nInspect raw materials and wood moisture content\nRequirements\nB.Sc. or M.Sc. in Wood Technology, Forestry or a related discipline\nStrong communication and interpersonal skills\nTeamwork and a willingness to learn\nBenefits\nSubsidised lunch, mobile bill and tour allowance\nPerformance bonus, provident fund and leave encashment\nTwo festival bonuses and yearly salary review\nAbout PRAN-RFL Group\nPRAN-RFL Group is one of Bangladesh’s largest manufacturing conglomerates; Regal Furniture is its furniture brand.\nHow to Apply\nInterested candidates can apply through PRAN-RFL’s online application form. The Apply Now button opens the official link. The application deadline is 3 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: forms.gle , apply through PRAN-RFL’s online application form\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
+   "status": "Awaiting Review",
+   "id": "b958f6e1-d2e5-413d-9b5b-f571c305b04c",
+   "createdAt": "2026-12-23T17:41:16+00:00",
+   "requiredSkills": "trainee, officer, development, regal, furniture, pran, rfl, group, location, lockpur, bagerhat, khulna",
+   "postedAt": "2026-12-23",
+   "deadline": "2027-01-03",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Narayanganj",
+   "distanceKm": 19.0,
+   "fingerprint": "6ec42c1e315272d7",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 79,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Narayanganj is about 19.0 km out, past your 10 km limit"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "People Systems & Payroll Analyst",
@@ -174,7 +341,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 75,
@@ -216,7 +383,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 75,
@@ -231,6 +398,132 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Management Trainee Officer, Key Accounts (Export)",
+   "company": "PRAN Group",
+   "description": "Position: Management Trainee Officer – Key Accounts (Export)\nCompany: PRAN Group\nJob Location: Natore\nJob Type: Full Time\nDeadline: 21 January 2027\nExperience: At most 1 year\nEducation: Master’s in Business Administration, International Business, Management, HRM, SCM, Finance, Economics, English, Statistics or a relevant discipline\nAge: 22 to 32 years\nAbout the Role\nPRAN Group is hiring 50 Management Trainee Officers for Key Accounts (Export).\nKey Responsibilities\nManage relationships with assigned export key accounts\nCoordinate with international buyers on orders, specifications and delivery\nSupport quotations, purchase orders, contracts and export documents\nFollow orders from confirmation to shipment with production, QA and logistics\nPrepare forecasts, shipment updates and account reports\nRequirements\nMaster’s in Business, International Business, Management, HRM, SCM, Finance, Economics, English, Statistics or relevant\nAt most 1 year of experience\nAge 22 to 32 years; female candidates are encouraged\nKnowledge of export business and MS Office / Google Workspace\nBenefits\nProvident fund, gratuity and insurance\nMobile bill and performance bonus\nAbout PRAN Group\nPRAN-RFL Group is one of Bangladesh’s leading business conglomerates, serving domestic and international markets.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1569935). The Apply Now button opens the official link. The application deadline is 21 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1569935)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-key-accounts-export-pran-group-2/",
+   "status": "Awaiting Review",
+   "id": "449b879c-69c9-45cb-9c16-1c9076d1f56c",
+   "createdAt": "2026-11-15T10:16:30+00:00",
+   "requiredSkills": "trainee, officer, key, accounts, export, pran, group, location, natore, type, full, time",
+   "postedAt": "2026-12-23",
+   "deadline": "2027-01-21",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "b347d1ecbfc29789",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-key-accounts-export-pran-group-2/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee Officer, Brand",
+   "company": "PRAN-RFL Group",
+   "description": "Position: Management Trainee Officer, Brand\nCompany: RFL Group\nJob Location: Dhaka (Badda)\nJob Type: Full Time\nVacancy: 20\nEducation: BBA / MBA in Marketing\nAge: At least 22 years\nDeadline: 28 December 2026\nAbout the Role\nRFL Group is hiring 20 Management Trainee Officers for Brand.\nKey Responsibilities\nSupport ATL, BTL and TTL marketing strategies\nPlan and execute integrated brand campaigns\nTrack industry trends and consumer behaviour\nReport brand performance to senior management\nRequirements\nBBA or MBA in Marketing\nAge at least 22 years\nAbout PRAN-RFL Group\nPRAN-RFL is one of Bangladesh’s largest diversified conglomerates.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com using the Apply Now button. The application deadline is 28 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
+   "status": "Awaiting Review",
+   "id": "45e74a4f-5c3b-42ca-bb43-baca24fa2adc",
+   "createdAt": "2026-11-29T11:21:55+00:00",
+   "requiredSkills": "trainee, officer, brand, rfl, group, location, dhaka, badda, type, full, time, vacancy",
+   "postedAt": "2026-11-29",
+   "deadline": "2026-12-28",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "",
+   "area": "Badda",
+   "distanceKm": 3.8,
+   "fingerprint": "4bfefdb99d5db56c",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-brand-pran-rfl-group/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "MTO, HR (Training & Organizational Development)",
+   "company": "PRAN-RFL Group",
+   "description": "Position: MTO, HR (Training & Organizational Development)\nCompany: RFL Group\nJob Location: Head Office and any RFL factory location\nJob Type: Full Time\nVacancy: 10\nExperience: At most 1 year; freshers encouraged\nEducation: BBA in Management / HRM or MBA in HRM\nAge: 22 to 32 years\nSalary: Negotiable\nDeadline: 28 December 2026\nAbout the Role\nRFL Group is hiring Management Trainee Officers in HR Training and Organizational Development.\nKey Responsibilities\nPlan and coordinate employee training programs and orientation sessions\nConduct Training Need Assessments\nFacilitate sales training programs\nDevelop training content and maintain training records\nRequirements\nBBA in Management or Human Resource Management, or MBA in HRM\nAge 22 to 32 years\nAt most 1 year of experience; freshers are encouraged to apply\nAbout PRAN-RFL Group\nPRAN-RFL is one of Bangladesh’s largest diversified conglomerates.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com using the Apply Now button. The application deadline is 28 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
+   "status": "Awaiting Review",
+   "id": "fe55333d-6077-4bae-87e4-3cc01a279065",
+   "createdAt": "2026-11-29T11:21:55+00:00",
+   "requiredSkills": "mto, training, organizational, development, rfl, group, location, head, any, factory, type, full",
+   "postedAt": "2026-11-29",
+   "deadline": "2026-12-28",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "554d51553a384e8b",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/mto-hr-training-organizational-development-pran-rfl-group/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Software Engineer Intern",
@@ -258,7 +551,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:52+00:00"
+     "found_at": "2026-12-23T17:41:23+00:00"
     }
    ],
    "matchScore": 75,
@@ -300,7 +593,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 75,
@@ -315,6 +608,223 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Trainee Assistant Officer (Bangla QR Merchant Acquisition)",
+   "company": "Shimanto Bank",
+   "description": "Position: Trainee Assistant Officer (Contractual / Permanent) – Bangla QR Merchant Acquisition\nCompany: Shimanto Bank PLC\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time (Contractual / Permanent)\nDeadline: 24 December 2026\nSalary: Negotiable\nExperience: At least 1 year; freshers are also encouraged to apply\nEducation: Graduation in any discipline, preferably Business\nAge: 25 to 32 years\nAbout the Role\nShimanto Bank PLC is hiring Trainee Assistant Officers for Bangla QR Merchant Acquisition. Freshers are also encouraged to apply.\nKey Responsibilities\nAcquire and onboard new merchants for Bangla QR\nDrive Bangla QR transactions and achieve business targets\nInstall and activate QR codes at merchant locations\nSupport merchants and resolve QR-related issues\nPrepare regular performance reports\nRequirements\nGraduation in any discipline, preferably Business; 3rd division or class discouraged\nAt least 1 year of experience; freshers are also encouraged to apply\nAge 25 to 32 years\nAble to make field visits and work in a team\nAbout Shimanto Bank\nShimanto Bank PLC is a scheduled commercial bank in Bangladesh, sponsored by the Border Guard Bangladesh.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com (job 1568722) using the Apply Now button. The application deadline is 24 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1568722)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Information Technology",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/trainee-assistant-officer-bangla-qr-merchant-acquisition-shimanto-bank/",
+   "status": "Awaiting Review",
+   "id": "e1c9f3a8-ac95-435d-af3c-74caaf3d7f15",
+   "createdAt": "2026-12-19T08:50:28+00:00",
+   "requiredSkills": "trainee, assistant, officer, bangla, merchant, acquisition, contractual, permanent, shimanto, bank, plc, location",
+   "postedAt": "2026-12-19",
+   "deadline": "2026-12-24",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "f341d7017399f9eb",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/trainee-assistant-officer-cds-project-shimanto-bank/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    },
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/trainee-assistant-officer-bangla-qr-merchant-acquisition-shimanto-bank/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee – Retail Sales",
+   "company": "Singer Bangladesh",
+   "description": "Position: Management Trainee – Retail Sales\nCompany: Singer Bangladesh Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Contractual\nDeadline: 8 January 2027\nExperience: Fresh graduates or 1 to 2 years\nEducation: Bachelor of Business Administration (BBA)\nAbout the Role\nSinger Bangladesh is hiring a Management Trainee – Retail Sales to build a pipeline of future sales leaders for its nationwide retail sales operations.\nKey Responsibilities\nSupport district-level retail sales operations under the guidance of the Area Manager\nGain hands-on exposure to showroom operations, field sales execution and market coverage\nAssist in sales planning, target tracking and daily operations\nSupport local trade marketing and promotional activities\nAnalyse market feedback and prepare basic sales and performance reports\nRequirements\nBachelor of Business Administration (BBA); a bachelor’s in Business Administration, Marketing, Supply Chain or related disciplines is preferred\nFresh graduates or candidates with 1-2 years of relevant experience\nAge at most 28 years\nWillingness to work in field-based roles outside Dhaka\nStrong analytical skills, leadership potential and learning agility\nProgram lasts 6 months initially; high performers may move into District Manager-level roles, subject to business requirements\nAbout Singer Bangladesh\nSinger Bangladesh Limited is an electrical and electronics goods manufacturer and marketer.\nHow to Apply\nInterested candidates can apply through the apply online through Singer Bangladesh’s circular on bdjobs.com using the Apply Now button. The application deadline is 8 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through Singer Bangladesh’s circular on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
+   "status": "Awaiting Review",
+   "id": "3b7a2a1a-400e-4713-a723-3d7c7c52c0fd",
+   "createdAt": "2026-12-10T17:35:26+00:00",
+   "requiredSkills": "trainee, retail, sales, singer, bangladesh, limited, location, anywhere, type, contractual, deadline, january",
+   "postedAt": "2026-12-10",
+   "deadline": "2027-01-08",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresh Graduate",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "7239fe995bc2fd29",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Trainee – Agreement Management",
+   "company": "Wärtsilä",
+   "description": "Position: Trainee – Agreement Management\nCompany: Wärtsilä Bangladesh\nJob Location: Dhaka\nJob Type: Full Time\nExperience: No prior experience stated; trainee role\nEducation: B.Sc. in Electrical, Mechanical or Marine Engineering\nDeadline: Not stated in the circular\nAbout the Role\nWärtsilä is hiring a Trainee – Agreement Management for its Field Service team in Bangladesh, with hands-on learning on engines and auxiliary equipment.\nKey Responsibilities\nLearn and support the operation, maintenance, troubleshooting and repair of engines and auxiliary equipment\nAssist experienced engineers and technicians in field service work\nEnsure accuracy, completeness and quality in daily tasks\nFollow Wärtsilä’s Quality, Health, Safety and Environmental (QHSE) guidelines\nRequirements\nB.Sc. in Electrical, Mechanical or Marine Engineering with a good academic record\nBangladeshi nationality\nWilling to travel frequently within Bangladesh and internationally\nMicrosoft Excel, Word, Access and PowerPoint\nGood written and spoken English\nWhat You Get\nHands-on experience with engines and technical systems\nLearning from experienced engineers\nExposure to a global organisation\nAbout Wärtsilä\nWärtsilä is a global leader in innovative technologies and lifecycle solutions for the marine and energy markets, listed on Nasdaq Helsinki.\nHow to Apply\nInterested candidates can apply through the apply on Wärtsilä’s own careers site using the Apply Now button. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: careers.wartsila.com , apply on Wärtsilä’s own careers site\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Application Support",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
+   "status": "Awaiting Review",
+   "id": "6b02a523-92a2-458c-92d1-5c9aa87911d1",
+   "createdAt": "2026-12-20T08:56:22+00:00",
+   "requiredSkills": "trainee, agreement, rtsil, bangladesh, location, dhaka, type, full, time, prior, stated, education",
+   "postedAt": "2026-12-20",
+   "deadline": "2027-01-19",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "69b67a6c86663474",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Therap (BD)",
+   "description": "Position: Software Engineer\nCompany: Therap (BD) Ltd.\nJob Location: Banani, Dhaka\nJob Type: Full Time\nDeadline: Not stated in the circular\nEducation: Graduates or final semester students of Computer Science or a related technical field\nAbout the Role\nTherap (BD) Ltd. is hiring Software Engineers in Banani, Dhaka. Graduates and final semester students of Computer Science or a related field can apply.\nRequirements\nGraduates or final semester students of Computer Science or a related technical field\nGood programming skills in at least one of C/C++, C#, Java, Go, Rust or Python\nKnowledge of data structures and algorithms\nBasic knowledge of SQL and relational databases\nAble to explain technical concepts clearly\nAbout Therap (BD)\nTherap (BD) Ltd. is a US-based software company registered in Bangladesh, operating since 2004.\nHow to Apply\nInterested candidates can apply online on Therap’s job page. The Apply Now button opens the official link. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: therap.hire.trakstar.com , apply online on Therap’s job page\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Software Development",
+   "location": "Dhaka (Banani)",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
+   "status": "Awaiting Review",
+   "id": "835a7d28-ab69-4799-b92f-bb18ea6df26a",
+   "createdAt": "2026-12-21T09:58:42+00:00",
+   "requiredSkills": "engineer, therap, location, banani, dhaka, type, full, time, deadline, not, stated, circular",
+   "postedAt": "2026-12-21",
+   "deadline": "2027-01-20",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresh Graduate",
+   "area": "Banani",
+   "distanceKm": 3.5,
+   "fingerprint": "cdfb64888085755c",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 71,
+   "scoreParts": {
+    "title": 100,
+    "level": 65,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Executive / Assistant, Marketing",
+   "company": "Bangladesh Honda",
+   "description": "Position: Executive/Assistant – Marketing\nCompany: Bangladesh Honda Pvt. Ltd.\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 5 January 2027\nSalary: Negotiable\nExperience: At most 4 years\nEducation: Bachelor’s degree in Marketing or related\nAge: 25 to 32 years\nAbout the Role\nBangladesh Honda Pvt. Ltd. is hiring an Executive / Assistant for Marketing in Dhaka (2 vacancies).\nKey Responsibilities\nPlan and run campaigns, outdoor branding, university and mall activations, roadshows and events\nOrganise customer engagement activities and product launches\nRun brand collaborations, influencer and motorcycle vlogger engagements\nProduce event videos and digital content for social media\nCoordinate TVC, OVC and film production\nRequirements\nBachelor’s degree in Marketing or a related discipline\nUp to 4 years of experience\nAge 25 to 32 years\nAbout Bangladesh Honda\nBangladesh Honda Pvt. Ltd. is Honda Motor Co.’s joint venture in Bangladesh, making and selling Honda motorcycles.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com (job 1567835) using the Apply Now button. The application deadline is 5 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1567835)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Information Technology",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
+   "status": "Awaiting Review",
+   "id": "16df6946-5109-4b5e-b51d-136e28737a21",
+   "createdAt": "2026-12-18T09:03:18+00:00",
+   "requiredSkills": "executive, assistant, marketing, executive/assistant, bangladesh, honda, pvt., location, dhaka, type, full, time",
+   "postedAt": "2026-12-18",
+   "deadline": "2027-01-05",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "1 Year",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "db6b6d559993afe9",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 70,
+   "scoreParts": {
+    "title": 100,
+    "level": 80,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "AWS Software Engineer",
@@ -342,7 +852,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2026-12-23T09:27:52+00:00"
+     "found_at": "2026-12-23T17:41:23+00:00"
     }
    ],
    "matchScore": 66,
@@ -385,7 +895,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 66,
@@ -427,7 +937,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 66,
@@ -469,12 +979,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 66,
@@ -489,6 +999,309 @@
     "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Executive – TAX, VAT & MIS",
+   "company": "Anwar Group",
+   "description": "Position: Executive – TAX, VAT & MIS\nCompany: Anwar Group of Industries.\nJob Location: Dhaka (Motijheel)\nJob Type: Full Time\nDeadline: 31 December 2026\nExperience: At least 2 years (Garments, Group of Companies, Textile)\nEducation: BBA in Accounting; must have completed CACC\nAbout the Role\nAnwar Group of Industries is hiring an Executive – TAX, VAT & MIS for its Motijheel, Dhaka office.\nKey Responsibilities\nAssist in preparing financial statements for external audit and coordinate with external auditors\nPrepare and collect supporting documents for tax audits\nPrepare monthly/quarterly withholding tax returns and update tax accounts in the system\nSupport TDS & VDS issues daily\nPrepare monthly consolidated reports for management\nPrepare credit and debit notes for adjustments\nReview bills for TDS & VDS, prepare monthly tax payment requisitions and ensure timely deposit to the government treasury\nHandle bank-related transactions and tax documentation\nRequirements\nBBA in Accounting; must have completed CACC\nAt least 2 years of experience in Garments, Group of Companies or Textile\nAge at most 32 years; male candidates only\nBenefits\nT/A, Mobile bill, Insurance, afternoon snacks\nYearly salary review; 2 festival bonuses\nAbout Anwar Group\nAnwar Group of Industries is a Bangladeshi industrial group of companies.\nHow to Apply\nInterested candidates can apply through the apply online via bdjobs using the Apply Now button. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online via bdjobs\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "MIS",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/executive-tax-vat-mis-anwar-group/",
+   "status": "Awaiting Review",
+   "id": "096a213e-5fd7-4c35-a987-05a5806527fc",
+   "createdAt": "2026-12-13T16:56:10+00:00",
+   "requiredSkills": "executive, tax, vat, mis, anwar, group, industries., location, dhaka, motijheel, type, full",
+   "postedAt": "2026-12-13",
+   "deadline": "2026-12-31",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "2 Years",
+   "area": "Motijheel",
+   "distanceKm": 4.2,
+   "fingerprint": "177c1939933bedad",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/executive-tax-vat-mis-anwar-group/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 64,
+   "scoreParts": {
+    "title": 100,
+    "level": 55,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Business Development Executive (Officer – FEO)",
+   "company": "SBAC Bank Investment",
+   "description": "Position: Business Development Executive (Officer – FEO)\nCompany: SBAC Bank Investment Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nExperience: Minimum 2 years in the Bangladesh capital market, securities or stock brokerage industry\nEducation: Post-graduation / 4 years graduation, preferably in Finance, Accounting, Management or Marketing\nDeadline: 25 December 2026\nAbout the Role\nSBAC Bank Investment Limited is hiring Business Development Executives (Officer – FEO) to grow its stock brokerage business.\nKey Responsibilities\nFind and acquire new brokerage clients\nBuild relationships with existing and prospective investors\nPromote brokerage services and online trading to individual and institutional clients\nHelp clients with BO account opening, activation and fund deposits\nMeet business development targets and report to management\nRequirements\nPost-graduation / 4 years graduation, preferably in Finance, Accounting, Management or Marketing (no 3rd division or CGPA below 3.00)\nMinimum 2 years of experience in the Bangladesh capital market, securities or stock brokerage industry\nTrack record in brokerage business development and client acquisition\nPractical knowledge of DSE, CSE, CDBL and brokerage operations\nAbout SBAC Bank Investment\nSBAC Bank Investment Limited is a subsidiary of SBAC Bank PLC and a TREC holder of the Dhaka Stock Exchange.\nHow to Apply\nInterested candidates can apply through the apply online through the bdjobs circular using the Apply Now button. The application deadline is 25 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: hotjobs1.bdjobs.com (where we found this vacancy)\nOfficial link: hotjobs1.bdjobs.com , apply online through the bdjobs circular\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
+   "status": "Awaiting Review",
+   "id": "493fc479-11f3-43b3-a67d-f7a8302cdbab",
+   "createdAt": "2026-12-06T11:16:34+00:00",
+   "requiredSkills": "business, development, executive, officer, feo, sbac, bank, investment, limited, location, anywhere, bangladesh",
+   "postedAt": "2026-12-06",
+   "deadline": "2026-12-25",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "2 Years",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "8e7e150dfcd14d3d",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/business-development-executive-eo-to-favp-sbac-bank-investment/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    },
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 64,
+   "scoreParts": {
+    "title": 100,
+    "level": 55,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "MTO / Executive – General Admin",
+   "company": "Viyellatex Group",
+   "description": "Position: MTO / Executive – General Admin\nCompany: Viyellatex Group\nJob Location: Dhaka\nJob Type: Full Time\nExperience: At least 2 years; freshers are also encouraged to apply\nEducation: BBA in Management or Human Resource Management\nDeadline: 2 January 2027\nAbout the Role\nViyellatex Group is hiring an MTO / Executive – General Admin in Dhaka.\nKey Responsibilities\nAssist in day-to-day administrative activities across the office premises\nManage and schedule board of directors meetings\nCoordinate transport, vehicles, fuel and drivers\nCoordinate procurement of office supplies and vendor services\nRequirements\nBBA in Management or Human Resource Management\nAt least 2 years of experience; freshers are also encouraged\nAge at least 25 years\nProficiency in MS Excel and Word; willingness to work in a factory-based environment\nAbout Viyellatex Group\nViyellatex Group is a 100% export oriented composite garments group in Bangladesh.\nHow to Apply\nInterested candidates can apply through the apply online through the bdjobs circular using the Apply Now button. The application deadline is 2 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through the bdjobs circular\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
+   "status": "Awaiting Review",
+   "id": "3d18c46c-503f-47c6-bba8-e9c927d4c10b",
+   "createdAt": "2026-12-05T11:25:15+00:00",
+   "requiredSkills": "mto, executive, general, viyellatex, group, location, dhaka, type, full, time, least, freshers",
+   "postedAt": "2026-12-05",
+   "deadline": "2027-01-02",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "2 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "6cde0ad4894e04d6",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 64,
+   "scoreParts": {
+    "title": 100,
+    "level": 55,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "MTO / Executive, Commercial (Export & Import)",
+   "company": "Viyellatex Group",
+   "description": "Position: MTO / Executive – Commercial (Export & Import)\nCompany: Viyellatex Group\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 21 January 2027\nSalary: Negotiable\nExperience: At least 2 years in garments or textile; freshers are also encouraged to apply\nEducation: BBA / MBA in Management, Finance, Accounting, International Business or relevant; SCM also considered\nAge: At least 25 years\nAbout the Role\nViyellatex Group is hiring an MTO / Executive for Commercial (Export & Import).\nKey Responsibilities\nHandle day-to-day export and import shipments\nPrepare PI, commercial invoices, packing lists, EXP forms and LC documents\nManage LC, back-to-back LC, amendments and payments with banks\nTrack customs clearance and export proceeds realisation\nRequirements\nBBA / MBA in Management, Finance, Accounting, International Business or relevant\nAt least 2 years in garments or textile; freshers are also encouraged\nKnowledge of LC documentation, customs and shipping\nAge at least 25 years\nAbout Viyellatex Group\nViyellatex Group is a 100% export oriented composite garments group in Bangladesh.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1569887). The Apply Now button opens the official link. The application deadline is 21 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1569887)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
+   "status": "Awaiting Review",
+   "id": "434fc97b-3067-49db-9caa-ca42196317af",
+   "createdAt": "2026-12-23T17:41:16+00:00",
+   "requiredSkills": "mto, executive, commercial, export, import, viyellatex, group, location, dhaka, type, full, time",
+   "postedAt": "2026-12-23",
+   "deadline": "2027-01-21",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "2 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "763315b4a8894187",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 64,
+   "scoreParts": {
+    "title": 100,
+    "level": 55,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee Officer (MTO)",
+   "company": "Crown Cement",
+   "description": "Position: Management Trainee Officer (MTO)\nCompany: Crown Cement Concrete & Building Products Ltd.\nDepartment: Marketing & Sales\nJob Location: Dhaka & Chattogram\nExperience: Fresher\nEducation: B.Sc. in Civil Engineering\nDeadline: 27 December 2026\nAbout the Role\nCrown Cement is hiring fresh Civil Engineering graduates as Management Trainee Officers in Marketing & Sales, in Dhaka and Chattogram.\nRequirements\nB.Sc. in Civil Engineering from BUET, CUET, RUET, KUET, SUST, DUET, BRAC or NSU\nFreshers can apply\nProficiency in English\nProficiency in Microsoft Office products\nAbout Crown Cement\nCrown Cement Concrete & Building Products Ltd. is hiring for its Marketing & Sales department. The vacancy was shared by Crown Cement’s HR team.\nHow to Apply\nEmail your CV to career@crowncement.com , or use the Apply Now button, which opens your email app. The application deadline is 27 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: Crown Cement HR on LinkedIn (where we found this vacancy)\nApply by email: career@crowncement.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Chattogram, Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-mto-crown-cement/",
+   "status": "Awaiting Review",
+   "id": "e0c0199c-fe15-4793-b8dc-2de61707e149",
+   "createdAt": "2026-12-21T20:00:39+00:00",
+   "requiredSkills": "trainee, officer, mto, crown, cement, concrete, building, products, department, marketing, sales, location",
+   "postedAt": "2026-12-21",
+   "deadline": "2026-12-27",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Chattogram",
+   "distanceKm": 211.4,
+   "fingerprint": "8d12162fddcce7cf",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-mto-crown-cement/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 79,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Chattogram is about 211.4 km out, past your 10 km limit"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee Officer, Export",
+   "company": "RFL Group",
+   "description": "Position: Management Trainee Officer – Export\nCompany: RFL Group\nJob Location: RFL Industrial Park, Kaliganj, Gazipur\nJob Type: Full Time\nVacancies: 10\nDeadline: 15 January 2027\nEducation: MBA in a relevant discipline; M.Sc. or B.Sc. graduates in Engineering, Statistics or Social Science can also apply\nAge: At least 22 years\nAbout the Role\nRFL Group is hiring 10 Management Trainee Officers for Export at RFL Industrial Park, Gazipur.\nKey Responsibilities\nCoordinate export orders from start to shipment\nResearch export markets and global trade trends\nCommunicate with international clients on orders and delivery\nWork with production, procurement and warehousing teams\nRequirements\nMBA in Marketing, International Business, Finance, Management, SCM, MIS or a relevant discipline\nM.Sc. or B.Sc. graduates in Engineering, Statistics or Social Science with strong communication skills can also apply\nAge at least 22 years\nBenefits\nSalary review after the 6-month probation period\nAccommodation at the factory location\nMobile bill, tour allowance and provident fund\nTwo festival bonuses and yearly salary review\nAbout RFL Group\nPRAN-RFL Group is one of Bangladesh’s leading business conglomerates, serving domestic and international markets.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com (job 1568310) using the Apply Now button. The application deadline is 15 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1568310)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Gazipur, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
+   "status": "Awaiting Review",
+   "id": "36be7695-5404-4e84-bb97-79091b4cfdf1",
+   "createdAt": "2026-12-19T08:50:28+00:00",
+   "requiredSkills": "trainee, officer, export, rfl, group, location, industrial, park, kaliganj, gazipur, type, full",
+   "postedAt": "2026-12-19",
+   "deadline": "2027-01-15",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "",
+   "area": "Gazipur",
+   "distanceKm": 26.4,
+   "fingerprint": "743d43f0be187987",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 79,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Gazipur is about 26.4 km out, past your 10 km limit"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee Officer (MTO), Brand",
+   "company": "PRAN Group",
+   "description": "Position: Management Trainee Officer (MTO) – Brand\nCompany: PRAN Group\nJob Location: Dhaka, Natore, Rajshahi\nJob Type: Full Time\nDeadline: 14 January 2027\nSalary: Tk. 25,000 (monthly)\nExperience: Fresh graduates are encouraged to apply\nEducation: Bachelor’s and Master’s degrees from a reputed university\nAge: 22 to 32 years\nAbout the Role\nPRAN Group is hiring Management Trainee Officers (MTO) for Brand. Fresh graduates are encouraged to apply.\nKey Responsibilities\nHelp develop and run brand strategies and campaigns\nResearch consumers, market trends and competitors\nSupport product launches, activations and events\nCoordinate with creative and advertising agencies\nPrepare brand performance and campaign reports\nRequirements\nBachelor’s and Master’s degrees from a reputed university\nUnderstanding of branding and marketing principles\nMS Excel and PowerPoint\nCreative, analytical and good at presenting\nAge 22 to 32 years\nAbout PRAN Group\nPRAN-RFL Group is one of Bangladesh’s leading business conglomerates, serving domestic and international markets.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com (job 1567920) using the Apply Now button. The application deadline is 14 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1567920)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
+   "status": "Awaiting Review",
+   "id": "936b244f-7318-479b-abce-bac3f419f40a",
+   "createdAt": "2026-12-20T08:56:22+00:00",
+   "requiredSkills": "trainee, officer, mto, brand, pran, group, location, dhaka, natore, rajshahi, type, full",
+   "postedAt": "2026-12-20",
+   "deadline": "2027-01-14",
+   "salaryMin": 25000,
+   "salaryMax": null,
+   "salaryText": "Tk 25,000",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Rajshahi",
+   "distanceKm": 193.9,
+   "fingerprint": "bb0d030dc3dc3609",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Rajshahi is about 193.9 km out, past your 10 km limit"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Senior PHP Developer, AI-assisted (part-time contract)",
@@ -516,7 +1329,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 73,
@@ -559,7 +1372,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 71,
@@ -601,7 +1414,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 65,
@@ -644,7 +1457,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 65,
@@ -687,7 +1500,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 61,
@@ -730,7 +1543,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2026-12-23T09:27:52+00:00"
+     "found_at": "2026-12-23T17:41:23+00:00"
     }
    ],
    "matchScore": 61,
@@ -774,7 +1587,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 61,
@@ -817,7 +1630,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-     "found_at": "2026-12-23T09:27:52+00:00"
+     "found_at": "2026-12-23T17:41:23+00:00"
     }
    ],
    "matchScore": 61,
@@ -860,7 +1673,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 61,
@@ -903,7 +1716,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 61,
@@ -946,7 +1759,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 61,
@@ -989,7 +1802,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-23T09:28:12+00:00"
+     "found_at": "2026-12-23T17:41:44+00:00"
     }
    ],
    "matchScore": 61,
@@ -1032,7 +1845,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 61,
@@ -1048,6 +1861,49 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Fraud Analyst & Project Coordinator, Card Center",
+   "company": "Commercial Bank of Ceylon PLC",
+   "description": "Position: Fraud Analyst & Project Coordinator, Card Center\nCompany: Commercial Bank of Ceylon PLC\nJob Location: Bangladesh\nEmployment Type: Full-time\nExperience: Minimum 3 years, preferably in card operations or fraud monitoring and project delivery\nEducation: Minimum Bachelor’s degree in CSE, IT, Business Administration or a related field\nSalary: Not mentioned\nDeadline: 24 December 2026\nAbout the Role\nCommercial Bank of Ceylon PLC (CBC) is hiring a Fraud Analyst & Project Coordinator for the Card Center of its Bangladesh Operations.\nKey Responsibilities\nMonitor credit and debit card transactions across ATM, POS, e-commerce and international channels to identify suspicious activity and potential fraud\nReview alerts and unusual spending patterns, assess risk and prioritize cases for investigation and escalation\nCoordinate customer verification with the Call Centre and branches, and arrange card restrictions or preventive action\nAnalyze emerging fraud trends, alert effectiveness and false positives, and recommend monitoring rule improvements\nInvestigate suspected unauthorized transactions, account takeover, phishing, OTP compromise and card data theft\nTrack fraud losses, recoveries and outstanding cases, and follow up on corrective actions\nMaintain project plans, milestones, risks and action logs; follow up with vendors, processors and card schemes; coordinate UAT\nPrepare fraud MIS, incident summaries, project updates and inputs for Bangladesh Bank, Head Office and card scheme reporting\nRequirements\nMinimum Bachelor’s degree in CSE, IT, Business Administration or a related field\nMinimum 3 years of experience, preferably in card operations or fraud monitoring and project delivery\nAbout Commercial Bank of Ceylon PLC\nCommercial Bank of Ceylon PLC (CBC), founded in 1920, is a leading commercial bank of Sri Lanka with a strong presence in Bangladesh.\nHow to Apply\nInterested candidates can apply through the Commercial Bank of Ceylon’s own job post on LinkedIn using the Apply Now button. The application deadline is 24 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , Commercial Bank of Ceylon’s own job post on LinkedIn\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/fraud-analyst-project-coordinator-card-center-commercial-bank-of-ceylon-plc/",
+   "status": "Awaiting Review",
+   "id": "423ba050-8931-422a-97d5-876a3f1f20dc",
+   "createdAt": "2026-12-15T22:30:40+00:00",
+   "requiredSkills": "fraud, analyst, coordinator, card, center, commercial, bank, ceylon, plc, location, bangladesh, employment",
+   "postedAt": "2026-12-15",
+   "deadline": "2026-12-24",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "3 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "45035c1502f4ab78",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/fraud-analyst-project-coordinator-card-center-commercial-bank-of-ceylon-plc/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 58,
+   "scoreParts": {
+    "title": 100,
+    "level": 30,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Staff Software Engineer - Data Platform & Entity Resolution",
@@ -1075,7 +1931,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 57,
@@ -1118,7 +1974,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:52+00:00"
+     "found_at": "2026-12-23T17:41:23+00:00"
     }
    ],
    "matchScore": 57,
@@ -1161,7 +2017,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 57,
@@ -1205,7 +2061,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 57,
@@ -1222,6 +2078,49 @@
     "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Business Analyst (PO to FAVP)",
+   "company": "Al-Arafah Islami Bank",
+   "description": "Position: Business Analyst (PO-FAVP)\nCompany: Al-Arafah Islami Bank PLC\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 31 December 2026\nSalary: Negotiable\nExperience: At least 5 years, preferably in banking, a Board/Company Secretariat or a Chairman’s office\nEducation: Master’s plus a four-year Bachelor’s in Finance, Accounting, Economics, Banking, Business or related\nAge: At most 40 years\nAbout the Role\nAl-Arafah Islami Bank is hiring a Business Analyst (PO to FAVP) to give secretarial, communication and analytical support to the Chairman / Executive Committee Chairman.\nKey Responsibilities\nCarry out secretarial duties with the Chairman’s and Board Secretariat\nCollect and verify information from divisions and branches\nPrepare briefings on proposals, memos and reports\nAnalyse business data and prepare summaries, charts and presentations\nFollow up on implementation of Board-approved strategies\nRequirements\nMaster’s degree plus a four-year Bachelor’s in Finance, Accounting, Economics, Banking, Business or related\nCGPA 3.20/4.00 (or 4.00/5.00) in both degrees and GPA 4.50 in SSC and HSC\nAt least 5 years of relevant experience, preferably in banking\nStrong English and Bangla writing; MS Office and Visio\nChartered Secretary (ICSB) or corporate governance certification preferred; age at most 40\nAbout Al-Arafah Islami Bank\nAl-Arafah Islami Bank PLC is a Shariah-based Islamic bank in Bangladesh with 226 branches and 76 sub-branches across the country.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1569770). The Apply Now button opens the official link. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1569770)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Business Analysis",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
+   "status": "Awaiting Review",
+   "id": "89f5c095-cd0a-4aac-897d-3a669c4ec9f4",
+   "createdAt": "2026-12-22T09:45:45+00:00",
+   "requiredSkills": "business, analyst, favp, arafah, islami, bank, plc, location, dhaka, type, full, time",
+   "postedAt": "2026-12-22",
+   "deadline": "2026-12-31",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "5 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "412b3fe42181a483",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Sr Staff Software Development Engineer",
@@ -1249,17 +2148,17 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:52+00:00"
+     "found_at": "2026-12-23T17:41:23+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-staff-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 57,
@@ -1303,7 +2202,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:32+00:00"
     }
    ],
    "matchScore": 57,
@@ -1346,7 +2245,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 57,
@@ -1389,7 +2288,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 57,
@@ -1432,7 +2331,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 57,
@@ -1448,6 +2347,50 @@
     "Title matches your excluded list (Principal)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Business Analyst / Senior Business Analyst, CEO’s Office",
+   "company": "Robi Axiata",
+   "description": "Position: Business Analyst / Senior Business Analyst, CEO’s Office\nCompany: Robi Axiata PLC\nJob Location: Dhaka\nJob Type: Full Time\nEducation: Bachelor’s degree in Business, Statistics, Economics, Science, Engineering or a relevant discipline\nDeadline: Not stated in the circular\nAbout the Role\nRobi Axiata is hiring a Business Analyst / Senior Business Analyst for the CEO’s Office.\nKey Responsibilities\nConduct deep-dive analysis of commercial, financial, customer, technology and operational performance\nPrepare executive presentations for the CEO, senior leadership and board-related forums\nRun structured research and benchmarking against local and international peers\nTrack priority deliverables of the CEO’s Office and follow up with stakeholders\nRequirements\nBachelor’s degree in Business, Statistics, Economics, Science, Engineering or a relevant discipline from a reputed university\nStrong PowerPoint and Excel skills, including executive presentation design and data analysis\nResearch, benchmarking and business case skills\nPower BI or SQL will be an added advantage\nAbout Robi Axiata\nRobi Axiata PLC is Bangladesh’s second-largest mobile operator, majority owned by Axiata Group.\nHow to Apply\nInterested candidates can apply through the apply through the listing (Robi careers portal) using the Apply Now button. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , apply through the listing (Robi careers portal)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Business Analysis",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
+   "status": "Awaiting Review",
+   "id": "6e8072ad-c213-4bd4-ba35-36a3ae384b35",
+   "createdAt": "2026-11-30T12:48:31+00:00",
+   "requiredSkills": "business, analyst, senior, ceo, robi, axiata, plc, location, dhaka, type, full, time",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-30",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "8c78d354f87a2bbb",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting",
+    "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Senior Software Engineer, Security Platform",
@@ -1475,7 +2418,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 57,
@@ -1491,6 +2434,93 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Officer, Channel Development and Distribution Management",
+   "company": "BRAC Bank PLC",
+   "description": "Position: Officer, Channel Development and Distribution Management\nCompany: BRAC Bank PLC\nJob Location: Dhaka\nEmployment Type: Full-time\nExperience: At least 2 years in banks\nEducation: Bachelor’s degree from a reputed university with a satisfactory academic track record\nSalary: Not mentioned\nDeadline: 30 December 2026\nAbout the Role\nBRAC Bank PLC is hiring an Officer, Channel Development and Distribution Management for its SME Banking Division in Dhaka.\nKey Responsibilities\nAssist in implementing channel development and distribution plans to expand WSME business outreach through branches, SME sales teams and other designated distribution channels\nRegularly monitor business performance across branches and sales teams, including financing, deposits, customer acquisition, lead generation and conversion, and maintain updated performance trackers\nCoordinate with branches and SME sales teams to facilitate business sourcing, distribution of customer leads, product promotion and achievement of assigned WSME business targets\nIdentify potential sales opportunities and distribution gaps and recommend initiatives to improve market coverage\nFacilitate the distribution of product information, marketing materials, sales resources and business leads to relevant branches and sales teams\nCoordinate sales campaigns, business drives, motivational activities and recognition programs for the distribution network\nRequirements\nBachelor’s degree from a reputed university with a satisfactory academic track record\nAt least 2 years of experience in banks\nProficiency in MS Excel, performance management tools, and monitoring and evaluation (M&E)\nExcellent coordination and stakeholder management skills\nInnovative mindset and strong communication and people management skills\nAbout BRAC Bank PLC\nBRAC Bank PLC is one of Bangladesh’s leading private commercial banks and the first Bangladeshi bank on Forbes’ World’s 500 Top Performing Banks list.\nHow to Apply\nInterested candidates can apply through the BRAC Bank’s circular on bdjobs (apply online) using the Apply Now button. The application deadline is 30 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , BRAC Bank’s circular on bdjobs (apply online)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Business Analysis",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/officer-channel-development-and-distribution-management-brac-bank-plc/",
+   "status": "Awaiting Review",
+   "id": "d1e52494-6d90-4604-99b4-1ca34a067bb8",
+   "createdAt": "2026-12-13T16:56:10+00:00",
+   "requiredSkills": "officer, channel, development, distribution, brac, bank, plc, location, dhaka, employment, type, full",
+   "postedAt": "2026-12-13",
+   "deadline": "2026-12-30",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "2 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "04d094402e1a14b1",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/officer-channel-development-and-distribution-management-brac-bank-plc/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 55,
+   "scoreParts": {
+    "title": 67,
+    "level": 55,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Brand Executive / Sr. Brand Executive, Strategic Marketing",
+   "company": "ACI",
+   "description": "Position: Brand Executive / Sr. Brand Executive, Strategic Marketing\nCompany: ACI PLC (Pharmaceuticals)\nJob Location: Dhaka\nJob Type: Full Time\nExperience: 1 to 2 years in pharmaceuticals; freshers can also apply\nEducation: M.Pharm / B.Pharm from a reputed institution\nDeadline: 31 December 2026\nAbout the Role\nACI PLC is hiring a Brand Executive / Senior Brand Executive in Strategic Marketing for its pharmaceutical business.\nKey Responsibilities\nDevelop marketing strategy, budget and promotional activities for assigned brands\nPrepare and allocate promotional materials\nPrepare quarterly brand strategies and tactics for the field force\nAnalyze brand performance and train the field force\nRequirements\nM.Pharm or B.Pharm from a reputed institution\n1 to 2 years of relevant experience in pharmaceuticals\nFreshers can also apply\nAbout ACI\nACI PLC is one of Bangladesh’s leading conglomerates in pharmaceuticals and consumer brands.\nHow to Apply\nInterested candidates can apply through the apply through ACI’s application form using the Apply Now button. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: docs.google.com , apply through ACI’s application form\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Information Technology",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
+   "status": "Awaiting Review",
+   "id": "d7a4b369-486d-4dbe-a26b-d5405f10aee8",
+   "createdAt": "2026-11-30T12:48:31+00:00",
+   "requiredSkills": "brand, executive, sr., strategic, marketing, aci, plc, pharmaceuticals, location, dhaka, type, full",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-31",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresh Graduate",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "8d183fb12748548d",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
+     "found_at": "2026-12-23T17:41:23+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting",
+    "Title matches your excluded list (Sr)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Staff Software Development Engineer - Windows Endpoint",
@@ -1518,7 +2548,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1534,6 +2564,49 @@
     "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Deputy Manager, Data Analyst",
+   "company": "BRACNet",
+   "description": "Position: Deputy Manager – Data Analyst\nCompany: BRACNet Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nDeadline: 16 January 2027\nSalary: Negotiable\nExperience: 8 to 12 years\nEducation: B.Sc. in CSE, ETE, Applied Statistics or Data Science; MBA\nAge: At least 30 years\nAbout the Role\nBRACNet Limited is hiring a Deputy Manager, Data Analyst to turn its customer support data into dashboards, reports and insight.\nKey Responsibilities\nBuild and maintain dashboards for SLA, resolution time, backlog, CSAT and NPS\nProduce weekly, monthly and quarterly performance reports for management\nRun root-cause, trend and Pareto analysis on tickets, outages and complaints\nLink support, network, billing and CRM data to find churn and revenue risk\nForecast ticket volume and staffing needs\nRequirements\nB.Sc. in CSE, ETE, Applied Statistics or Data Science; MBA\n8 to 12 years of experience\nAge at least 30 years\nProvident fund, gratuity, profit share and two weekly holidays\nAbout BRACNet\nBRACNet Limited is a Bangladeshi internet service and connectivity provider.\nHow to Apply\nInterested candidates can apply through the apply online on bdjobs.com (job 1568434) using the Apply Now button. The application deadline is 16 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1568434)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Data & Reporting",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
+   "status": "Awaiting Review",
+   "id": "07e9f43a-a3c1-4b7c-91b2-9566634b1dff",
+   "createdAt": "2026-12-18T09:03:18+00:00",
+   "requiredSkills": "deputy, analyst, bracnet, limited, location, anywhere, bangladesh, type, full, time, deadline, january",
+   "postedAt": "2026-12-18",
+   "deadline": "2027-01-16",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "8+",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "d58ec162e1e5573f",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Manager)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Senior Software Engineer",
@@ -1561,7 +2634,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1604,7 +2677,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:32+00:00"
     }
    ],
    "matchScore": 53,
@@ -1647,7 +2720,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1690,7 +2763,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1733,7 +2806,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1776,7 +2849,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 53,
@@ -1792,6 +2865,50 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Executive / Sr. Executive, IT Support",
+   "company": "Omera Petroleum",
+   "description": "Position: Executive / Sr. Executive – IT Support\nCompany: Omera Petroleum Limited\nJob Location: Head Office, Dhaka\nDeadline: 24 December 2026\nSalary: Negotiable\nExperience: 3-6 years of relevant professional experience\nEducation: B.Sc. in Computer Science, EEE, ETE or a related discipline\nAbout the Role\nOmera Petroleum is hiring an Executive / Sr. Executive – IT Support at its Head Office in Dhaka.\nKey Responsibilities\nSet up and maintain LAN / Wi-Fi, switches, routers and firewalls at a basic level\nInstall and maintain desktops, laptops, printers and other hardware\nHandle helpdesk tickets within defined SLAs\nKeep security patches, updates and backups on time\nCoordinate vendors, AMC, warranty and purchase requisitions\nRequirements\nB.Sc. in Computer Science, EEE, ETE or a related discipline\n3-6 years of relevant professional experience\nA+, CCNA and NMS certifications add extra value\nAbout Omera Petroleum\nOmera Petroleum Limited markets Omera LPG in Bangladesh.\nHow to Apply\nInterested candidates can send the CV to career@omeralpg.com with the position title in the subject line. The Apply Now button opens the official link. The application deadline is 24 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , send the CV to career@omeralpg.com with the position title in the subject line\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Application Support",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/executive-sr-executive-it-support-omera-petroleum/",
+   "status": "Awaiting Review",
+   "id": "27f3ceda-b63d-40c5-ba4e-730554623e34",
+   "createdAt": "2026-12-21T09:58:42+00:00",
+   "requiredSkills": "executive, sr., omera, petroleum, limited, location, head, dhaka, deadline, december, 2026, salary",
+   "postedAt": "2026-12-21",
+   "deadline": "2026-12-24",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "3 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "9dfaf30aa609ffa7",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/executive-sr-executive-it-support-omera-petroleum/",
+     "found_at": "2026-12-23T17:41:16+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting",
+    "Title matches your excluded list (Sr)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Sr. Staff Software Engineer, AI Platform",
@@ -1819,7 +2936,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1863,7 +2980,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:28+00:00"
     }
    ],
    "matchScore": 53,
@@ -1907,7 +3024,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 53,
@@ -1950,7 +3067,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     }
    ],
    "matchScore": 53,
@@ -1966,6 +3083,51 @@
     "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Senior Executive / Assistant Manager, Marketing",
+   "company": "Rancon Motors",
+   "description": "Position: Senior Executive / Assistant Manager – Marketing\nCompany: Mercedes-Benz Bangladesh – RANCON Motors Ltd.\nJob Type: Full Time\nDeadline: 31 December 2026\nExperience: At least 3 years in marketing activation, event management or trade marketing\nAbout the Role\nMercedes-Benz Bangladesh – RANCON Motors Ltd. is hiring a Senior Executive / Assistant Manager – Marketing.\nRequirements\nAt least 3 years of experience in marketing activation, event management or trade marketing\nAutomotive or premium brand experience is an added advantage\nExperienced, dynamic marketing professional\nHow to Apply\nSend your updated CV to career@ranconmotors.com.bd\nMention the position in the email subject line\nApplication deadline: 31 December 2026\nAbout Rancon Motors\nRANCON Motors Ltd. is the Mercedes-Benz distributor in Bangladesh and part of the RANCON Group.\nHow to Apply\nInterested candidates can apply through the send your CV to career@ranconmotors.com.bd with the position in the subject line using the Apply Now button. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , send your CV to career@ranconmotors.com.bd with the position in the subject line\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Information Technology",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
+   "status": "Awaiting Review",
+   "id": "65298e62-5a04-438a-8e1f-9d0249d77dbb",
+   "createdAt": "2026-12-15T08:10:20+00:00",
+   "requiredSkills": "senior, executive, assistant, marketing, mercedes, benz, bangladesh, rancon, motors, type, full, time",
+   "postedAt": "2026-12-15",
+   "deadline": "2026-12-31",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "3 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "c84e3ce22f1bf2e4",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting",
+    "Title matches your excluded list (Senior)",
+    "Title matches your excluded list (Manager)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Senior Software Engineer, Ads",
@@ -1993,12 +3155,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-23T09:27:56+00:00"
+     "found_at": "2026-12-23T17:41:27+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 53,
@@ -2041,7 +3203,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 53,
@@ -2083,7 +3245,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-23T09:28:12+00:00"
+     "found_at": "2026-12-23T17:41:43+00:00"
     }
    ],
    "matchScore": 53,
@@ -2126,7 +3288,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-23T09:28:00+00:00"
+     "found_at": "2026-12-23T17:41:31+00:00"
     }
    ],
    "matchScore": 53,
@@ -2142,6 +3304,48 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Legal Recovery Officer, Special Asset Management Division (SAMD), SO-SEO",
+   "company": "Prime Bank PLC",
+   "description": "Position: Legal Recovery Officer, Special Asset Management Division (SAMD), SO-SEO\nCompany: Prime Bank PLC\nJob Location: Anywhere in Bangladesh\nEmployment Type: Full-time\nExperience: At least 5 years in banking legal affairs, litigation or loan recovery\nEducation: LL.B. (Hons.) / LL.M. from a reputed university\nSalary: Not mentioned\nDeadline: 29 December 2026\nAbout the Role\nPrime Bank PLC is hiring a Legal Recovery Officer (grade SO to SEO) for its Special Asset Management Division (SAMD).\nKey Responsibilities\nManage, coordinate and monitor loan recovery litigations, including Artha Rin Adalat cases and execution proceedings\nCoordinate with the legal division, panel lawyers, courts and regulatory authorities to ensure timely legal actions\nCoordinate with SAMD, Legal Division and panel lawyers on legal opinions, litigation strategy, compliance and procedural guidance\nAssist in recovery of classified/non-performing loans through legal measures, settlements and negotiations\nEnsure compliance with applicable banking laws, regulations and Bangladesh Bank guidelines\nCash recovery from assigned litigated accounts\nPrepare legal reports, case status updates and recovery progress MIS\nRequirements\nLL.B. (Hons.) / LL.M. from a reputed university\n5+ years of experience in banking legal affairs, litigation or loan recovery\nStrong knowledge of banking laws, Artha Rin Adalat Ain, the Negotiable Instruments Act and other relevant Acts\nExcellent analytical, drafting, negotiation and communication skills\nExperience in a bank’s Special Asset Management, Recovery or Legal Division\nEnrollment with Bangladesh Bar Council\nComputer literacy, with skills in MS Excel, MS Word and MS PowerPoint\nEffective written and oral communication in both English and Bengali\nAbout Prime Bank PLC\nPrime Bank PLC is a top-tier second-generation commercial bank in Bangladesh, established in 1995, with 148 branches across the country.\nHow to Apply\nInterested candidates can apply through the Prime Bank PLC’s circular on bdjobs (apply online) using the Apply Now button. The application deadline is 29 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , Prime Bank PLC’s circular on bdjobs (apply online)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "MIS",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
+   "status": "Awaiting Review",
+   "id": "40330666-68e9-4e42-8c19-ff8ccf201da9",
+   "createdAt": "2026-12-15T22:30:40+00:00",
+   "requiredSkills": "legal, recovery, officer, special, asset, division, samd, seo, prime, bank, plc, location",
+   "postedAt": "2026-12-15",
+   "deadline": "2026-12-29",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "5 Years",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "ae15f2e0853a95eb",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
+     "found_at": "2026-12-23T17:41:19+00:00"
+    }
+   ],
+   "matchScore": 44,
+   "scoreParts": {
+    "title": 67,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
   }
  ]
 }
