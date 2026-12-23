@@ -2,28 +2,28 @@
  "bdrecruit": {
   "alerted": false,
   "last_ok": "2026-12-22",
-  "last_problem": "2026-12-22",
-  "streak": 1
+  "last_problem": "2026-12-23",
+  "streak": 2
  },
  "careers": {
   "alerted": false,
-  "last_ok": "2026-12-22",
+  "last_ok": "2026-12-23",
   "streak": 0
  },
  "jsonld": {
   "alerted": false,
-  "last_ok": "2026-12-22",
+  "last_ok": "2026-12-23",
   "last_problem": "2026-12-19",
   "streak": 0
  },
  "local": {
   "alerted": false,
-  "last_ok": "2026-12-22",
+  "last_ok": "2026-12-23",
   "streak": 0
  },
  "rss": {
   "alerted": false,
-  "last_ok": "2026-12-22",
+  "last_ok": "2026-12-23",
   "streak": 0
  }
 }

@@ -40,9 +40,9 @@
    "raw": 20
   },
   "rss": {
-   "found": 66,
+   "found": 58,
    "errors": [],
-   "raw": 1315
+   "raw": 1274
   },
   "careers": {
    "found": 0,
@@ -56,13 +56,13 @@
   }
  },
  "counts": {
-  "total": 54,
+  "total": 47,
   "new": 0,
   "expired": 4,
-  "duplicatesFolded": 13,
-  "priorityA": 6,
-  "priorityB": 5,
-  "priorityC": 43
+  "duplicatesFolded": 12,
+  "priorityA": 5,
+  "priorityB": 4,
+  "priorityC": 38
  },
  "filters": {
   "min_salary_bdt": 20000,
@@ -75,5 +75,5 @@
  "blockedUrls": [
   "https://bdrecruit.net/wp-json/wp/v2/job_listing?per_page=100&page=1&orderby=date&order=desc&_fields=id,date,link,title,content,metas"
  ],
- "ranAt": "2026-12-22T17:49:12+00:00"
+ "ranAt": "2026-12-23T09:28:33+00:00"
 }
