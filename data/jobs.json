@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-25T17:29:01+00:00",
+ "generatedAt": "2026-12-26T09:20:00+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 27,
+    "found": 24,
     "errors": [],
     "raw": 300
    },
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 52,
+    "found": 50,
     "errors": [],
-    "raw": 1216
+    "raw": 1184
    },
    "careers": {
     "found": 0,
@@ -57,13 +57,13 @@
    }
   },
   "counts": {
-   "total": 69,
+   "total": 67,
    "new": 1,
    "expired": 4,
-   "duplicatesFolded": 11,
+   "duplicatesFolded": 8,
    "priorityA": 14,
    "priorityB": 10,
-   "priorityC": 45
+   "priorityC": 43
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-25T17:29:01+00:00"
+  "ranAt": "2026-12-26T09:20:00+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/iot-iiot-engineer-iot-software-engineer-aci/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 88,
@@ -146,7 +146,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 83,
@@ -188,7 +188,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-r-pac/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 83,
@@ -231,7 +231,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/junior-executive-executive-mis-sales-administration-rangs-limited/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 83,
@@ -249,18 +249,18 @@
    "discoveredBy": "bdrecruit"
   },
   {
-   "title": "Junior Software Engineer with Accounting Experience (Argentina)",
+   "title": "Junior Software Engineer with Accounting Experience (LATAM)",
    "company": "Sezzle",
-   "description": "Headquarters: Argentina, Remote\nThe salary range for this role is $1,500 - $4,000 per month (Gross in USD)\nAbout Sezzle:\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!\nAbout the Role:\nWe are seeking a talented and motivated Junior Software Engineer with a unique blend of accounting experience who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.\nInterview Process\nWe believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.\nApplication submitted (you are here)\nWonderlic test (30-40 min)\nCoding assessment (~1.5 hours)\nInterview with recruiters (30 min)\nInterview with engineers (1 hour)\nInterview with engineering leadership (30-45 min)\nOffer\nSezzle Technical Stack:\nGolang backend, React / React Native front-end\nGrafana / Loki / Prometheus metrics\nKubernetes\nAWS\nAmazon Aurora (MySQL) RDS\nGitlab CI/CD deployments\nUnit, Integration, and end-to-end testing\nWhat You'll Do:\nCollaborate with cross-functional teams to enhance and maintain software solutions for financial processes.\nBe an integral part of the software development lifecycle.\nWork as an integrated team member developing new features.\nLeverage accounting background to identify gaps and improve automation and reconciliation workflows .\nEvaluate and deploy software tools, processes, and metrics.\nProvide support and consulting on software systems usage.\nEnsure compliance with project plans and industry standards.\nWhat We Look For:\nPrior experience as an accountant or financial analyst.\nSolid understanding of financial operations such as reconciliation, reporting, and compliance .\nProficient in at least one programming language (e.g., Python, Java, Go) and familiar with database systems like MySQL or PostgreSQL.\nExperience with backend API development.\nExperience with relational database storage and retrieval.\nFamiliarity with software engineering tools, software development methodology, and release processes.\nDemonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.\nBachelor’s degree in Accounting, Computer Science, or a related field.\nSezzle’s Technology Stack:\nLanguages: Golang, Typescript, Python\nFrontend: Typescript - React and React Native\nBackend: Golang\nDatabase: MySQL, Postgres, Elasticsearch\nDevOps & Cloud: AWS, Kubernetes\nVersion Control: Git\nCI/CD: Gitlab\nTesting: Developer-driven, focus on automated unit, integration, and end-to-end tests\nSezzle is focused on using open source, and we build what we can before buying!\nAbout You:\nYou have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.\nYou’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things\nYou need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.\nYou earn trust - you listen attentively, speak candidly, and treat others respectfully.\nYou have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.\nYou deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.\nWhat Makes Working at Sezzle Awesome:\nAt Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators. We believe in surrounding ourselves with only the best and the brightest individuals. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.\n#Li-remote #Full-time\nTo apply: https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "description": "Headquarters: Colombia, Remote\nThe salary range for this role is $1,500 - $4,000 per month (Gross in USD)\nAbout Sezzle:\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!\nAbout the Role:\nWe are seeking a talented and motivated Junior Software Engineer with a unique blend of accounting experience who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties will include development, writing code, and documenting functionality. You should be able to build high-quality, innovative and fully performing software in compliance with coding standards and technical design.\nInterview Process\nWe believe transparency is important at Sezzle. Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed.\nApplication submitted (you are here)\nWonderlic test (30-40 min)\nCoding assessment (~1.5 hours)\nInterview with recruiters (30 min)\nInterview with engineers (1 hour)\nInterview with engineering leadership (30-45 min)\nOffer!\nSezzle Technical Stack:\nGolang backend, React / React Native front-end\nGrafana / Loki / Prometheus metrics\nKubernetes\nAWS\nAmazon Aurora (MySQL) RDS\nGitlab CI/CD deployments\nUnit, Integration, and end-to-end testing\nWhat You'll Do:\nCollaborate with cross-functional teams to enhance and maintain software solutions for financial processes.\nBe an integral part of the software development lifecycle.\nWork as an integrated team member developing new features.\nLeverage accounting background to identify gaps and improve automation and reconciliation workflows .\nEvaluate and deploy software tools, processes, and metrics.\nProvide support and consulting on software systems usage.\nEnsure compliance with project plans and industry standards.\nWhat We Look For:\nPrior experience as an accountant or financial analyst.\nSolid understanding of financial operations such as reconciliation, reporting, and compliance .\nProficient in at least one programming language (e.g., Python, Java, Go) and familiar with database systems like MySQL or PostgreSQL.\nExperience with backend API development.\nExperience with relational database storage and retrieval.\nFamiliarity with software engineering tools, software development methodology, and release processes.\nDemonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.\nBachelor’s degree in Accounting, Computer Science, or a related field.\nSezzle’s Technology Stack:\nLanguages: Golang, Typescript, Python\nFrontend: Typescript - React and React Native\nBackend: Golang\nDatabase: MySQL, Postgres, Elasticsearch\nDevOps & Cloud: AWS, Kubernetes\nVersion Control: Git\nCI/CD: Gitlab\nTesting: Developer-driven, focus on automated unit, integration, and end-to-end tests\nSezzle is focused on using open source, and we build what we can before buying!\nAbout You:\nYou have relentlessly high standards - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.\nYou’re not bound by convention - your success—and much of the fun—lies in developing new ways to do things\nYou need action - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.\nYou earn trust - you listen attentively, speak candidly, and treat others respectfully.\nYou have backbone; disagree, then commit - you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.\nYou deliver results - you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.\nWhat Makes Working at Sezzle Awesome:\nAt Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators. We believe in surrounding ourselves with only the best and the brightest individuals. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.\n#Li-remote #Full-time\nTo apply: https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "category": "Software Development",
    "location": "Remote (Anywhere in the World)",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "status": "Awaiting Review",
    "id": "960c3a81-d2a6-471a-a1a5-ed80f69eff00",
    "createdAt": "2026-11-25T20:20:14+00:00",
-   "requiredSkills": "junior, engineer, accounting, argentina, headquarters, remote, salary, range, 500, 000, month, gross",
-   "postedAt": "2026-11-25",
+   "requiredSkills": "junior, engineer, accounting, latam, headquarters, colombia, remote, salary, range, 500, 000, month",
+   "postedAt": "2026-11-27",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -274,32 +274,22 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-25T17:28:30+00:00"
+     "found_at": "2026-12-26T09:19:30+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-25T17:28:30+00:00"
+     "found_at": "2026-12-26T09:19:30+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-25T17:28:30+00:00"
+     "found_at": "2026-12-26T09:19:30+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-25T17:28:30+00:00"
-    },
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-25T17:28:30+00:00"
-    },
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-     "found_at": "2026-12-25T17:28:30+00:00"
+     "found_at": "2026-12-26T09:19:30+00:00"
     }
    ],
    "matchScore": 83,
@@ -341,7 +331,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-operation-engineer-pran-group/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 79,
@@ -383,7 +373,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 79,
@@ -426,7 +416,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 75,
@@ -468,7 +458,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 75,
@@ -510,7 +500,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-key-accounts-export-pran-group-2/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 75,
@@ -552,7 +542,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:18+00:00"
+     "found_at": "2026-12-26T09:19:18+00:00"
     }
    ],
    "matchScore": 75,
@@ -594,7 +584,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2026-12-25T17:28:17+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 75,
@@ -636,7 +626,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-assistant-officer-cash-southeast-bank/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 75,
@@ -676,7 +666,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 75,
@@ -719,7 +709,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 71,
@@ -761,7 +751,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 70,
@@ -790,7 +780,7 @@
    "id": "1977a2c7-67ce-45e8-90f9-b7135312c720",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "aws, engineer, bdtask, limited., required, cloudformation, lambda, api, gateway, route, 53.",
-   "postedAt": "2026-12-25",
+   "postedAt": "2026-12-26",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -804,7 +794,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2026-12-25T17:28:18+00:00"
+     "found_at": "2026-12-26T09:19:18+00:00"
     }
    ],
    "matchScore": 66,
@@ -847,7 +837,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 66,
@@ -889,7 +879,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 66,
@@ -931,12 +921,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 66,
@@ -978,54 +968,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-tax-vat-mis-anwar-group/",
-     "found_at": "2026-12-25T17:28:17+00:00"
-    }
-   ],
-   "matchScore": 64,
-   "scoreParts": {
-    "title": 100,
-    "level": 55,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "B",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Business Development Executive (Officer – FEO)",
-   "company": "SBAC Bank Investment",
-   "description": "Position: Business Development Executive (Officer – FEO)\nCompany: SBAC Bank Investment Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nExperience: Minimum 2 years in the Bangladesh capital market, securities or stock brokerage industry\nEducation: Post-graduation / 4 years graduation, preferably in Finance, Accounting, Management or Marketing\nDeadline: 25 December 2026\nAbout the Role\nSBAC Bank Investment Limited is hiring Business Development Executives (Officer – FEO) to grow its stock brokerage business.\nKey Responsibilities\nFind and acquire new brokerage clients\nBuild relationships with existing and prospective investors\nPromote brokerage services and online trading to individual and institutional clients\nHelp clients with BO account opening, activation and fund deposits\nMeet business development targets and report to management\nRequirements\nPost-graduation / 4 years graduation, preferably in Finance, Accounting, Management or Marketing (no 3rd division or CGPA below 3.00)\nMinimum 2 years of experience in the Bangladesh capital market, securities or stock brokerage industry\nTrack record in brokerage business development and client acquisition\nPractical knowledge of DSE, CSE, CDBL and brokerage operations\nAbout SBAC Bank Investment\nSBAC Bank Investment Limited is a subsidiary of SBAC Bank PLC and a TREC holder of the Dhaka Stock Exchange.\nHow to Apply\nInterested candidates can apply through the apply online through the bdjobs circular using the Apply Now button. The application deadline is 25 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: hotjobs1.bdjobs.com (where we found this vacancy)\nOfficial link: hotjobs1.bdjobs.com , apply online through the bdjobs circular\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Anywhere in Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
-   "status": "Awaiting Review",
-   "id": "493fc479-11f3-43b3-a67d-f7a8302cdbab",
-   "createdAt": "2026-12-06T11:16:34+00:00",
-   "requiredSkills": "business, development, executive, officer, feo, sbac, bank, investment, limited, location, anywhere, bangladesh",
-   "postedAt": "2026-12-06",
-   "deadline": "2026-12-25",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "2 Years",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "8e7e150dfcd14d3d",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/business-development-executive-eo-to-favp-sbac-bank-investment/",
-     "found_at": "2026-12-25T17:28:17+00:00"
-    },
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/business-development-executive-officer-feo-sbac-bank-investment/",
-     "found_at": "2026-12-25T17:28:17+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 64,
@@ -1067,7 +1010,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-     "found_at": "2026-12-25T17:28:17+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 64,
@@ -1110,7 +1053,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:10+00:00"
     }
    ],
    "matchScore": 64,
@@ -1118,6 +1061,49 @@
     "title": 100,
     "level": 55,
     "skills": 0,
+    "preference": 100
+   },
+   "priority": "B",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Exact area not stated in the posting"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Software Engineer, Information Technology",
+   "company": "MetLife",
+   "description": "Position: Software Engineer, Information Technology\nCompany: MetLife Bangladesh\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 31 December 2026\nExperience: 5 to 7 years of technical experience in software development\nEducation: Bachelor’s degree in Computer Science or Information Technology\nAbout the Role\nMetLife Bangladesh is hiring a Software Engineer for its Information Technology team.\nKey Responsibilities\nDesign, develop and maintain enterprise software solutions on-premise and in the cloud\nWork with local and international teams across the full application development lifecycle\nPartner with stakeholders on development initiatives and data management standards\nUse stakeholder feedback to improve solutions\nUpdate senior stakeholders on solutions, timelines and issues\nRequirements\nBachelor’s degree in Computer Science or Information Technology\n5 to 7 years of technical experience in software development\nHands-on DevOps experience, including Azure, GitHub, Docker and Kubernetes\nExpertise in .NET Core or Java Spring / Spring Boot and RESTful Web APIs\nJavaScript, jQuery, ReactJS and React Native\nMS SQL Server, DB2 and SQL reporting services\nAbout MetLife\nMetLife is one of the world’s leading life insurance companies and one of the largest life insurers in Bangladesh.\nHow to Apply\nInterested candidates can apply through MetLife Bangladesh’s own LinkedIn listing (goes to MetLife’s careers portal). The Apply Now button opens the official link. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , apply through MetLife Bangladesh’s own LinkedIn listing (goes to MetLife’s careers portal)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Software Development",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/software-engineer-information-technology-metlife/",
+   "status": "Awaiting Review",
+   "id": "72ef4375-630f-4c9e-83b0-d59f93274f91",
+   "createdAt": "2026-12-26T09:19:10+00:00",
+   "requiredSkills": "engineer, technology, metlife, bangladesh, location, dhaka, type, full, time, deadline, december, 2026",
+   "postedAt": "2026-12-26",
+   "deadline": "2026-12-31",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "5 Years",
+   "area": "Dhaka (area not stated)",
+   "distanceKm": null,
+   "fingerprint": "7eb78811e9037f7b",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/software-engineer-information-technology-metlife/",
+     "found_at": "2026-12-26T09:19:10+00:00"
+    }
+   ],
+   "matchScore": 61,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 33,
     "preference": 100
    },
    "priority": "B",
@@ -1153,7 +1139,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-crown-cement/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 79,
@@ -1196,7 +1182,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 79,
@@ -1239,7 +1225,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 75,
@@ -1281,7 +1267,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 73,
@@ -1324,7 +1310,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 71,
@@ -1366,7 +1352,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 65,
@@ -1409,7 +1395,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 65,
@@ -1452,7 +1438,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1481,7 +1467,7 @@
    "id": "0b9962da-51af-4b99-b56f-e662f71f35b9",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "sr., bdtask, limited., required, codeigniter, laravel, ajax.",
-   "postedAt": "2026-12-25",
+   "postedAt": "2026-12-26",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1495,7 +1481,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2026-12-25T17:28:18+00:00"
+     "found_at": "2026-12-26T09:19:18+00:00"
     }
    ],
    "matchScore": 61,
@@ -1539,7 +1525,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1582,7 +1568,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1625,7 +1611,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1668,7 +1654,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1711,7 +1697,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 61,
@@ -1754,7 +1740,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -1797,7 +1783,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:18+00:00"
+     "found_at": "2026-12-26T09:19:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -1841,7 +1827,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:18+00:00"
+     "found_at": "2026-12-26T09:19:18+00:00"
     }
    ],
    "matchScore": 57,
@@ -1885,7 +1871,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
-     "found_at": "2026-12-25T17:28:10+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 57,
@@ -1928,7 +1914,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -1971,7 +1957,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -2014,7 +2000,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2057,7 +2043,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -2073,50 +2059,6 @@
     "Title matches your excluded list (Principal)"
    ],
    "discoveredBy": "rss"
-  },
-  {
-   "title": "Business Analyst / Senior Business Analyst, CEO’s Office",
-   "company": "Robi Axiata",
-   "description": "Position: Business Analyst / Senior Business Analyst, CEO’s Office\nCompany: Robi Axiata PLC\nJob Location: Dhaka\nJob Type: Full Time\nEducation: Bachelor’s degree in Business, Statistics, Economics, Science, Engineering or a relevant discipline\nDeadline: Not stated in the circular\nAbout the Role\nRobi Axiata is hiring a Business Analyst / Senior Business Analyst for the CEO’s Office.\nKey Responsibilities\nConduct deep-dive analysis of commercial, financial, customer, technology and operational performance\nPrepare executive presentations for the CEO, senior leadership and board-related forums\nRun structured research and benchmarking against local and international peers\nTrack priority deliverables of the CEO’s Office and follow up with stakeholders\nRequirements\nBachelor’s degree in Business, Statistics, Economics, Science, Engineering or a relevant discipline from a reputed university\nStrong PowerPoint and Excel skills, including executive presentation design and data analysis\nResearch, benchmarking and business case skills\nPower BI or SQL will be an added advantage\nAbout Robi Axiata\nRobi Axiata PLC is Bangladesh’s second-largest mobile operator, majority owned by Axiata Group.\nHow to Apply\nInterested candidates can apply through the apply through the listing (Robi careers portal) using the Apply Now button. The circular does not mention an application deadline, so apply early. Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , apply through the listing (Robi careers portal)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Business Analysis",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-   "status": "Awaiting Review",
-   "id": "6e8072ad-c213-4bd4-ba35-36a3ae384b35",
-   "createdAt": "2026-11-30T12:48:31+00:00",
-   "requiredSkills": "business, analyst, senior, ceo, robi, axiata, plc, location, dhaka, type, full, time",
-   "postedAt": "2026-11-30",
-   "deadline": "2026-12-30",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "8c78d354f87a2bbb",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/business-analyst-senior-business-analyst-ceos-office-robi-axiata/",
-     "found_at": "2026-12-25T17:28:17+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Senior Software Engineer, Security Platform",
@@ -2144,7 +2086,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -2187,7 +2129,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-channel-development-and-distribution-management-brac-bank-plc/",
-     "found_at": "2026-12-25T17:28:17+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 55,
@@ -2201,50 +2143,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Exact area not stated in the posting"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Brand Executive / Sr. Brand Executive, Strategic Marketing",
-   "company": "ACI",
-   "description": "Position: Brand Executive / Sr. Brand Executive, Strategic Marketing\nCompany: ACI PLC (Pharmaceuticals)\nJob Location: Dhaka\nJob Type: Full Time\nExperience: 1 to 2 years in pharmaceuticals; freshers can also apply\nEducation: M.Pharm / B.Pharm from a reputed institution\nDeadline: 31 December 2026\nAbout the Role\nACI PLC is hiring a Brand Executive / Senior Brand Executive in Strategic Marketing for its pharmaceutical business.\nKey Responsibilities\nDevelop marketing strategy, budget and promotional activities for assigned brands\nPrepare and allocate promotional materials\nPrepare quarterly brand strategies and tactics for the field force\nAnalyze brand performance and train the field force\nRequirements\nM.Pharm or B.Pharm from a reputed institution\n1 to 2 years of relevant experience in pharmaceuticals\nFreshers can also apply\nAbout ACI\nACI PLC is one of Bangladesh’s leading conglomerates in pharmaceuticals and consumer brands.\nHow to Apply\nInterested candidates can apply through the apply through ACI’s application form using the Apply Now button. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: docs.google.com , apply through ACI’s application form\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Information Technology",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-   "status": "Awaiting Review",
-   "id": "d7a4b369-486d-4dbe-a26b-d5405f10aee8",
-   "createdAt": "2026-11-30T12:48:31+00:00",
-   "requiredSkills": "brand, executive, sr., strategic, marketing, aci, plc, pharmaceuticals, location, dhaka, type, full",
-   "postedAt": "2026-11-30",
-   "deadline": "2026-12-31",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "Fresh Graduate",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "8d183fb12748548d",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/brand-executive-sr-brand-executive-strategic-marketing-aci/",
-     "found_at": "2026-12-25T17:28:17+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting",
-    "Title matches your excluded list (Sr)"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -2274,7 +2172,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2317,7 +2215,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2360,7 +2258,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:13+00:00"
     }
    ],
    "matchScore": 53,
@@ -2403,7 +2301,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2446,7 +2344,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -2489,7 +2387,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2532,7 +2430,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2575,7 +2473,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2618,7 +2516,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2661,7 +2559,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2705,7 +2603,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2749,7 +2647,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -2792,7 +2690,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     }
    ],
    "matchScore": 53,
@@ -2835,7 +2733,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -2880,12 +2778,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-25T17:28:22+00:00"
+     "found_at": "2026-12-26T09:19:22+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -2928,7 +2826,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -2970,7 +2868,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-25T17:28:38+00:00"
+     "found_at": "2026-12-26T09:19:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -3013,7 +2911,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-25T17:28:26+00:00"
+     "found_at": "2026-12-26T09:19:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -3056,7 +2954,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
-     "found_at": "2026-12-25T17:28:13+00:00"
+     "found_at": "2026-12-26T09:19:17+00:00"
     }
    ],
    "matchScore": 44,
