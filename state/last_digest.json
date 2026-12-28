@@ -28,7 +28,7 @@
  ],
  "sources": {
   "bdrecruit": {
-   "found": 25,
+   "found": 26,
    "errors": [],
    "raw": 300
   },
@@ -38,9 +38,9 @@
    "raw": 20
   },
   "rss": {
-   "found": 43,
+   "found": 42,
    "errors": [],
-   "raw": 1125
+   "raw": 1084
   },
   "careers": {
    "found": 0,
@@ -54,13 +54,13 @@
   }
  },
  "counts": {
-  "total": 65,
-  "new": 0,
-  "expired": 4,
+  "total": 64,
+  "new": 4,
+  "expired": 5,
   "duplicatesFolded": 4,
-  "priorityA": 15,
+  "priorityA": 13,
   "priorityB": 10,
-  "priorityC": 40
+  "priorityC": 41
  },
  "filters": {
   "min_salary_bdt": 20000,
@@ -71,5 +71,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-27T17:15:01+00:00"
+ "ranAt": "2026-12-28T10:45:08+00:00"
 }
