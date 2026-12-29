@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-28T21:18:42+00:00",
+ "generatedAt": "2026-12-29T10:21:11+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 26,
+    "found": 27,
     "errors": [],
     "raw": 300
    },
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 42,
+    "found": 41,
     "errors": [],
-    "raw": 1046
+    "raw": 1022
    },
    "careers": {
     "found": 0,
@@ -58,12 +58,12 @@
   },
   "counts": {
    "total": 64,
-   "new": 0,
+   "new": 2,
    "expired": 5,
    "duplicatesFolded": 4,
    "priorityA": 13,
-   "priorityB": 10,
-   "priorityC": 41
+   "priorityB": 9,
+   "priorityC": 42
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-28T21:18:42+00:00"
+  "ranAt": "2026-12-29T10:21:11+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/iot-iiot-engineer-iot-software-engineer-aci/",
-     "found_at": "2026-12-28T21:17:50+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 88,
@@ -146,7 +146,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 83,
@@ -188,7 +188,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-r-pac/",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 83,
@@ -231,7 +231,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-audit-pran-group/",
-     "found_at": "2026-12-28T21:17:50+00:00"
+     "found_at": "2026-12-29T10:20:22+00:00"
     }
    ],
    "matchScore": 79,
@@ -273,7 +273,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-operation-engineer-pran-group/",
-     "found_at": "2026-12-28T21:17:50+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 79,
@@ -315,7 +315,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-accounts-pran-rfl-group/",
-     "found_at": "2026-12-28T21:17:50+00:00"
+     "found_at": "2026-12-29T10:20:22+00:00"
     }
    ],
    "matchScore": 79,
@@ -355,7 +355,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 79,
@@ -398,7 +398,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 75,
@@ -440,7 +440,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 75,
@@ -482,7 +482,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-key-accounts-export-pran-group-2/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 75,
@@ -524,7 +524,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 75,
@@ -566,7 +566,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-assistant-officer-cash-southeast-bank/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 75,
@@ -606,7 +606,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 75,
@@ -649,7 +649,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 71,
@@ -691,7 +691,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 70,
@@ -720,7 +720,7 @@
    "id": "1977a2c7-67ce-45e8-90f9-b7135312c720",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "aws, engineer, bdtask, limited., required, cloudformation, lambda, api, gateway, route, 53.",
-   "postedAt": "2026-12-28",
+   "postedAt": "2026-12-29",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -734,7 +734,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 66,
@@ -777,7 +777,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 66,
@@ -819,7 +819,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 66,
@@ -861,12 +861,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 66,
@@ -908,7 +908,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-tax-vat-mis-anwar-group/",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 64,
@@ -921,49 +921,6 @@
    "priority": "B",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "MTO / Executive – General Admin",
-   "company": "Viyellatex Group",
-   "description": "Position: MTO / Executive – General Admin\nCompany: Viyellatex Group\nJob Location: Dhaka\nJob Type: Full Time\nExperience: At least 2 years; freshers are also encouraged to apply\nEducation: BBA in Management or Human Resource Management\nDeadline: 2 January 2027\nAbout the Role\nViyellatex Group is hiring an MTO / Executive – General Admin in Dhaka.\nKey Responsibilities\nAssist in day-to-day administrative activities across the office premises\nManage and schedule board of directors meetings\nCoordinate transport, vehicles, fuel and drivers\nCoordinate procurement of office supplies and vendor services\nRequirements\nBBA in Management or Human Resource Management\nAt least 2 years of experience; freshers are also encouraged\nAge at least 25 years\nProficiency in MS Excel and Word; willingness to work in a factory-based environment\nAbout Viyellatex Group\nViyellatex Group is a 100% export oriented composite garments group in Bangladesh.\nHow to Apply\nInterested candidates can apply through the apply online through the bdjobs circular using the Apply Now button. The application deadline is 2 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through the bdjobs circular\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-   "status": "Awaiting Review",
-   "id": "3d18c46c-503f-47c6-bba8-e9c927d4c10b",
-   "createdAt": "2026-12-05T11:25:15+00:00",
-   "requiredSkills": "mto, executive, general, viyellatex, group, location, dhaka, type, full, time, least, freshers",
-   "postedAt": "2026-12-05",
-   "deadline": "2027-01-02",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "2 Years",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "6cde0ad4894e04d6",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/mto-executive-general-admin-viyellatex-group/",
-     "found_at": "2026-12-28T21:17:57+00:00"
-    }
-   ],
-   "matchScore": 64,
-   "scoreParts": {
-    "title": 100,
-    "level": 55,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "B",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -993,7 +950,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 64,
@@ -1036,7 +993,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-information-technology-metlife/",
-     "found_at": "2026-12-28T21:17:50+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 61,
@@ -1079,7 +1036,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 79,
@@ -1122,7 +1079,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 75,
@@ -1164,7 +1121,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:01+00:00"
+     "found_at": "2026-12-29T10:20:33+00:00"
     }
    ],
    "matchScore": 73,
@@ -1207,7 +1164,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:06+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 71,
@@ -1249,7 +1206,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 65,
@@ -1292,7 +1249,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 65,
@@ -1300,49 +1257,6 @@
     "title": 100,
     "level": 10,
     "skills": 50,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, Cloud Infrastructure",
-   "company": "Airbnb",
-   "description": "Headquarters: Remote, USA\nAirbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\nThe Community You Will Join:\nThe Cloud Infrastructure team is responsible for delivering and operating the foundational platforms and cloud environment that power Airbnb. We provide reliable, secure, efficient, and ergonomic platform for all Airbnb services to run seamlessly in the cloud.\nAirbnb is a member of the Cloud Native Computing Foundation (CNCF) end user community, and we work closely with the open source community (e.g. k8s, istio) and peer companies to tackle cloud native engineering challenges at scale. You will also have the chance to make an impact on the industry and open source communities.\nThe Difference You Will Make:\nAs a Software Engineer on our Cloud Infrastructure team, you will be at the forefront of developing the infrastructure platform that supports all teams across Airbnb. Your primary focus will be on operations and delivery of components such as our developer APIs and CLIs, Kubernetes infrastructure, autoscaling and capacity management tools, and cloud infrastructure automation. With a global user base, our team's core values emphasize reliability, scalability, efficiency, and high availability.\nA Typical Day:\nInnovate and build cutting-edge cloud-native infrastructure using public cloud technologies.\nDeliver secure, efficient, mature, and highly available frameworks and platforms that simplify infrastructure complexity.\nOptimize and enhance existing systems and services to boost performance and operational efficiency.\nImprove system availability by implementing industry best practices in distributed systems.\nCollaborate with a diverse team of talented infrastructure engineers to establish a solid foundation for Airbnb’s technological growth in the coming decade.\nYour Expertise:\nKubernetes. You live and breathe Kubernetes. You have operated it at scale. You can talk in detail about it and have a proven track record of operating it at scale.\n10+ years of experience years of industry experience with a BS/Masters and 2+ years with a PhD, preferably in CS, or equivalent experience\nProven track record in developing and operating large-scale technical projects in collaboration with experienced engineers.\nExpertise with public cloud providers (AWS, GCP, Azure) and their Infrastructure as a Service (IaaS) offerings (e.g., EC2).\nExpertise with public cloud providers (AWS, GCP, Azure) and their Infrastructure as a Service (IaaS) offerings (e.g., EC2).\nFamiliarity with containerization and orchestration technologies, such as Docker and Kubernetes.\nA full-cycle developer mentality with strong ownership and experience in building and operating high-scale, distributed systems throughout the software life cycle.\nExcellent communication skills, with the ability to collaborate effectively within and across engineering teams.\nStrong problem-solving abilities and solid production debugging skills.\nA passion for efficiency, availability, reliability, and overall system quality.\nYour Location:\nThis position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb Payments, Inc. (a subsidiary of Airbnb, Inc.) is a registered entity. Approved remote states include: Alabama, California, Florida, Georgia, Illinois, Minnesota, Mississippi, Nevada, New Jersey, New York, North Carolina, Ohio, Oregon, Pennsylvania, Tennessee, Texas, and Washington. This list is continuously evolving, so please check back with us if the state you live in is excluded. If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.\nOur Commitment To Inclusion & Belonging:\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: reasonableaccommodations@airbnb.com . Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\nEqual Employment Opportunity :\nAirbnb values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, gender expression, sexual orientation, or any other legally protected characteristic.\nHow We'll Take Care of You:\nOur job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits.\nPay Range\n$212,000 — $265,000 USD\nReasonable Accommodations: We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\nA Note on Recruiting Scams: Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @ airbnb.com or @ ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.\nTo apply: https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "fc85f0aa-e0a4-48d8-ae71-84b814b150cf",
-   "createdAt": "2026-11-29T11:22:08+00:00",
-   "requiredSkills": "staff, engineer, cloud, infrastructure, headquarters, remote, usa, airbnb, was, born, 2007, when",
-   "postedAt": "2026-11-29",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "16b693648834df48",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:17:57+00:00"
-    }
-   ],
-   "matchScore": 61,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 33,
     "preference": 100
    },
    "priority": "C",
@@ -1364,7 +1278,7 @@
    "id": "0b9962da-51af-4b99-b56f-e662f71f35b9",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "sr., bdtask, limited., required, codeigniter, laravel, ajax.",
-   "postedAt": "2026-12-28",
+   "postedAt": "2026-12-29",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1378,7 +1292,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 61,
@@ -1422,7 +1336,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 61,
@@ -1465,7 +1379,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 61,
@@ -1508,7 +1422,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 61,
@@ -1551,7 +1465,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 61,
@@ -1594,7 +1508,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 61,
@@ -1637,7 +1551,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 61,
@@ -1680,7 +1594,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 61,
@@ -1723,7 +1637,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 57,
@@ -1739,6 +1653,49 @@
     "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Sr. Business Analyst / Business Analyst",
+   "company": "ACI",
+   "description": "Position: Sr. Business Analyst / Business Analyst\nCompany: Advanced Chemical Industries PLC (ACI)\nJob Location: Tejgaon Industrial Area, Dhaka\nJob Type: Full Time\nDeadline: 10 January 2027\nExperience: 3 to 7 years, in Banks, Manufacturing (FMCG) or Pharmaceutical companies\nEducation: BBA or BBS in Finance\nAge: 26 to 32 years\nSalary: Negotiable\nAbout the Role\nACI is hiring a Sr. Business Analyst / Business Analyst at Tejgaon, Dhaka.\nKey Responsibilities\nAnalyze growth drivers (organic vs price growth) and identify key contributors\nPrepare and monitor stock availability and NSI loss reports\nDevelop P&L breakdown reports for financial transparency\nEvaluate and track Marketing ROI (MROI) across brands\nConduct brand-wise profitability and GP impact analysis\nMaintain and update SQL databases\nRequirements\nBBA or BBS in Finance\n3 to 7 years of experience, in Banks, Manufacturing (FMCG) or Pharmaceutical companies\nAdvanced knowledge of MS Excel\nPreference for experience in database creation and management, with knowledge of Tableau, Power BI and SQL\nAge 26 to 32 years\nBenefits\nProvident fund and gratuity\nMedical allowance and insurance\nPerformance bonus and profit share\nWeekly 2 holidays\nTwo festival bonuses and yearly salary review\nAbout ACI\nAdvanced Chemical Industries PLC (ACI) is one of Bangladesh’s largest conglomerates, in pharmaceuticals, consumer brands, agribusiness and retail.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1571779). The Apply Now button opens the official link. The application deadline is 10 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1571779)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Business Analysis",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/sr-business-analyst-business-analyst-aci/",
+   "status": "Awaiting Review",
+   "id": "854c2365-d0e7-4b40-91ac-ff952306b4e1",
+   "createdAt": "2026-12-29T10:20:22+00:00",
+   "requiredSkills": "sr., business, analyst, advanced, chemical, industries, plc, aci, location, tejgaon, industrial, area",
+   "postedAt": "2026-12-29",
+   "deadline": "2027-01-10",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "3 Years",
+   "area": "Tejgaon Industrial Area",
+   "distanceKm": 0.6,
+   "fingerprint": "f97eb47579f2f3d0",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/sr-business-analyst-business-analyst-aci/",
+     "found_at": "2026-12-29T10:20:22+00:00"
+    }
+   ],
+   "matchScore": 57,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 17,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Sr)"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Business Analyst (PO to FAVP)",
@@ -1766,7 +1723,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -1809,7 +1766,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:06+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 57,
@@ -1852,7 +1809,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 57,
@@ -1895,7 +1852,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:06+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 57,
@@ -1938,7 +1895,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:05+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 57,
@@ -1981,7 +1938,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-software-engineer-walton/",
-     "found_at": "2026-12-28T21:17:50+00:00"
+     "found_at": "2026-12-29T10:20:22+00:00"
     }
    ],
    "matchScore": 57,
@@ -2024,7 +1981,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-channel-development-and-distribution-management-brac-bank-plc/",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 55,
@@ -2067,7 +2024,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 53,
@@ -2110,7 +2067,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2153,7 +2110,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2026-12-28T21:17:53+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 53,
@@ -2196,7 +2153,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2239,7 +2196,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2282,7 +2239,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2325,7 +2282,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2368,7 +2325,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2384,6 +2341,48 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
+  },
+  {
+   "title": "Software Engineer III (DevOps)",
+   "company": "Pathao",
+   "description": "Position: Software Engineer III (DevOps)\nCompany: Pathao Limited\nJob Location: Gulshan, Dhaka\nJob Type: Permanent\nDeadline: 10 January 2027\nExperience: 5+ years of experience in Kubernetes\nEducation: Bachelor’s degree in Computer Science or a related field\nAbout the Role\nPathao is hiring a Software Engineer III (DevOps) for its Fintech Engineering department, to keep its payment infrastructure secure, reliable and highly available.\nKey Responsibilities\nDesign, implement and maintain the payment infrastructure, including payment gateways, APIs and payment processing systems\nCollaborate with development teams to automate, streamline processes and optimize system performance\nEnsure high availability and reliability of payment systems, including disaster recovery planning\nManage the release process for smooth and timely deployment of new features and bug fixes\nImplement and manage security protocols and policies for payment systems and customer data\nProvide guidance and mentoring to junior engineers in the team\nRequirements\nBachelor’s degree in Computer Science or a related field\n5+ years of experience in Kubernetes, with strong knowledge of cluster management and application provisioning\nExpertise in payment gateways, APIs and payment processing systems on private cloud-based infrastructure\nStrong knowledge of Ansible and automation tools such as Terraform, Jenkins or Gitlab\nExperience with monitoring and logging tools such as Splunk, Nagios or ELK stack\nProficiency in Golang, Bash and PowerShell\nBenefits\nCompetitive salary package\nTwo annual festival bonuses\nComprehensive insurance coverage and gratuity\nLeave encashment\nMeal allowance and phone allowance\nAbout Pathao\nPathao is one of Bangladesh’s largest digital platforms for rides, food delivery and courier services.\nHow to Apply\nInterested candidates can apply through Pathao’s own application form. The Apply Now button opens the official link. The application deadline is 10 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: forms.gle , apply through Pathao’s own application form\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Software Development",
+   "location": "Dhaka, Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/software-engineer-iii-devops-pathao/",
+   "status": "Awaiting Review",
+   "id": "c88ef669-a177-4c62-8041-1b97f35a80dc",
+   "createdAt": "2026-12-29T10:20:22+00:00",
+   "requiredSkills": "engineer, iii, devops, pathao, limited, location, gulshan, dhaka, type, permanent, deadline, january",
+   "postedAt": "2026-12-29",
+   "deadline": "2027-01-10",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "Negotiable",
+   "employmentType": "Full Time",
+   "experienceText": "5 Years",
+   "area": "Gulshan",
+   "distanceKm": 3.5,
+   "fingerprint": "a1906609557b4427",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/software-engineer-iii-devops-pathao/",
+     "found_at": "2026-12-29T10:20:22+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
+   "discoveredBy": "bdrecruit"
   },
   {
    "title": "Sr. Staff Software Engineer, AI Platform",
@@ -2411,7 +2410,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2455,7 +2454,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2499,7 +2498,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:05+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -2542,7 +2541,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     }
    ],
    "matchScore": 53,
@@ -2585,7 +2584,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 53,
@@ -2630,12 +2629,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-28T21:18:02+00:00"
+     "found_at": "2026-12-29T10:20:34+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:05+00:00"
+     "found_at": "2026-12-29T10:20:37+00:00"
     }
    ],
    "matchScore": 53,
@@ -2678,7 +2677,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:06+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -2720,7 +2719,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-28T21:18:17+00:00"
+     "found_at": "2026-12-29T10:20:50+00:00"
     }
    ],
    "matchScore": 53,
@@ -2763,7 +2762,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-28T21:18:05+00:00"
+     "found_at": "2026-12-29T10:20:38+00:00"
     }
    ],
    "matchScore": 53,
@@ -2806,7 +2805,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
-     "found_at": "2026-12-28T21:17:57+00:00"
+     "found_at": "2026-12-29T10:20:29+00:00"
     }
    ],
    "matchScore": 44,
