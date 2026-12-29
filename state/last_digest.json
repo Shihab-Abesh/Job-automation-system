@@ -38,9 +38,9 @@
    "raw": 20
   },
   "rss": {
-   "found": 41,
+   "found": 42,
    "errors": [],
-   "raw": 1022
+   "raw": 1023
   },
   "careers": {
    "found": 0,
@@ -55,9 +55,9 @@
  },
  "counts": {
   "total": 64,
-  "new": 2,
+  "new": 0,
   "expired": 5,
-  "duplicatesFolded": 4,
+  "duplicatesFolded": 5,
   "priorityA": 13,
   "priorityB": 9,
   "priorityC": 42
@@ -71,5 +71,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-29T10:21:11+00:00"
+ "ranAt": "2026-12-29T18:27:57+00:00"
 }
