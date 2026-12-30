@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-29T18:27:57+00:00",
+ "generatedAt": "2026-12-30T10:12:37+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 27,
+    "found": 25,
     "errors": [],
     "raw": 300
    },
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 42,
+    "found": 41,
     "errors": [],
-    "raw": 1023
+    "raw": 985
    },
    "careers": {
     "found": 0,
@@ -57,13 +57,13 @@
    }
   },
   "counts": {
-   "total": 64,
-   "new": 0,
+   "total": 59,
+   "new": 1,
    "expired": 5,
-   "duplicatesFolded": 5,
-   "priorityA": 13,
+   "duplicatesFolded": 7,
+   "priorityA": 12,
    "priorityB": 9,
-   "priorityC": 42
+   "priorityC": 38
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-29T18:27:57+00:00"
+  "ranAt": "2026-12-30T10:12:37+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/iot-iiot-engineer-iot-software-engineer-aci/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 88,
@@ -146,7 +146,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 83,
@@ -188,7 +188,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-r-pac/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 83,
@@ -231,7 +231,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-audit-pran-group/",
-     "found_at": "2026-12-29T18:27:08+00:00"
+     "found_at": "2026-12-30T10:11:47+00:00"
     }
    ],
    "matchScore": 79,
@@ -273,7 +273,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-operation-engineer-pran-group/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 79,
@@ -315,7 +315,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-accounts-pran-rfl-group/",
-     "found_at": "2026-12-29T18:27:08+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 79,
@@ -355,7 +355,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 79,
@@ -398,7 +398,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 75,
@@ -440,7 +440,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 75,
@@ -482,49 +482,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-key-accounts-export-pran-group-2/",
-     "found_at": "2026-12-29T18:27:10+00:00"
-    }
-   ],
-   "matchScore": 75,
-   "scoreParts": {
-    "title": 100,
-    "level": 100,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Management Trainee – Retail Sales",
-   "company": "Singer Bangladesh",
-   "description": "Position: Management Trainee – Retail Sales\nCompany: Singer Bangladesh Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Contractual\nDeadline: 8 January 2027\nExperience: Fresh graduates or 1 to 2 years\nEducation: Bachelor of Business Administration (BBA)\nAbout the Role\nSinger Bangladesh is hiring a Management Trainee – Retail Sales to build a pipeline of future sales leaders for its nationwide retail sales operations.\nKey Responsibilities\nSupport district-level retail sales operations under the guidance of the Area Manager\nGain hands-on exposure to showroom operations, field sales execution and market coverage\nAssist in sales planning, target tracking and daily operations\nSupport local trade marketing and promotional activities\nAnalyse market feedback and prepare basic sales and performance reports\nRequirements\nBachelor of Business Administration (BBA); a bachelor’s in Business Administration, Marketing, Supply Chain or related disciplines is preferred\nFresh graduates or candidates with 1-2 years of relevant experience\nAge at most 28 years\nWillingness to work in field-based roles outside Dhaka\nStrong analytical skills, leadership potential and learning agility\nProgram lasts 6 months initially; high performers may move into District Manager-level roles, subject to business requirements\nAbout Singer Bangladesh\nSinger Bangladesh Limited is an electrical and electronics goods manufacturer and marketer.\nHow to Apply\nInterested candidates can apply through the apply online through Singer Bangladesh’s circular on bdjobs.com using the Apply Now button. The application deadline is 8 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through Singer Bangladesh’s circular on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Anywhere in Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-   "status": "Awaiting Review",
-   "id": "3b7a2a1a-400e-4713-a723-3d7c7c52c0fd",
-   "createdAt": "2026-12-10T17:35:26+00:00",
-   "requiredSkills": "trainee, retail, sales, singer, bangladesh, limited, location, anywhere, type, contractual, deadline, january",
-   "postedAt": "2026-12-10",
-   "deadline": "2027-01-08",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "Fresh Graduate",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "7239fe995bc2fd29",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 75,
@@ -566,7 +524,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-assistant-officer-cash-southeast-bank/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 75,
@@ -606,7 +564,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 75,
@@ -649,7 +607,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 71,
@@ -691,7 +649,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 70,
@@ -720,7 +678,7 @@
    "id": "1977a2c7-67ce-45e8-90f9-b7135312c720",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "aws, engineer, bdtask, limited., required, cloudformation, lambda, api, gateway, route, 53.",
-   "postedAt": "2026-12-29",
+   "postedAt": "2026-12-30",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -734,7 +692,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2026-12-29T18:27:16+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 66,
@@ -777,7 +735,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 66,
@@ -819,7 +777,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 66,
@@ -861,12 +819,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 66,
@@ -908,7 +866,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-tax-vat-mis-anwar-group/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 64,
@@ -950,7 +908,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 64,
@@ -993,7 +951,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-information-technology-metlife/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:50+00:00"
     }
    ],
    "matchScore": 61,
@@ -1036,7 +994,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 79,
@@ -1079,7 +1037,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 75,
@@ -1121,7 +1079,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 73,
@@ -1135,48 +1093,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Security Software Engineer, Detection & Response",
-   "company": "Vercel",
-   "description": "Headquarters: Remote - United States\nAbout Vercel:\nVercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.\nNow we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.\nAbout the role\nAs a Security Software Engineer, Detection & Response, you'll build the detections, telemetry pipelines, and response tooling that catch attackers moving through identity systems, cloud infrastructure, build pipelines, and customer-facing products. In your first 6 to 12 months, you'll turn threats and hunts into tested detections in Panther, close visibility gaps across identity, cloud, and endpoints, and ship response tooling that gives incident responders back critical minutes. You'll own problems end to end, from understanding the threat to shipping the code to proving it works, and help shape how AI agents take on security operations work without giving up human judgment. This is a remote role, open to candidates in the United States, Canada, and the United Kingdom.\nWhat you'll do\nWrite and tune detection logic in Panther, shipped through code review, automated tests, and CI/CD, and know what each detection covers, what it misses, and how to respond when it fires\nClose visibility gaps across identity, cloud, endpoints, and build and deployment systems, and validate telemetry and detections with adversary emulation\nBuild and operate the pipelines and sensors that collect, normalize, enrich, and store security data across cloud workloads and endpoints\nBuild tools for investigation, enrichment, evidence collection, host isolation, and credential revocation, and help evolve Vector, Vercel's AI-powered triage system\nParticipate in on-call and incident response, and turn what you learn into better detections, tooling, and preventative controls\nWhat you need\n4+ years of experience building detection engineering, security infrastructure, or incident response systems in production\nDesigned, shipped, and operated detections, telemetry pipelines, security tools, or response automation, and can explain the tradeoffs and results\nWrite maintainable production code, such as Python or another suitable language, using tests, code review, and CI/CD to ship safely\nInvestigated security events and validated detections, tuning noise without losing true positives\nWorked with cloud infrastructure, ideally AWS, including logging, IAM, networking, and containers, and used SQL to investigate data in a SIEM or comparable detection pipeline\nOperated security agents, sensors, collectors, or other production systems at scale, and can reason about reliability, performance overhead, and rollout safety\nBonus if you\nHave experience with Go, Rust, Terraform, osquery, or eBPF\nHave a background in adversary emulation or endpoint security engineering\nHave built AI-driven security automation or agent-assisted security operations\nBenefits & Compensation:\nCompetitive compensation package, including equity.\nInclusive Healthcare Package.\nLearn and Grow - we provide mentorship and send you to events that help you build your network and skills.\nFlexible Time Off.\nWe will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed.\nThe San Francisco, CA base pay range for this role is $208,000-$312,000. This salary range is an estimate. Actual salary will be based on job-related skills, experience, and location. The total compensation package also includes benefits and equity-based compensation. Your recruiter can share more about the specific pay range for your location during the hiring process.\nDisclosures:\nPrivacy: Please review our Job Applicant Privacy Policy for more information on how we handle your data.\nEqual Opportunity: Vercel is committed to fostering and empowering an inclusive community within our organization. We do not discriminate on the basis of race, religion, color, gender expression or identity, sexual orientation, national origin, citizenship, age, marital status, veteran status, disability status, or any other characteristic protected by law. Vercel encourages everyone to apply for our available positions, even if they don't necessarily check every box on the job description.\nTo apply: https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "f0cfcacf-1bc2-4bfc-8455-1574b59bc49b",
-   "createdAt": "2026-11-30T12:48:47+00:00",
-   "requiredSkills": "security, engineer, detection, response, headquarters, remote, united, states, about, vercel, agentic, infrastructure",
-   "postedAt": "2026-11-30",
-   "deadline": null,
-   "salaryMin": 6000,
-   "salaryMax": 12000,
-   "salaryText": "Tk 6,000 - 12,000",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "42c52e4b87ebd8dd",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
-    }
-   ],
-   "matchScore": 71,
-   "scoreParts": {
-    "title": 100,
-    "level": 65,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay tops out at Tk 12,000, below your Tk 20,000 floor"
    ],
    "discoveredBy": "rss"
   },
@@ -1206,7 +1122,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 65,
@@ -1249,7 +1165,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 65,
@@ -1278,7 +1194,7 @@
    "id": "0b9962da-51af-4b99-b56f-e662f71f35b9",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "sr., bdtask, limited., required, codeigniter, laravel, ajax.",
-   "postedAt": "2026-12-29",
+   "postedAt": "2026-12-30",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1292,7 +1208,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2026-12-29T18:27:16+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1336,7 +1252,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1354,18 +1270,18 @@
    "discoveredBy": "rss"
   },
   {
-   "title": "Senior Software Engineer, Backend Engineering",
+   "title": "Staff Software Engineer, Backend Engineering",
    "company": "Maven Clinic",
-   "description": "Headquarters: New York, NY; Remote, US (Hub cities)\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nAbout the Role\nAs a senior level software engineer at Maven Clinic, you will lead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing opportunities in our product and platform systems. You will work closely with cross-functional teams to ensure the delivery of high-quality products and features that meet the needs of our customers and adhere to Maven's quality standards.\nAs a Senior Software Engineer at Maven, you will:\nLead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing needs of Maven's platform and backend teams.\nPropose, design, develop and implement cloud-based solutions that ensure the agility, flexibility, and scalability of our systems.\nDrive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles.\nCollaborate with and lead cross-functional teams to drive the development of new features and products, ensuring they meet the needs of our customers and adhere to Maven's quality standards.\nMentor and guide and mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.\nIdentify and evaluate emerging technologies, tools, and trends that can drive innovation and improve the efficiency and effectiveness of our engineering processes.\nWe're looking for you to bring:\nBachelor's or Master's degree in Computer Science or related field, or equivalent experience.\nMinimum of 5 years of experience in backend development and platform architecture, with a proven track record of building highly scalable, performant, and reliable systems.\nExperience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.\nStrong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.\nProficiency in multiple programming languages (Java, Python, Go, etc.)\nExperience building distributed systems with microservices and relational and nosql databases.\nExperience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.\nStrong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.\nExcellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.\nAt Maven Clinic, we are committed to building a world-class digital healthcare platform that empowers women and families to live healthier and more fulfilling lives. If you are a seasoned engineer with a passion for building scalable, performant, and reliable systems, and want to make a real impact in the world of healthcare, we would love to hear from you.\nThe salary range for this role is $195,000 - $230,000 per year. You may also be entitled to receive a bonus, equity, and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "description": "Headquarters: New York, NY; Remote, US (Hub cities)\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nAbout the Role\nAs a staff level software engineer at Maven Clinic, you will be responsible for driving the technical vision and roadmap for our Platform and Product Teams. You will lead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing opportunities in our product and platform systems. You will work closely with cross-functional teams to ensure the delivery of high-quality products and features that meet the needs of our customers and adhere to Maven's quality standards.\nAs a Staff Software Engineer at Maven, you will:\nLead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing needs of Maven's platform and backend teams.\nPropose, design, develop and implement cloud-based solutions that ensure the agility, flexibility, and scalability of our systems.\nDrive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles.\nCollaborate with and lead cross-functional teams to drive the development of new features and products, ensuring they meet the needs of our customers and adhere to Maven's quality standards.\nMentor and guide and mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.\nIdentify and evaluate emerging technologies, tools, and trends that can drive innovation and improve the efficiency and effectiveness of our engineering processes.\nWe're looking for you to bring:\nBachelor's or Master's degree in Computer Science or related field, or equivalent experience.\nMinimum of 8 years of experience in backend development and platform architecture, with a proven track record of building highly scalable, performant, and reliable systems.\nExperience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.\nStrong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.\nProficiency in multiple programming languages (Java, Python, Go, etc.)\nExperience building distributed systems with microservices and relational and nosql databases.\nExperience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.\nStrong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.\nExcellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.\nAt Maven Clinic, we are committed to building a world-class digital healthcare platform that empowers women and families to live healthier and more fulfilling lives. If you are a seasoned engineer with a passion for building scalable, performant, and reliable systems, and want to make a real impact in the world of healthcare, we would love to hear from you.\nThe salary range for this role is $225,000 - $260,000 per year. You may also be entitled to receive a bonus, equity, and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "category": "Software Development",
    "location": "Remote (Anywhere in the World)",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "status": "Awaiting Review",
-   "id": "ecf5c5d8-2765-42d9-ae06-7994d754655b",
-   "createdAt": "2026-12-28T10:44:25+00:00",
-   "requiredSkills": "senior, engineer, engineering, headquarters, new, york, remote, hub, cities, maven, clinic, world",
-   "postedAt": "2026-11-30",
+   "id": "f340c764-9f27-4158-b38b-63be032c8261",
+   "createdAt": "2026-12-30T10:11:57+00:00",
+   "requiredSkills": "staff, engineer, engineering, headquarters, new, york, remote, hub, cities, maven, clinic, world",
+   "postedAt": "2026-12-01",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1374,12 +1290,12 @@
    "experienceText": "",
    "area": "Remote",
    "distanceKm": 0.0,
-   "fingerprint": "c803763dd7fe779d",
+   "fingerprint": "8366443a6d4917fd",
    "sources": [
     {
      "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-     "found_at": "2026-12-29T18:27:16+00:00"
+     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1392,7 +1308,7 @@
    "priority": "C",
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
+    "Title matches your excluded list (Staff)"
    ],
    "discoveredBy": "rss"
   },
@@ -1422,7 +1338,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 61,
@@ -1465,7 +1381,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 61,
@@ -1508,50 +1424,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
-    }
-   ],
-   "matchScore": 61,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Senior Backend Software Engineer, Personal Loans",
-   "company": "Upstart",
-   "description": "Headquarters: United States | Remote\nAbout Upstart\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.\nWe’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.\nIf you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.\nThe Team:\nUnsecured Installments is one of Upstart's core lending products, helping borrowers access credit through a seamless, digitally native experience. The team owns critical parts of the borrower journey across offer generation, pricing, underwriting, funding, and borrower experience, while working closely with the broader lending platform that powers Upstart at scale. Recent work has focused on improving borrower flows, repricing and rate flexibility, partnership experiences, and the overall quality of the customer-facing experience.\nAs a Senior Software Engineer on the Unsecured Installments team, you'll be a technical leader for the frontend and full-stack experiences that borrowers interact with directly. Working primarily in React and TypeScript, you'll own the delivery of large, multi-month projects, shape the architecture of the team's mobile-web and full-stack surfaces, and set a high bar for quality across the borrower experience. You'll partner closely with product, design, and backend engineers to turn ambiguous problems into durable, well-architected solutions, and you'll mentor other engineers along the way.\nHow you’ll make an impact\nOwn the design and delivery of large, complex backend initiatives, from planning and sequencing through launch and long-term maintenance.\nSet technical direction for the team's service architecture, APIs, data models, and system integrations, owning a 3–6 month roadmap and proactively addressing systemic gaps that threaten reliability or team effectiveness.\nPartner closely with product, frontend, design, platform, and other backend engineers to translate roadmap priorities and borrower needs into scalable, high-quality systems.\nRaise the bar for engineering excellence through thoughtful service and API design, data integrity, testing, observability, security, and operational rigor across business-critical lending workflows.\nLead through ambiguity by breaking down loosely defined problems into clear, testable plans and using data to inform tradeoffs involving scope, scalability, performance, reliability, and customer experience.\nMentor and grow other engineers through code reviews, design reviews, and technical guidance, and serve as a trusted collaborator across the team.\nContribute to how the team uses AI in development workflows and product capabilities, with a pragmatic view of where it can create meaningful leverage.\nMinimum Qualifications\nBachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience, and 6+ years of professional software engineering experience.\nDeep proficiency designing and building backend services and APIs in a language such as Python, Java, Kotlin, Go, Ruby, or Node.js.\nStrong experience with service architecture, API design, data modeling, relational or non-relational databases, and distributed systems.\nTrack record of independently leading the design and delivery of large, business-critical backend or full-stack projects in production.\nExperience building reliable production systems, including testing, monitoring, incident response, performance optimization, and long-term operational ownership.\nAbility to work effectively in ambiguous environments where product requirements, constraints, and system boundaries evolve over time.\nStrong communication and collaboration skills, with the ability to explain technical tradeoffs and align product and engineering partners.\nPreferred Qualifications\nExperience serving as the backend technical lead for a product team or business-critical system.\nExperience building consumer-facing products or high-volume transactional systems with strong requirements around reliability, scalability, correctness, and security.\nBackground in fintech, lending, payments, or other regulated financial products involving complex workflows and high quality expectations.\nExperience with distributed systems, asynchronous processing, event-driven architectures, or service-oriented architectures.\nFamiliarity with cloud infrastructure, relational and non-relational data stores, messaging systems, and CI/CD workflows.\nExperience with experimentation, feature flagging, or platform capabilities that support iterative product improvements in production.\nHands-on experience leveraging generative AI in product features or internal engineering workflows.\nPassion for building products that expand access to credit and improve financial outcomes for consumers.\nPosition location: This role is available in the following locations: Remote\nTravel requirements As a digital first company, the majority of your work can be accomplished remotely. The majority of our employees can live and work anywhere in the U.S but are encouraged to to still spend high quality time in-person collaborating via regular onsites. The in-person sessions’ cadence varies depending on the team and role; most teams meet once or twice per quarter for 2-4 consecutive days at a time.\n#LI-REMOTE\n#LI-MidSenior\nAt Upstart, your base pay is one part of your total compensation package. The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\nIn addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).\nUnited States | Remote - Anticipated Base Salary Range\n$166,900 — $230,900 USD\nAt Upstart, your base pay is one part of your total compensation package. The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\nIn addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).\nCanada | Remote - Anticipated Base Salary Range\n$153,000 — $218,500 CAD\nWhat you'll love\nAt Upstart, our benefits for full-time employees are designed to support your health, financial well-being, family, and personal growth. Here’s what you can expect:\nCompetitive compensation, including base pay, bonus opportunities, and annual equity grants that vest quarterly\nRetirement benefits to help you plan for the future, including a 401(k) or Group Retirement Savings Plan with a company match of $2 for every $1 contributed, up to $15,000 annually (USD in the US, CAD in Canada)\nEmployee Stock Purchase Plan (ESPP) with discounted stock purchase options for eligible employees (US only)\nComprehensive health coverage designed to support you and your family, including medical, dental, vision, and wellness resources for US and supplemental health coverage for Canada.\nHealth Savings Account contributions from Upstart for eligible plans (US only)\nIncome protection benefits, including life insurance and disability coverage for added financial security\nPaid time off, sick leave, and company holidays, in line with local requirements\nPaid family and parental leave to support caregiving and major life moments (duration varies by country)\nFamily-centered benefits to support fertility, parenthood, and caregiving needs\nEmployee Assistance Program (EAP) offering mental health support and life-centered resources\nFinancial wellness resources, including access to financial planning tools and a financial concierge service (US Only)\nAnnual wellness allowance to support your physical and emotional well-being and personal development, based on what matters most to you\nAnnual productivity allowance to invest in relevant tools and resources you need to do your best work, no matter where you work from\nConnection and community through team events, all-company updates, and employee resource groups (ERGs)\nOnsite perks, including catered lunches and fully stocked micro-kitchens when working from one of our offices in the Bay Area, Austin, Columbus, and New York City\nFor roles based in Canada, please note that we are not currently able to hire in Quebec.\nUpstart is a proud Equal Opportunity Employer. Just as we are dedicated to improving access to affordable credit for all, we are committed to inclusive and fair hiring practices.\nIf you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com\nhttps://www.upstart.com/candidate_privacy_policy\nTo apply: https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "7cee8ab3-fd1f-4c78-a707-2efd28282db7",
-   "createdAt": "2026-12-28T10:44:25+00:00",
-   "requiredSkills": "senior, engineer, personal, loans, headquarters, united, states, remote, about, upstart, mission, matters",
-   "postedAt": "2026-11-30",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "1859788d7cfc32c7",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-     "found_at": "2026-12-29T18:27:16+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 61,
@@ -1594,7 +1467,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 61,
@@ -1637,7 +1510,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 57,
@@ -1680,7 +1553,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-business-analyst-business-analyst-aci/",
-     "found_at": "2026-12-29T18:27:08+00:00"
+     "found_at": "2026-12-30T10:11:47+00:00"
     }
    ],
    "matchScore": 57,
@@ -1723,7 +1596,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
-     "found_at": "2026-12-29T18:27:10+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 57,
@@ -1766,7 +1639,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 57,
@@ -1809,7 +1682,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:16+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 57,
@@ -1852,7 +1725,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 57,
@@ -1895,7 +1768,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 57,
@@ -1938,7 +1811,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-software-engineer-walton/",
-     "found_at": "2026-12-29T18:27:08+00:00"
+     "found_at": "2026-12-30T10:11:47+00:00"
     }
    ],
    "matchScore": 57,
@@ -1981,7 +1854,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-channel-development-and-distribution-management-brac-bank-plc/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 55,
@@ -1997,49 +1870,6 @@
     "Exact area not stated in the posting"
    ],
    "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Sr Software Development Engineer",
-   "company": "BeyondTrust",
-   "description": "Headquarters: Remote Canada | Remote Unites States\nBeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.\nOur culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.\nThe Role\nBeyondTrust is seeking a Senior Software Development Engineer to help build NHI Governance. NHI Governance is the Pathfinder Insights module that discovers, assesses, and remediates non-human identities — service principals, IAM users, access keys and secrets, workload identities, and AI agents — across Microsoft Entra ID, AWS, and on-premise environments. The system spans .NET 10 services over PostgreSQL; an inventory pipeline fed from governed Databricks lakehouse views; durable Temporal workflows (Python workers, a .NET gateway, protobuf contracts) that onboard, rotate, reduce access for, and decommission live customer credentials, with custody in BeyondTrust Password Safe and storage adapters for AWS Secrets Manager, Azure Key Vault, and HashiCorp Vault; and Angular micro-frontends in the Insights console. It ships through GitOps to Amazon EKS in commercial and government environments.\nYou will own how NHI Governance connects to the systems it governs — Microsoft Entra ID, AWS IAM, and vault and PAM platforms including BeyondTrust Password Safe — end to end: the integration code and workflow activities, the least-privilege permissions customers grant us, the setup experience that explains them, the screens that expose them, and the real test environments that prove it all works.\nWhat You’ll Do\nBuild and own integrations with Microsoft Graph (Entra ID), AWS IAM/STS, and vault and PAM platforms — Python workflow activities and .NET services that are idempotent, retry-safe, and compensable.\nOwn the per-feature permission matrix: exactly which Graph roles, IAM actions (with resource and condition scoping), and Password Safe permissions each feature needs. Keep it true as the code changes.\nBuild the guided setup assets customers run — an Entra setup script, an AWS CloudFormation quick-create, and Password Safe checklists with live verification — and the in-product checks that tell a customer what's missing and how to fix it.\nOwn the team's real test environments: Entra test tenants, AWS sandbox accounts, and Password Safe instances, plus the automation that mints, grants, sweeps, and verifies them with least privilege and no standing secrets.\nOwn the live end-to-end suites that run governance journeys against real tenants, and debug failures across the API, workflow, vendor API, and permission layers.\nShip the full stack for what you integrate: .NET APIs over PostgreSQL and the Angular micro-frontend screens for connectors, vault setup, and readiness.\nBe the team's escalation point for opaque vendor failures — the uniform 401s and 403s whose real cause is in an audit log.\nWhat You’ll Bring\nStrong backend engineering in Python and C#/.NET — strong in one, working in the other. REST API design. PostgreSQL.\nHands-on Microsoft Entra ID administration as an engineer: app registrations and service principals, Microsoft Graph application permissions and admin consent, app ownership, managed identities, and federated credentials. You have debugged “why is this 403.”\nAWS IAM in depth: cross-account roles and external ids, policy conditions and resource scoping, STS, Secrets Manager, and SSO/CLI profiles. Comfortable reading and writing Terraform and CloudFormation.\nExperience automating credential lifecycle — creating, rotating, or revoking keys, client secrets, certificates, or vault secrets — with a sound instinct for blast radius.\nScripting fluency in PowerShell and bash; customers run our setup scripts.\nWorking TypeScript and Angular, enough to own a feature's screens in our module-federation micro-frontends.\nTesting against real dependencies, including environment fixtures you set up and tear down yourself.\nComfortable in an AI-assisted codebase; reviews generated code critically, especially permission and IAM changes.\nNice To Have\nPAM or vault platform administration: BeyondTrust Password Safe (managed systems, functional accounts, rotation plugins), HashiCorp Vault, Azure Key Vault.\nTemporal or another durable workflow engine; Kafka.\nAdditional identity platforms (GCP service accounts, GitHub Apps, Okta).\nPlaywright or other browser end-to-end testing; Docker Compose local stacks.\nGovCloud / FedRAMP experience.\nDaily hands-on practice with agentic coding tools such as Claude Code.\nWho You Are\nSomeone who enjoys making real systems actually work, not just compile.\nPatient with vendor documentation, and good at writing the doc the next person needs.\nCareful by default with privileged access.\nA collaborator who owns problems end to end and shares what they learn.\nBetter Together\nDiversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.\nWe take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.\nAbout Us\nBeyondTrust is the global identity security leader protecting Paths to PrivilegeTM. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.\nBeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.\nLearn more at www.beyondtrust.com .\nTo apply: https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "c0fb607a-88cb-4c40-8ede-78a0531bc202",
-   "createdAt": "2026-11-25T11:59:15+00:00",
-   "requiredSkills": "development, engineer, headquarters, remote, canada, unites, states, beyondtrust, place, where, you, bring",
-   "postedAt": "2026-11-29",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "af02e9dff85879c1",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:16+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Sr)"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Staff Software Development Engineer - Windows Endpoint",
@@ -2067,7 +1897,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:16+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -2110,7 +1940,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 53,
@@ -2153,7 +1983,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:11:57+00:00"
     }
    ],
    "matchScore": 53,
@@ -2196,7 +2026,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2239,7 +2069,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2282,7 +2112,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2325,7 +2155,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2368,7 +2198,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-iii-devops-pathao/",
-     "found_at": "2026-12-29T18:27:08+00:00"
+     "found_at": "2026-12-30T10:11:47+00:00"
     }
    ],
    "matchScore": 53,
@@ -2410,7 +2240,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2454,7 +2284,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2498,7 +2328,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 53,
@@ -2541,7 +2371,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     }
    ],
    "matchScore": 53,
@@ -2584,7 +2414,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
-     "found_at": "2026-12-29T18:27:15+00:00"
+     "found_at": "2026-12-30T10:11:54+00:00"
     }
    ],
    "matchScore": 53,
@@ -2629,12 +2459,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-29T18:27:20+00:00"
+     "found_at": "2026-12-30T10:12:02+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 53,
@@ -2677,7 +2507,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 53,
@@ -2719,7 +2549,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-29T18:27:36+00:00"
+     "found_at": "2026-12-30T10:12:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -2762,7 +2592,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-29T18:27:24+00:00"
+     "found_at": "2026-12-30T10:12:05+00:00"
     }
    ],
    "matchScore": 53,
@@ -2778,48 +2608,6 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "rss"
-  },
-  {
-   "title": "Legal Recovery Officer, Special Asset Management Division (SAMD), SO-SEO",
-   "company": "Prime Bank PLC",
-   "description": "Position: Legal Recovery Officer, Special Asset Management Division (SAMD), SO-SEO\nCompany: Prime Bank PLC\nJob Location: Anywhere in Bangladesh\nEmployment Type: Full-time\nExperience: At least 5 years in banking legal affairs, litigation or loan recovery\nEducation: LL.B. (Hons.) / LL.M. from a reputed university\nSalary: Not mentioned\nDeadline: 29 December 2026\nAbout the Role\nPrime Bank PLC is hiring a Legal Recovery Officer (grade SO to SEO) for its Special Asset Management Division (SAMD).\nKey Responsibilities\nManage, coordinate and monitor loan recovery litigations, including Artha Rin Adalat cases and execution proceedings\nCoordinate with the legal division, panel lawyers, courts and regulatory authorities to ensure timely legal actions\nCoordinate with SAMD, Legal Division and panel lawyers on legal opinions, litigation strategy, compliance and procedural guidance\nAssist in recovery of classified/non-performing loans through legal measures, settlements and negotiations\nEnsure compliance with applicable banking laws, regulations and Bangladesh Bank guidelines\nCash recovery from assigned litigated accounts\nPrepare legal reports, case status updates and recovery progress MIS\nRequirements\nLL.B. (Hons.) / LL.M. from a reputed university\n5+ years of experience in banking legal affairs, litigation or loan recovery\nStrong knowledge of banking laws, Artha Rin Adalat Ain, the Negotiable Instruments Act and other relevant Acts\nExcellent analytical, drafting, negotiation and communication skills\nExperience in a bank’s Special Asset Management, Recovery or Legal Division\nEnrollment with Bangladesh Bar Council\nComputer literacy, with skills in MS Excel, MS Word and MS PowerPoint\nEffective written and oral communication in both English and Bengali\nAbout Prime Bank PLC\nPrime Bank PLC is a top-tier second-generation commercial bank in Bangladesh, established in 1995, with 148 branches across the country.\nHow to Apply\nInterested candidates can apply through the Prime Bank PLC’s circular on bdjobs (apply online) using the Apply Now button. The application deadline is 29 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , Prime Bank PLC’s circular on bdjobs (apply online)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "MIS",
-   "location": "Anywhere in Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
-   "status": "Awaiting Review",
-   "id": "40330666-68e9-4e42-8c19-ff8ccf201da9",
-   "createdAt": "2026-12-15T22:30:40+00:00",
-   "requiredSkills": "legal, recovery, officer, special, asset, division, samd, seo, prime, bank, plc, location",
-   "postedAt": "2026-12-15",
-   "deadline": "2026-12-29",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "Negotiable",
-   "employmentType": "Full Time",
-   "experienceText": "5 Years",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "ae15f2e0853a95eb",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/legal-recovery-officer-special-asset-management-division-samd-so-seo-prime-bank-plc/",
-     "found_at": "2026-12-29T18:27:15+00:00"
-    }
-   ],
-   "matchScore": 44,
-   "scoreParts": {
-    "title": 67,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "bdrecruit"
   }
  ]
 }
