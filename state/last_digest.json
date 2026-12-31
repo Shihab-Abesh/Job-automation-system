@@ -40,7 +40,7 @@
   "rss": {
    "found": 35,
    "errors": [],
-   "raw": 932
+   "raw": 938
   },
   "careers": {
    "found": 0,
@@ -55,7 +55,7 @@
  },
  "counts": {
   "total": 55,
-  "new": 4,
+  "new": 0,
   "expired": 6,
   "duplicatesFolded": 3,
   "priorityA": 10,
@@ -71,5 +71,5 @@
   "allow_abroad": false
  },
  "blockedUrls": [],
- "ranAt": "2026-12-31T10:03:55+00:00"
+ "ranAt": "2026-12-31T18:21:49+00:00"
 }
