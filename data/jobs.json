@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2027-01-01T10:34:54+00:00",
+ "generatedAt": "2027-01-01T18:41:31+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 32,
+    "found": 30,
     "errors": [],
-    "raw": 892
+    "raw": 870
    },
    "careers": {
     "found": 0,
@@ -57,13 +57,13 @@
    }
   },
   "counts": {
-   "total": 50,
-   "new": 4,
+   "total": 49,
+   "new": 0,
    "expired": 6,
-   "duplicatesFolded": 6,
+   "duplicatesFolded": 5,
    "priorityA": 11,
    "priorityB": 9,
-   "priorityC": 30
+   "priorityC": 29
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2027-01-01T10:34:53+00:00"
+  "ranAt": "2027-01-01T18:41:31+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/iot-iiot-engineer-iot-software-engineer-aci/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 88,
@@ -146,7 +146,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 83,
@@ -188,7 +188,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-audit-pran-group/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 79,
@@ -230,7 +230,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-operation-engineer-pran-group/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 79,
@@ -272,7 +272,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-accounts-pran-rfl-group/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 79,
@@ -312,7 +312,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 79,
@@ -355,7 +355,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 75,
@@ -397,7 +397,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:13+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 75,
@@ -439,7 +439,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-shahjalal-islami-bank/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 75,
@@ -479,7 +479,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 75,
@@ -521,7 +521,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 75,
@@ -564,7 +564,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-trade-marketing-emami-bangladesh/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 71,
@@ -606,7 +606,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 71,
@@ -648,7 +648,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 70,
@@ -691,7 +691,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 66,
@@ -734,7 +734,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 66,
@@ -776,7 +776,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:13+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 66,
@@ -818,12 +818,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 66,
@@ -865,7 +865,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:50+00:00"
     }
    ],
    "matchScore": 64,
@@ -908,7 +908,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-java-net-national-bank-plc/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 61,
@@ -951,7 +951,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 79,
@@ -994,7 +994,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 75,
@@ -1036,7 +1036,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-officer-cash-shahjalal-islami-bank/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 75,
@@ -1078,7 +1078,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 73,
@@ -1121,7 +1121,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:13+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 65,
@@ -1164,7 +1164,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 65,
@@ -1207,7 +1207,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 61,
@@ -1251,7 +1251,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 61,
@@ -1294,7 +1294,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 61,
@@ -1337,7 +1337,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 61,
@@ -1380,7 +1380,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 57,
@@ -1423,7 +1423,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-business-analyst-business-analyst-aci/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 57,
@@ -1466,7 +1466,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T10:34:21+00:00"
+     "found_at": "2027-01-01T18:40:59+00:00"
     }
    ],
    "matchScore": 57,
@@ -1509,7 +1509,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-software-engineer-walton/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 57,
@@ -1552,7 +1552,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2027-01-01T10:34:12+00:00"
+     "found_at": "2027-01-01T18:40:51+00:00"
     }
    ],
    "matchScore": 53,
@@ -1595,7 +1595,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1638,7 +1638,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1681,7 +1681,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1724,7 +1724,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1767,7 +1767,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-iii-devops-pathao/",
-     "found_at": "2027-01-01T10:34:08+00:00"
+     "found_at": "2027-01-01T18:40:47+00:00"
     }
    ],
    "matchScore": 53,
@@ -1809,7 +1809,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1853,7 +1853,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1897,7 +1897,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T10:34:21+00:00"
+     "found_at": "2027-01-01T18:40:59+00:00"
     }
    ],
    "matchScore": 53,
@@ -1940,7 +1940,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     }
    ],
    "matchScore": 53,
@@ -1983,7 +1983,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-senior-executive-sales-mis-operations-governance-rangs-properties/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 53,
@@ -2027,12 +2027,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T10:34:17+00:00"
+     "found_at": "2027-01-01T18:40:55+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T10:34:21+00:00"
+     "found_at": "2027-01-01T18:40:59+00:00"
     }
    ],
    "matchScore": 53,
@@ -2046,48 +2046,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
-   "company": "Smartsheet",
-   "description": "Headquarters: -REMOTE, BULGARIA-\nFor over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\nAs a global leader in Collaborative Work Management and with a market cap of $10bn we've experienced incredible growth in Bulgaria, growing to over 80 engineers over the past year. We're searching for talented and motivated Software Engineers who are passionate about continuous learning and eager to grow along with us in a fast-paced, innovative environment.\nYou will work remotely from Bulgaria and will be reporting to an engineering leader based in Bulgaria.\nYou Will:\nDesign and develop mobile frameworks and features for Smartsheet's native applications on both iOS and Android platforms.\nContribute to the full software development lifecycle (SDLC)—defining, designing, implementing, testing, and deploying new features.\nParticipate in troubleshooting and root cause analysis to identify solutions and next steps for production issues.\nWork autonomously, overseeing essential features and collaborating cross-functionally with product managers, UI designers, senior developers, and testers.\nSupport development across multiple platforms (iOS, Android, Native NDK, etc.).\nPerform other duties as assigned.\nYou Have:\n4+ years of mobile engineering experience, specializing in native iOS development.\nExperience in developing consumer mobile applications, with a strong understanding of the mobile ecosystem and a customer-focused attitude.\nExpertise in Swift and Objective-C.\nExperience in Kotlin, Java, KMM and Terraform is nice to have.\nStrong proficiency in working with AI.\nExperience developing clean architecture and integrating RESTful APIs and web services.\nExperience working in agile environments with frequent production releases.\nLegally eligible to work in Bulgaria on an ongoing basis.\nFluency in English is required.\nSmartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.\nGet to Know Us:\nAt Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.\nEqual Opportunity Employer:\nSmartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.\nIf there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.\nTo apply: https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "9caf3e3a-781c-4582-8848-da66ac836f4d",
-   "createdAt": "2026-12-03T01:27:36+00:00",
-   "requiredSkills": "engineer, mobile, ios, remote, eligible, bulgaria, headquarters, smartsheet, has, empowered, teams, work",
-   "postedAt": "2026-12-02",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "872908359f1395a9",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T10:34:21+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
    ],
    "discoveredBy": "rss"
   },
@@ -2117,7 +2075,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2027-01-01T10:34:33+00:00"
+     "found_at": "2027-01-01T18:41:11+00:00"
     }
    ],
    "matchScore": 53,
@@ -2160,7 +2118,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T10:34:21+00:00"
+     "found_at": "2027-01-01T18:40:59+00:00"
     }
    ],
    "matchScore": 53,
@@ -2203,7 +2161,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-supply-chain-management-t-k-group/",
-     "found_at": "2027-01-01T10:34:06+00:00"
+     "found_at": "2027-01-01T18:40:44+00:00"
     }
    ],
    "matchScore": 51,
