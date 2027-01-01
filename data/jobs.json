@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-31T18:21:49+00:00",
+ "generatedAt": "2027-01-01T10:34:54+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 24,
+    "found": 25,
     "errors": [],
     "raw": 300
    },
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 35,
+    "found": 32,
     "errors": [],
-    "raw": 938
+    "raw": 892
    },
    "careers": {
     "found": 0,
@@ -57,13 +57,13 @@
    }
   },
   "counts": {
-   "total": 55,
-   "new": 0,
+   "total": 50,
+   "new": 4,
    "expired": 6,
-   "duplicatesFolded": 3,
-   "priorityA": 10,
+   "duplicatesFolded": 6,
+   "priorityA": 11,
    "priorityB": 9,
-   "priorityC": 36
+   "priorityC": 30
   },
   "filters": {
    "min_salary_bdt": 20000,
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2026-12-31T18:21:49+00:00"
+  "ranAt": "2027-01-01T10:34:53+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/iot-iiot-engineer-iot-software-engineer-aci/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 88,
@@ -146,7 +146,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 83,
@@ -188,7 +188,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-audit-pran-group/",
-     "found_at": "2026-12-31T18:20:59+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 79,
@@ -230,7 +230,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-operation-engineer-pran-group/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 79,
@@ -272,7 +272,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-accounts-pran-rfl-group/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 79,
@@ -312,7 +312,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 79,
@@ -355,7 +355,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 75,
@@ -397,7 +397,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:13+00:00"
     }
    ],
    "matchScore": 75,
@@ -414,32 +414,32 @@
    "discoveredBy": "rss"
   },
   {
-   "title": "Trainee Assistant Officer (Cash)",
-   "company": "Southeast Bank",
-   "description": "Position: Trainee Assistant Officer (Cash)\nCompany: Southeast Bank PLC\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nDeadline: 31 December 2026\nSalary: BDT 26,000 a month in the 1st year and BDT 30,000 in the 2nd year of probation; BDT 39,000 with other benefits on confirmation as Assistant Officer (Cash)\nEducation: Graduation from a recognised university; GPA 4.00 out of 5.00 in SSC and HSC; CGPA 2.50 out of 4.00\nAge: Not over 32 years as on 31 December 2026\nAbout the Role\nSoutheast Bank PLC is hiring Trainee Assistant Officers (Cash) for its branches across Bangladesh.\nKey Responsibilities\nReceive cash deposits and make cash payments accurately\nVerify cash, cheques, vouchers and other instruments\nMaintain cash balance, daily transaction records and registers\nDetect counterfeit currency and follow internal control procedures\nProvide prompt and courteous customer service\nRequirements\nGraduate from any recognised university\nMinimum GPA 4.00 out of 5.00 in both SSC and HSC\nMinimum CGPA 2.50 out of 4.00 in graduation\nAge not over 32 years as on 31 December 2026\nSound knowledge of computer applications\nWilling to serve at any branch or office of the bank\nBenefits\nBDT 26,000 a month in the 1st year of probation\nBDT 30,000 a month in the 2nd year of probation\nBDT 39,000 a month with other benefits on confirmation as Assistant Officer (Cash)\nAbout Southeast Bank\nSoutheast Bank PLC is a private commercial bank in Bangladesh.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1568029). The Apply Now button opens the official link. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1568029)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Information Technology",
+   "title": "Management Trainee Officer (MTO)",
+   "company": "Shahjalal Islami Bank",
+   "description": "Position: Management Trainee Officer (MTO)\nCompany: Shahjalal Islami Bank PLC\nJob Location: Anywhere in Bangladesh\nJob Type: Full Time\nDeadline: 10 January 2027\nExperience: Fresh graduates can apply\nEducation: Postgraduate from a UGC-approved university\nSalary: Tk 55,500 a month during probation; Tk 80,100 after confirmation\nAbout the Role\nShahjalal Islami Bank PLC is hiring Management Trainee Officers (MTO). Fresh graduates join its Future Leadership Program at Tk 55,500 a month in probation and Tk 80,100 after confirmation.\nKey Responsibilities\nProbationary period of one year, then confirmation as First Executive Officer\nFormal and structured training, both classroom-based and on the job\nSelection: shortlisting, written test, computer aptitude test and interviews\nRequirements\nPostgraduate from a highly reputed UGC-approved university\nSSC and HSC: CGPA 4.75 out of 5.00 (or minimum 4A and 1B in O-Level, 1A and 1B in A-Level)\nGraduation and post-graduation: CGPA 3.25 out of 4.00, or 4.00 out of 5.00 / First Class\nAge not more than 32 years as on 31 December 2026\nProficient with MS Office applications\nWilling to serve the bank for at least 5 years (surety bond)\nEach candidate can apply for only one position\nBenefits\nDuring probation: Tk 55,500 a month (consolidated)\nAfter confirmation as First Executive Officer: Tk 80,100 a month (gross)\nAbout Shahjalal Islami Bank\nShahjalal Islami Bank PLC is a Shariah-based private commercial bank with 145 branches across Bangladesh.\nHow to Apply\nInterested candidates can apply online at bdjobs.com/sjibl, as the bank’s circular says; each candidate can apply for only one position. The Apply Now button opens the official link. The application deadline is 10 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: hotjobs1.bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online at bdjobs.com/sjibl, as the bank’s circular says; each candidate can apply for only one position\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
    "location": "Anywhere in Bangladesh",
    "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/trainee-assistant-officer-cash-southeast-bank/",
+   "url": "https://bdrecruit.net/job/management-trainee-officer-mto-shahjalal-islami-bank/",
    "status": "Awaiting Review",
-   "id": "5c9c1269-d7e3-4178-8b86-bf7be1c0cf66",
-   "createdAt": "2026-12-24T09:44:29+00:00",
-   "requiredSkills": "trainee, assistant, officer, cash, southeast, bank, plc, location, anywhere, bangladesh, type, full",
-   "postedAt": "2026-12-24",
-   "deadline": "2026-12-31",
-   "salaryMin": 26000,
+   "id": "c4b762b6-664a-4ab6-b3b9-acff3e1e06cb",
+   "createdAt": "2027-01-01T10:34:06+00:00",
+   "requiredSkills": "trainee, officer, mto, shahjalal, islami, bank, plc, location, anywhere, bangladesh, type, full",
+   "postedAt": "2027-01-01",
+   "deadline": "2027-01-10",
+   "salaryMin": 55500,
    "salaryMax": null,
-   "salaryText": "Tk 26,000",
+   "salaryText": "Tk 55,500",
    "employmentType": "Full Time",
    "experienceText": "Fresher",
    "area": "Remote",
    "distanceKm": 0.0,
-   "fingerprint": "88af7f5ffb33cd64",
+   "fingerprint": "df2baf69415e271c",
    "sources": [
     {
      "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/trainee-assistant-officer-cash-southeast-bank/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "url": "https://bdrecruit.net/job/management-trainee-officer-mto-shahjalal-islami-bank/",
+     "found_at": "2027-01-01T10:34:06+00:00"
     }
    ],
    "matchScore": 75,
@@ -451,6 +451,48 @@
    },
    "priority": "A",
    "gateNotes": [],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Management Trainee – Retail Sales",
+   "company": "Singer Bangladesh",
+   "description": "Position: Management Trainee – Retail Sales\nCompany: Singer Bangladesh Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Contractual\nDeadline: 8 January 2027\nExperience: Fresh graduates or 1 to 2 years\nEducation: Bachelor of Business Administration (BBA)\nAbout the Role\nSinger Bangladesh is hiring a Management Trainee – Retail Sales to build a pipeline of future sales leaders for its nationwide retail sales operations.\nKey Responsibilities\nSupport district-level retail sales operations under the guidance of the Area Manager\nGain hands-on exposure to showroom operations, field sales execution and market coverage\nAssist in sales planning, target tracking and daily operations\nSupport local trade marketing and promotional activities\nAnalyse market feedback and prepare basic sales and performance reports\nRequirements\nBachelor of Business Administration (BBA); a bachelor’s in Business Administration, Marketing, Supply Chain or related disciplines is preferred\nFresh graduates or candidates with 1-2 years of relevant experience\nAge at most 28 years\nWillingness to work in field-based roles outside Dhaka\nStrong analytical skills, leadership potential and learning agility\nProgram lasts 6 months initially; high performers may move into District Manager-level roles, subject to business requirements\nAbout Singer Bangladesh\nSinger Bangladesh Limited is an electrical and electronics goods manufacturer and marketer.\nHow to Apply\nInterested candidates can apply through the apply online through Singer Bangladesh’s circular on bdjobs.com using the Apply Now button. The application deadline is 8 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through Singer Bangladesh’s circular on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
+   "status": "Awaiting Review",
+   "id": "b705e4f2-2fab-4a34-a560-1de70d348445",
+   "createdAt": "2026-12-10T17:35:26+00:00",
+   "requiredSkills": "trainee, retail, sales, singer, bangladesh, limited, location, anywhere, type, contractual, deadline, january",
+   "postedAt": "2026-12-10",
+   "deadline": "2027-01-08",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Full Time",
+   "experienceText": "Fresh Graduate",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "7239fe995bc2fd29",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
+     "found_at": "2027-01-01T10:34:12+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "A",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time"
+   ],
    "discoveredBy": "bdrecruit"
   },
   {
@@ -479,7 +521,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 75,
@@ -522,7 +564,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-trade-marketing-emami-bangladesh/",
-     "found_at": "2026-12-31T18:20:59+00:00"
+     "found_at": "2027-01-01T10:34:06+00:00"
     }
    ],
    "matchScore": 71,
@@ -564,7 +606,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 71,
@@ -606,7 +648,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 70,
@@ -635,7 +677,7 @@
    "id": "1977a2c7-67ce-45e8-90f9-b7135312c720",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "aws, engineer, bdtask, limited., required, cloudformation, lambda, api, gateway, route, 53.",
-   "postedAt": "2026-12-31",
+   "postedAt": "2027-01-01",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -649,7 +691,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2026-12-31T18:21:08+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 66,
@@ -692,7 +734,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 66,
@@ -734,7 +776,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:13+00:00"
     }
    ],
    "matchScore": 66,
@@ -776,12 +818,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 66,
@@ -823,7 +865,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 64,
@@ -841,32 +883,32 @@
    "discoveredBy": "bdrecruit"
   },
   {
-   "title": "Software Engineer, Information Technology",
-   "company": "MetLife",
-   "description": "Position: Software Engineer, Information Technology\nCompany: MetLife Bangladesh\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 31 December 2026\nExperience: 5 to 7 years of technical experience in software development\nEducation: Bachelor’s degree in Computer Science or Information Technology\nAbout the Role\nMetLife Bangladesh is hiring a Software Engineer for its Information Technology team.\nKey Responsibilities\nDesign, develop and maintain enterprise software solutions on-premise and in the cloud\nWork with local and international teams across the full application development lifecycle\nPartner with stakeholders on development initiatives and data management standards\nUse stakeholder feedback to improve solutions\nUpdate senior stakeholders on solutions, timelines and issues\nRequirements\nBachelor’s degree in Computer Science or Information Technology\n5 to 7 years of technical experience in software development\nHands-on DevOps experience, including Azure, GitHub, Docker and Kubernetes\nExpertise in .NET Core or Java Spring / Spring Boot and RESTful Web APIs\nJavaScript, jQuery, ReactJS and React Native\nMS SQL Server, DB2 and SQL reporting services\nAbout MetLife\nMetLife is one of the world’s leading life insurance companies and one of the largest life insurers in Bangladesh.\nHow to Apply\nInterested candidates can apply through MetLife Bangladesh’s own LinkedIn listing (goes to MetLife’s careers portal). The Apply Now button opens the official link. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , apply through MetLife Bangladesh’s own LinkedIn listing (goes to MetLife’s careers portal)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "title": "Software Engineer (Java / .NET)",
+   "company": "National Bank PLC",
+   "description": "Position: Software Engineer (Java / .NET)\nCompany: National Bank PLC\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 30 January 2027\nExperience: 5 to 8 years\nEducation: B.Sc. in Computer Science & Engineering\nSalary: Negotiable\nAbout the Role\nNational Bank PLC is hiring a Software Engineer (Java / .NET) in Dhaka to build and maintain enterprise banking software.\nKey Responsibilities\nDesign, develop and maintain enterprise applications using C#, ASP.NET or Java\nBuild secure, scalable web applications, RESTful APIs and backend services\nDesign and optimize Oracle and Microsoft SQL Server databases\nImplement secure authentication and role-based access control\nDebug, tune performance and resolve production issues\nRequirements\nB.Sc. in Computer Science & Engineering from a reputed university\n5 to 8 years of professional software development experience (.NET or Java)\nStrong OOP, SOLID principles and design patterns\nExperience in RESTful API development and third-party integration\nBenefits\nAttractive compensation package as per bank policy\nAbout National Bank PLC\nNational Bank PLC is a private commercial bank in Bangladesh.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1572928). The Apply Now button opens the official link. The application deadline is 30 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1572928)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
    "category": "Software Development",
    "location": "Dhaka, Bangladesh",
    "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/software-engineer-information-technology-metlife/",
+   "url": "https://bdrecruit.net/job/software-engineer-java-net-national-bank-plc/",
    "status": "Awaiting Review",
-   "id": "72ef4375-630f-4c9e-83b0-d59f93274f91",
-   "createdAt": "2026-12-26T09:19:10+00:00",
-   "requiredSkills": "engineer, technology, metlife, bangladesh, location, dhaka, type, full, time, deadline, december, 2026",
-   "postedAt": "2026-12-26",
-   "deadline": "2026-12-31",
+   "id": "85742f32-ed6b-409e-b967-58d5b68cca5a",
+   "createdAt": "2027-01-01T10:34:06+00:00",
+   "requiredSkills": "engineer, .net, national, bank, plc, location, dhaka, type, full, time, deadline, january",
+   "postedAt": "2027-01-01",
+   "deadline": "2027-01-30",
    "salaryMin": null,
    "salaryMax": null,
-   "salaryText": "",
+   "salaryText": "Negotiable",
    "employmentType": "Full Time",
    "experienceText": "5 Years",
    "area": "Dhaka (area not stated)",
    "distanceKm": null,
-   "fingerprint": "7eb78811e9037f7b",
+   "fingerprint": "a538e4a45af9bb64",
    "sources": [
     {
      "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/software-engineer-information-technology-metlife/",
-     "found_at": "2026-12-31T18:21:04+00:00"
+     "url": "https://bdrecruit.net/job/software-engineer-java-net-national-bank-plc/",
+     "found_at": "2027-01-01T10:34:06+00:00"
     }
    ],
    "matchScore": 61,
@@ -909,7 +951,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 79,
@@ -952,7 +994,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 75,
@@ -965,6 +1007,48 @@
    "priority": "C",
    "gateNotes": [
     "Rajshahi is about 193.9 km out, past your 10 km limit"
+   ],
+   "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Trainee Officer (Cash)",
+   "company": "Shahjalal Islami Bank",
+   "description": "Position: Trainee Officer (Cash)\nCompany: Shahjalal Islami Bank PLC\nJob Location: Branches outside Dhaka and Chattogram City\nJob Type: Full Time\nDeadline: 10 January 2027\nExperience: Fresh graduates can apply\nEducation: Postgraduate from a UGC-approved university\nSalary: Tk 28,000 a month during probation; Tk 45,350 after confirmation\nAbout the Role\nShahjalal Islami Bank PLC is hiring Trainee Officers (Cash) for its branches outside Dhaka and Chattogram City. Fresh graduates start at Tk 28,000 a month and earn Tk 45,350 after confirmation.\nKey Responsibilities\nProbationary period of one year, then confirmation as Officer (Cash)\nFormal and structured training, both classroom-based and on the job\nSelection: shortlisting, written test, computer aptitude test and interviews\nRequirements\nPostgraduate from a highly reputed UGC-approved university\nSSC and HSC: CGPA 3.00 out of 5.00\nGraduation and post-graduation: CGPA 2.75 out of 4.00, or 3.00 out of 5.00\nAge not more than 32 years as on 31 December 2026\nProficient with MS Office applications\nWilling to serve the bank for at least 5 years (surety bond)\nEach candidate can apply for only one position\nBenefits\nDuring probation: Tk 28,000 a month (consolidated)\nAfter confirmation as Officer (Cash): Tk 45,350 a month (gross)\nAbout Shahjalal Islami Bank\nShahjalal Islami Bank PLC is a Shariah-based private commercial bank with 145 branches across Bangladesh.\nHow to Apply\nInterested candidates can apply online at bdjobs.com/sjibl, as the bank’s circular says; each candidate can apply for only one position. The Apply Now button opens the official link. The application deadline is 10 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: hotjobs1.bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online at bdjobs.com/sjibl, as the bank’s circular says; each candidate can apply for only one position\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "Management & Business",
+   "location": "Anywhere in Bangladesh",
+   "source": "BDRecruit",
+   "url": "https://bdrecruit.net/job/trainee-officer-cash-shahjalal-islami-bank/",
+   "status": "Awaiting Review",
+   "id": "9a4343e1-773f-4bb6-b85e-424e9551e073",
+   "createdAt": "2027-01-01T10:34:06+00:00",
+   "requiredSkills": "trainee, officer, cash, shahjalal, islami, bank, plc, location, branches, outside, dhaka, chattogram",
+   "postedAt": "2027-01-01",
+   "deadline": "2027-01-10",
+   "salaryMin": 28000,
+   "salaryMax": null,
+   "salaryText": "Tk 28,000",
+   "employmentType": "Full Time",
+   "experienceText": "Fresher",
+   "area": "Chattogram",
+   "distanceKm": 211.4,
+   "fingerprint": "db6cdb96eb33c481",
+   "sources": [
+    {
+     "source": "BDRecruit",
+     "url": "https://bdrecruit.net/job/trainee-officer-cash-shahjalal-islami-bank/",
+     "found_at": "2027-01-01T10:34:06+00:00"
+    }
+   ],
+   "matchScore": 75,
+   "scoreParts": {
+    "title": 100,
+    "level": 100,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Chattogram is about 211.4 km out, past your 10 km limit"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -994,7 +1078,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 73,
@@ -1037,7 +1121,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:13+00:00"
     }
    ],
    "matchScore": 65,
@@ -1080,7 +1164,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 65,
@@ -1109,7 +1193,7 @@
    "id": "0b9962da-51af-4b99-b56f-e662f71f35b9",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "sr., bdtask, limited., required, codeigniter, laravel, ajax.",
-   "postedAt": "2026-12-31",
+   "postedAt": "2027-01-01",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1123,7 +1207,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2026-12-31T18:21:08+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 61,
@@ -1140,92 +1224,6 @@
     "Title matches your excluded list (Sr)"
    ],
    "discoveredBy": "jsonld"
-  },
-  {
-   "title": "Senior Software Engineer, Agentic AI",
-   "company": "Clover Health",
-   "description": "Headquarters: Remote - USA\nClover is reinventing health insurance by working to keep people healthier.\nWe value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth.\nWe are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience.\nAs a Senior Software Engineer, you will:\nSimplify the complexities of healthcare by building systems that multiply human efforts.\nBuild and maintain customer-facing agentic AI software, with ownership from data ingestion through to the user interface.\nDevelop retrieval-augmented generation, or RAG, pipelines for ingestion, ETL, storage, indexing, retrieval, and context assembly.\nBuild agent workflows that call tools and use application services, with clear permissions, execution limits, and human review where needed.\nChoose models, storage, retrieval, and orchestration patterns based on product needs and measured results.\nProtect PHI and tenant boundaries across data, prompts, retrieval, tools, and outputs in a HIPAA-regulated environment.\nUse customer feedback and failure analysis to improve answers and tool execution.\nMeasure and improve quality, reliability, latency, and cost.\nMaster new tools and technologies to solve concrete user problems while keeping the system simple enough for the team to maintain and operate.\nHelp the team define development practices that support fast iteration and quality, including tests and documentation of key implementations.\nWork with Product Managers and operational staff to choose useful workflows, define success, and deliver features to customers.\nYou should get in touch if:\nYou have personally owned a production agentic system used by external customers. You can explain your contribution across ingestion, ETL, storage, retrieval, the tool-calling loop, inference, and UI integration.\nYou have used evaluations to improve a live system. Can explain the test data, failure categories, release criteria, and limits of automated or LLM-as-judge scoring.\nYou bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript or JavaScript experience are useful, as is comparable experience in another production language.\nYou have experience with SQL, APIs, data pipelines, and cloud services such as GCP or AWS.\nYou have handled practical LLM limitations, such as context-window limits, unsupported answers, retrieval failures, and incorrect tool calls.\nExperience with healthcare or another regulated industry is a plus. Experience with tools such as LangGraph, Langfuse, pgvector, or OpenSearch is useful, but we care more about your engineering decisions and production results than a particular framework. Using AI coding assistants, building demos, or shipping internal tools alone does not meet the production AI experience required for this role.\nYou will love this job if:\nYou are curious about how systems work and use pragmatic engineering to solve complicated problems. You test whether an AI approach improves the workflow and use simpler software when it is the better choice.\nYou enjoy a collaborative environment where you help define priorities and own delivery. You bring clarity to ambiguity and change your view when new evidence calls for it.\nYou take responsibility for what reaches customers. You investigate broken behavior, fix the cause, and improve the tests and evaluations that should catch it.\nYou care about what good technology can do for people and want to work with healthcare professionals on tools they can trust.\nBenefits Overview :\nFinancial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.\nPhysical Well-Being : We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.\nMental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.\nProfessional Development : We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.\nAdditional Perks:\nReimbursement for office setup expenses\nFlexibility to work from home, enabling collaboration with global teams\nPaid parental leave for all new parents\nAnd much more!\nAbout Counterpart Health: In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.\nYears later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.\nWith an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.\nCounterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.\n#LI-REMOTE\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.\nFinal pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.\nA reasonable estimate of the base salary range for this role is:\n$169,200 — $220,000 USD\nTo apply: https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "e845009f-bc9a-4c1a-bcdc-6796f516c53b",
-   "createdAt": "2026-12-01T20:16:56+00:00",
-   "requiredSkills": "senior, engineer, agentic, headquarters, remote, usa, clover, reinventing, health, insurance, working, keep",
-   "postedAt": "2026-12-01",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "76a28c03efb788b0",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:08+00:00"
-    }
-   ],
-   "matchScore": 61,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Staff Software Engineer, Infrastructure",
-   "company": "Maven Clinic",
-   "description": "Headquarters: New York, New York, United States; San Francisco, CA; Remote, US; Seattle, Washington, United States\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nAbout the Role\nAs a staff level software engineer at Maven Clinic, you will be responsible for driving the technical vision and roadmap for our Infrastructure Teams. You will lead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing opportunities in our product and platform systems. You will work closely with cross-functional teams to ensure the delivery of high-quality products and features that meet the needs of our customers and adhere to Maven's quality standards.\nKey Responsibilities\nLead the design, development, and maintenance of highly scalable, performant, and reliable systems that support the growing needs of Maven's platform and backend teams.\nPropose, design, develop and implement cloud-based solutions that ensure the agility, flexibility, and scalability of our systems.\nDrive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles.\nCollaborate with and lead cross-functional teams to drive the development of new features and products, ensuring they meet the needs of our customers and adhere to Maven's quality standards.\nMentor and guide and mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.\nIdentify and evaluate emerging technologies, tools, and trends that can drive innovation and improve the efficiency and effectiveness of our engineering processes.\nQualifications\nBachelor's or Master's degree in Computer Science or related field, or equivalent experience.\nMinimum of 8 years of experience in backend development and platform architecture, with a proven track record of building highly scalable, performant, and reliable systems.\nExperience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.\nStrong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.\nComprehensive knowledge and hands-on experience with containerization and orchestration technologies such as Docker and Kubernetes.\nProficiency in multiple programming languages (Java, Python, Go, etc.)\nExperience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.\nStrong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.\nExcellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.\nExperience leading technical design discussions and providing guidance on best practices, coding standards, and architecture principles.\nStrong problem-solving and analytical skills, with a proven ability to deliver high-quality code in a fast-paced environment.\nExcellent collaboration and communication skills, with a demonstrated ability to work effectively with cross-functional teams and mentor junior engineers.\nThe base salary range for this role is $230,000 - $270,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "3018b9f5-aebd-4e44-89fa-d87c73b71105",
-   "createdAt": "2026-12-31T10:03:15+00:00",
-   "requiredSkills": "staff, engineer, infrastructure, headquarters, new, york, united, states, san, francisco, remote, seattle",
-   "postedAt": "2026-12-01",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "3696a402a2f9df03",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-     "found_at": "2026-12-31T18:21:08+00:00"
-    }
-   ],
-   "matchScore": 61,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Staff Software Engineer, Big Data Storage",
@@ -1253,7 +1251,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 61,
@@ -1296,7 +1294,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 61,
@@ -1339,7 +1337,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 61,
@@ -1382,7 +1380,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 57,
@@ -1425,7 +1423,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-business-analyst-business-analyst-aci/",
-     "found_at": "2026-12-31T18:20:59+00:00"
+     "found_at": "2027-01-01T10:34:06+00:00"
     }
    ],
    "matchScore": 57,
@@ -1441,135 +1439,6 @@
     "Title matches your excluded list (Sr)"
    ],
    "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Business Analyst (PO to FAVP)",
-   "company": "Al-Arafah Islami Bank",
-   "description": "Position: Business Analyst (PO-FAVP)\nCompany: Al-Arafah Islami Bank PLC\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 31 December 2026\nSalary: Negotiable\nExperience: At least 5 years, preferably in banking, a Board/Company Secretariat or a Chairman’s office\nEducation: Master’s plus a four-year Bachelor’s in Finance, Accounting, Economics, Banking, Business or related\nAge: At most 40 years\nAbout the Role\nAl-Arafah Islami Bank is hiring a Business Analyst (PO to FAVP) to give secretarial, communication and analytical support to the Chairman / Executive Committee Chairman.\nKey Responsibilities\nCarry out secretarial duties with the Chairman’s and Board Secretariat\nCollect and verify information from divisions and branches\nPrepare briefings on proposals, memos and reports\nAnalyse business data and prepare summaries, charts and presentations\nFollow up on implementation of Board-approved strategies\nRequirements\nMaster’s degree plus a four-year Bachelor’s in Finance, Accounting, Economics, Banking, Business or related\nCGPA 3.20/4.00 (or 4.00/5.00) in both degrees and GPA 4.50 in SSC and HSC\nAt least 5 years of relevant experience, preferably in banking\nStrong English and Bangla writing; MS Office and Visio\nChartered Secretary (ICSB) or corporate governance certification preferred; age at most 40\nAbout Al-Arafah Islami Bank\nAl-Arafah Islami Bank PLC is a Shariah-based Islamic bank in Bangladesh with 226 branches and 76 sub-branches across the country.\nHow to Apply\nInterested candidates can apply online on bdjobs.com (job 1569770). The Apply Now button opens the official link. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online on bdjobs.com (job 1569770)\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Business Analysis",
-   "location": "Dhaka, Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
-   "status": "Awaiting Review",
-   "id": "89f5c095-cd0a-4aac-897d-3a669c4ec9f4",
-   "createdAt": "2026-12-22T09:45:45+00:00",
-   "requiredSkills": "business, analyst, favp, arafah, islami, bank, plc, location, dhaka, type, full, time",
-   "postedAt": "2026-12-22",
-   "deadline": "2026-12-31",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "Negotiable",
-   "employmentType": "Full Time",
-   "experienceText": "5 Years",
-   "area": "Dhaka (area not stated)",
-   "distanceKm": null,
-   "fingerprint": "412b3fe42181a483",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/business-analyst-po-to-favp-al-arafah-islami-bank/",
-     "found_at": "2026-12-31T18:21:06+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Exact area not stated in the posting"
-   ],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Staff Software Engineer - Product Security",
-   "company": "Maven Clinic",
-   "description": "Headquarters: New York, NY; Remote, US (Hub cities)\nMaven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\nAn award-winning culture working towards an important mission – Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\nTIME 100 Most Influential Companies (2023, 2026)\nFortune Change the World (2024)\nCNBC Disruptor 50 List (2022, 2023, 2024)\nFortune Best Workplaces for Millennials (2024)\nFortune Best Workplaces in Health Care (2024)\nFast Company Most Innovative Companies (2020, 2023)\nFortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)\nWhat You’ll Do\nSecurity Platform Engineering\nDesign and implement scalable infrastructure supporting HIPAA, SOC 2, and ISO 27001 compliance\nBuild and maintain systems for identity, authentication, and access management (Okta / GCP IAM / Auth0/ OPA)\nImplement observability and anomaly detection across microservices, data stores, and SaaS platforms\nEstablish Zero Trust principles and enforce least-privilege access company-wide\nDevelop compliance observability dashboards and automated evidence collection\nSecurity Automation & Tooling\nCreate self-service security tools that integrate with developer workflows (GitLab CI/CD, Terraform)\nAutomate onboarding/offboarding, access reviews, and approvals\nIntegrate software-supply-chain security (SBOM, dependency scanning)\nDevelop or adopt AI-assisted security tooling to proactively identify risks\nAutomate policy enforcement, SAST/DAST scans, and compliance verification\nApplication & Data Security\nLead threat modeling and security architecture reviews for new products and services\nPartner with product and data teams to embed secure-by-default design patterns\nEnsure encryption, access tracking, and secure data handling across PHI workflows\nContribute to incident response, post-mortems, and continual improvement of security posture\nLeadership & Collaboration\nAct as Maven’s technical authority for security engineering\nMentor peers and promote secure coding and architecture practices\nPartner cross-functionally (Engineering, Compliance, Clinical, Legal) to align on security strategy\nChampion an engineering culture of transparency, accountability, and continuous improvement\nWhat You’ll Bring\nRequired\n8+ years of software engineering experience, including 3+ in security infrastructure or application security\nProven ability to design and implement large-scale, distributed, cloud-native systems\nStrong coding proficiency in Python, TypeScript, Go and/or Rust\nDeep understanding of cloud security (GCP preferred; AWS/Azure welcome)\nExperience with Kubernetes, containers, and infrastructure-as-code (Terraform)\nFamiliarity with security testing frameworks and secure SDLC principles\nExcellent communication and documentation skills\nPreferred\nExpertise in Zero Trust architectures, authentication/authorization frameworks, and data-loss prevention\nExperience with security compliance automation (SOC 2, ISO 27001, PCI-DSS, NIST)\nBackground in data security telemetry and threat detection\nFamiliarity with AI/ML security and AI-assisted analysis tools\nExposure to supply-chain security and CI/CD pipeline hardening\nCertifications (CISSP, GCP Professional Cloud Security Engineer, OSCP) a plus\nWhat Makes You a Great Fit\nYou take a pragmatic, automation-first approach to solving security problems\nYou balance rigor with velocity, enabling teams to move quickly without compromising trust\nYou communicate clearly with both technical and non-technical stakeholders\nYou’re curious, adaptable, and eager to lead initiatives from concept to production\nYou care deeply about our mission—building safer, smarter healthcare for women and families\nThe base salary range for this role is $221,000 - $260,000 per year. You will also be entitled to receive equity and benefits. Individual pay decisions are based on a number of factors, including qualifications for the role, experience level, and skillset.\nMaven embraces a flexible hybrid work model. Our teams primarily operate from the New York Metropolitan area, NY, and remotely via San Francisco/Bay Area, CA, Seattle, WA. For those in our New York City office, we encourage in-person collaboration by requiring team members to work onsite three days a week (Tuesday, Wednesday, Thursday). For those based in Boston, DC, Chicago, Seattle, and San Francisco, we encourage in-person collaboration by requiring team members to attend monthly Work Together Days within these cities. This policy aims to balance remote work flexibility with the benefits of face-to-face interaction.\nAt Maven we believe that a diverse set of backgrounds and experiences enrich our teams and allow us to achieve above and beyond our goals. If you do not have experience in all of the areas detailed above, we hope that you will share your unique background with us in your application and how it can be additive to our teams.\nBenefits That Work For You\nOur benefits are designed to support your health, well-being and career development, helping you thrive both personally and professionally. We remain focused on providing a competitive benefits package for our employees. On top of standards such as employer-covered health, dental, and insurance plan options, we offer an inclusive approach to benefits:\nMaven for Mavens: access to the full platform and specialists, including care for mental health, reproductive health, family planning and pediatrics.\nWhole-self care through wellness partnerships\nHybrid work, in office meals, and work together days\n16 weeks 100% paid parental leave and new parent stipend (for Mavens who've been with us for 1 year+)\nAnnual professional development stipend and access to a personal career coach through Maven for Mavens\n401K matching for US-based employees, with immediate vesting\nThese benefits are applicable to Maven Clinic Co., US-based, full-time employees only. 1099/Contract Providers are ineligible for these benefits.\nMaven is an affirmative action and equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. Maven is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Maven Clinic interview requests and job offers only originate from an @mavenclinic.com email address (e.g jsmith@mavenclinic.com). Maven Clinic will never ask for sensitive information to be delivered over email or phone. If you receive a scam issue or a security issue involving Maven Clinic please notify us at: security@mavenclinic.com . For general and additional inquiries, please contact us at careers@mavenclinic.com .\nTo apply: https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "359e8422-2a7e-44d1-8253-1aaf197fc294",
-   "createdAt": "2026-12-01T20:17:00+00:00",
-   "requiredSkills": "staff, engineer, security, headquarters, new, york, remote, hub, cities, maven, clinic, world",
-   "postedAt": "2026-12-01",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "2272f1fd0a09e526",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Staff)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Principal Software Engineer, Infrastructure",
-   "company": "Reddit",
-   "description": "Headquarters: Remote - United States\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\nThe Infrastructure organization has the mission of building and delivering the compute orchestration environment, storage and data systems, and essential platform services behind all of Reddit.\nThe Infrastructure organization is looking to hire a backend software engineer to work collaboratively on a team dedicated to building out Reddit’s multi-cloud compute infrastructure. This is a high impact role where you will contribute to design, implementation, and operations for one of the largest sites in the world. The Infrastructure team’s mission is to provide a platform for teams to independently and effectively run their compute workloads in a performant, reliable, and secure way.\nThe position is a mix of software engineering and devops; a lot of the time, we are writing software to improve our compute infrastructure. But there is a substantial amount of troubleshooting and analysis to understand the real problems we face as we scale, and our customer’s workloads change.\nWhat you’ll do:\nWork collaboratively with a team of software engineers and systems engineers to create and maintain the foundational platform for running Reddit’s infrastructure.\nDesign, write, and deliver software to improve the availability, scalability, latency, and efficiency of Reddit’s products in Go and sometimes Python.\nGuide and contribute feedback to the technical and strategic direction of the compute platform\nAutomate critical aspects of the development process such as service creation and management, as well as critical infrastructure operations.\nMentor backend developers across the company.\nBe the go-to person for developers on complex problems\nWho you might be:\n10+ years of experience developing internet-scale software, preferably in infrastructure roles.\n8+ years experience with cloud infrastructure systems is a plus (Kubernetes, AWS / GCE ecosystems).\nExperience in influencing larger (500+ engineers) organizations on technical direction/best practices.\nExperience working with cross-functional teams such as design, product, data teams to deliver great user experiences.\nStrong focus on user experience, usability, scalability, and quality. You are an undying advocate for the user, and you have a deep intuition for how people think and how they interact with software at scale.\nSoftware development experience in one or more general purpose programming languages; Python, Go, Rust, Java, C++.\nExcellent communication skills to collaborate with a service-oriented team and company.\nBenefits:\nComprehensive Healthcare Benefits and Income Replacement Programs\n401k with Employer Match\nGlobal Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support\nFamily Planning Support\nGender-Affirming Care\nMental Health & Coaching Benefits\nFlexible Vacation & Paid Volunteer Time Off\nGenerous Paid Parental Leave\nPay Transparency:\nThis job posting may span more than one career level.\nIn addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/ .\nTo provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.\nThe base salary range for this position is:\n$286,700 — $401,400 USD\nIn select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.\nDuring the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors .\nReddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.\nTo apply: https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "status": "Awaiting Review",
-   "id": "210f40b8-7eba-409f-a466-2198a575c969",
-   "createdAt": "2026-12-02T08:24:13+00:00",
-   "requiredSkills": "principal, engineer, infrastructure, headquarters, remote, united, states, reddit, community, communities., shared, interests",
-   "postedAt": "2026-12-02",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "852f8aa40fc3f7d3",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Principal)"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Senior Software Engineer, Security Platform",
@@ -1597,7 +1466,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
+     "found_at": "2027-01-01T10:34:21+00:00"
     }
    ],
    "matchScore": 57,
@@ -1611,49 +1480,6 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-   "company": "Smartsheet",
-   "description": "Headquarters: -REMOTE, USA-\nFor over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\nAs a Senior Software Engineer II at Smartsheet, you will create the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor other engineers. This role is a great fit for someone with a strong background of hands-on development as well as solid technical leadership experience.\nAbout the Team\nSmart Assist is Smartsheet’s AI agent for work management, used by enterprise customers to analyze, create, and act on their work. AI Experiences builds the orchestration for Smart Assist and the user-facing implementations that expose Smartsheet’s Intelligent Work capabilities to any AI surface, so users can reach the right intelligence at the right time through a coherent, reliable experience.\nAI Experiences is a pillar within Applied AI, and this is a full-stack team. The work spans the Smart Assist frontend (UI components, interaction patterns, and rendering for AI experiences across Smartsheet), the Smart Assist backend and orchestrator, and UX for Smart Assist tools and agents, from response formatting and onboarding to error states. On the backend, the orchestrator routes each request to the right sub-agent based on user intent, keeps conversation state across multi-turn interactions, handles fallbacks when sub-agents are unavailable, and controls feature-flagged rollout of new capabilities. We partner closely with Agent Engineering on much of this logic.\nThe role. You will own features and components of Smart Assist from prototype to production, across the front end, the orchestrator, and back-end services. You will turn ambiguous product asks into reliable, well-measured behavior customers can trust, and lead the technical direction for your area with product, design, and the rest of AI Experience.\nYou Will:\nContribute to Smartsheet’s most critically visible initiatives into FY28\nOwn and lead core pieces of the Smartsheet AI experience (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production\nBuild full-stack: user-facing components, the services behind them, and the contracts between the two, with typed APIs, clear error states, and tests\nDesign and ship agent tools, skills, MCP tools, and MCP Apps with contracts the model can use reliably, and decide when an action belongs in a tool, a service, or the model\nShape how agent output appears to users: streaming responses, loading and failure states, and handling of long or partial results, working with design and product\nBuild and evolve the Smart Assist orchestrator: intent-based routing to sub-agents, multi-turn conversation state, fallback and degradation handling, and feature-flag rollout of new capabilities, partnering closely with Agent Engineering\nDefine how quality is measured for your area: build golden cases and scorers, set regression gates, and use traces and production signals to decide whether a failure needs a prompt, tool, context, or UI fix\nInstrument features with tracing, structured logs, and latency, cost, and error dashboards, and act on what they show\nTake part in on-call, security, and cost work for Smart Assist, shared with Agent Engineering\nBuild scalable back-end services for the next generation of applications at Smartsheet (Kotlin, Java)\nSolve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes)\nLead code reviews and architectural discussions as you work with other software engineers and product managers\nBe a force multiplying team lead at the helm of our most important work\nMentor other engineers on code quality and other industry best practices\nForge a strong partnership with product management and other key areas of the business\nOwn and lead core pieces of the Smartsheet AI experience (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production\nBuild full-stack: user-facing components, the services behind them, and the contracts between the two, with typed APIs, clear error states, and tests\nDesign and ship agent tools, skills, MCP tools, and MCP Apps with contracts the model can use reliably, and decide when an action belongs in a tool, a service, or the model\nShape how agent output appears to users: streaming responses, loading and failure states, and handling of long or partial results, working with design and product\nBuild and evolve the Smart Assist orchestrator: intent-based routing to sub-agents, multi-turn conversation state, fallback and degradation handling, and feature-flag rollout of new capabilities, partnering closely with Agent Engineering\nDefine how quality is measured for your area: build golden cases and scorers, set regression gates, and use traces and production signals to decide whether a failure needs a prompt, tool, context, or UI fix\nInstrument features with tracing, structured logs, and latency, cost, and error dashboards, and act on what they show\nTake part in on-call, security, and cost work for Smart Assist, shared with Agent Engineering\nActively use AI tools to improve personal and team efficiency across coding, testing, design, and troubleshooting, exploring AI integration opportunities within team processes and features, and coaching others on effective AI use\nPromote best practices, even beyond the immediate team\nYou Have:\n7+ years software development experience building highly scalable, highly available applications\n7+ years of programming experience with full stack technologies such Python, Java, Kotlin or TypeScript/React\n3+ years of experience with cloud technologies (AWS, Azure, etc.)\n1+ year professional experience leveraging AI to improve personal productivity in service of building complex SaaS feature sets\n1+ years building LLM-powered features in production: tool or function calling, agent loops, prompt and context design, or multi-step workflows\nWorking knowledge of how agents fail (bad tool choice, context overflow, hallucinated arguments, runaway cost) and how to design around it\nExperience designing eval scorers and golden datasets, and using results to make and defend a decision\nExperience with MCP tools and MCP Apps, structured tool calling, or reusable agent skills\nExperience developing, documenting, and supporting REST APIs\nA degree in Computer Science, Engineering, or a related field or equivalent practical experience\nCritical thinking capabilities. You can solve complex problems and you can independently clarify vaguely defined tasks with stakeholders.\nExcellent verbal and written communication skills with a collaborative spirit\nConviction for doing the right things the right way with a history of championing them as such\nCuriosity to understand existing systems and boldness to pioneer next gen ones\nLegal eligibility to work in the U.S. on an ongoing basis\nNice to Have:\n1+ years building LLM-powered features in production: tool or function calling, agent loops, prompt and context design, or multi-step workflows\nWorking knowledge of how agents fail (bad tool choice, context overflow, hallucinated arguments, runaway cost) and how to design around it\nExperience designing eval scorers and golden datasets, and using results to make and defend a decision\nExperience with MCP tools and MCP Apps, structured tool calling, or reusable agent skills\nCurrent US Perks & Benefits:\nEmployer subsidized medical/vision and dental coverage for full-time employees\n401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)\nMonthly stipend to support your work and productivity\nFlexible Time Away Program, plus Sick Time Off\nUS employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans\nUS employees receive 12 paid holidays per year\nUp to 24 weeks of Parental Leave\nPersonal paid Volunteer Day to support our community\nOpportunities for professional growth and development including access to Udemy online courses\nCompany Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account\nTeleworking options from any registered location in the U.S. (role specific)\nSmartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.\nUS Base Salary Pay Range\n$175,000 — $245,000 USD\nGet to Know Us:\nAt Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.\nEqual Opportunity Employer:\nSmartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.\nIf there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.\nTo apply: https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "a10d5699-6108-4346-80a8-9e6a2d8fe731",
-   "createdAt": "2026-12-31T10:03:15+00:00",
-   "requiredSkills": "sr., engineer, remote, eligible, headquarters, usa, smartsheet, has, empowered, teams, work, seamlessly",
-   "postedAt": "2026-12-02",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "3a518d2b8e511d60",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-     "found_at": "2026-12-31T18:21:08+00:00"
-    }
-   ],
-   "matchScore": 57,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 17,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Sr)"
    ],
    "discoveredBy": "rss"
   },
@@ -1683,7 +1509,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-software-engineer-walton/",
-     "found_at": "2026-12-31T18:20:59+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 57,
@@ -1726,7 +1552,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "found_at": "2027-01-01T10:34:12+00:00"
     }
    ],
    "matchScore": 53,
@@ -1742,49 +1568,6 @@
     "Title matches your excluded list (Manager)"
    ],
    "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Senior Software Engineer (R&D)",
-   "company": "Clover Health",
-   "description": "Headquarters: Remote - USA\nAt Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks.\nWe are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understand the business problem, engage with stakeholders, and shape the solution.\nAs a Senior Software Engineer, you will:\nSimplify the complexities of healthcare by building systems that enhance human efforts. Understand the business context behind what you build — why it matters, who it serves, and how it connects to outcomes.\nExercise agency: make informed technical and product decisions on your own to advance outcomes. Take ownership of your work from problem understanding through delivery and measurement.\nStay up-to-date with new tools and technologies to solve challenges and advance our goals.\nAdopt and evangelize AI both in your own work and in the solutions you build.\nHelp define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations.\nCollaborate with Product Managers and operational teams to conceptualize and develop new features. Engage directly with users and stakeholders to understand their needs — don't wait for requirements to be handed to you.\nYou should get in touch if:\nYou have 5+ years of experience in software with proficiency in one or more common languages, and are also familiar with various databases and web frontend technology.\nYou know how to build systems with AI agents as your partners and team members, and are passionate about the impact AI can have in technology.\nYou approach building and maintaining systems with maturity, rigor, and attention to scalability.\nYou are comfortable working across different technical systems and concerns.\nYou have experience building and refactoring complex (often distributed) systems.\nYou care about outcomes, not just output. You want to understand the \"why\" behind what you build and can connect your work to business and user impact.\nBenefits Overview :\nFinancial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.\nPhysical Well-Being : We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.\nMental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.\nProfessional Development : We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.\nAdditional Perks:\nReimbursement for office setup expenses\nFlexibility to work from home, enabling collaboration with global teams\nPaid parental leave for all new parents\nAnd much more!\nAbout Clover Health: We are reinventing health insurance by combining the power of data with human empathy to keep our members healthier. We believe the healthcare system is broken, so we've created custom software and analytics to empower our clinical staff to intervene and provide personalized care to the people who need it most.\nWe always put our members first, and our success as a team is measured by the quality of life of the people we serve. Those who work at Clover are passionate and mission-driven individuals with diverse areas of expertise, working together to solve the most complicated problem in the world: healthcare.\nFrom Clover’s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.\n#LI-REMOTE\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an E-Verify company.\nFinal pay is based on several factors including but not limited to internal equity, market data, and the applicant’s education, work experience, certifications, etc.\nA reasonable estimate of the base salary range for this role is:\n$169,200 — $220,000 USD\nTo apply: https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "7fc81fb6-6419-4cc6-b89f-e36a8c239afa",
-   "createdAt": "2026-12-01T20:16:56+00:00",
-   "requiredSkills": "senior, engineer, headquarters, remote, usa, clover, transforming, healthcare, building, improve, real, world",
-   "postedAt": "2026-12-02",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "f45fa2d02e8fcb8a",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-     "found_at": "2026-12-31T18:21:08+00:00"
-    }
-   ],
-   "matchScore": 53,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
   },
   {
    "title": "Senior Software Engineer - AI Experiences",
@@ -1812,7 +1595,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -1855,7 +1638,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -1898,7 +1681,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -1941,7 +1724,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -1984,7 +1767,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-iii-devops-pathao/",
-     "found_at": "2026-12-31T18:20:59+00:00"
+     "found_at": "2027-01-01T10:34:08+00:00"
     }
    ],
    "matchScore": 53,
@@ -2026,7 +1809,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -2070,7 +1853,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -2114,7 +1897,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
+     "found_at": "2027-01-01T10:34:21+00:00"
     }
    ],
    "matchScore": 53,
@@ -2157,7 +1940,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     }
    ],
    "matchScore": 53,
@@ -2175,32 +1958,32 @@
    "discoveredBy": "rss"
   },
   {
-   "title": "Senior Executive / Assistant Manager, Marketing",
-   "company": "Rancon Motors",
-   "description": "Position: Senior Executive / Assistant Manager – Marketing\nCompany: Mercedes-Benz Bangladesh – RANCON Motors Ltd.\nJob Type: Full Time\nDeadline: 31 December 2026\nExperience: At least 3 years in marketing activation, event management or trade marketing\nAbout the Role\nMercedes-Benz Bangladesh – RANCON Motors Ltd. is hiring a Senior Executive / Assistant Manager – Marketing.\nRequirements\nAt least 3 years of experience in marketing activation, event management or trade marketing\nAutomotive or premium brand experience is an added advantage\nExperienced, dynamic marketing professional\nHow to Apply\nSend your updated CV to career@ranconmotors.com.bd\nMention the position in the email subject line\nApplication deadline: 31 December 2026\nAbout Rancon Motors\nRANCON Motors Ltd. is the Mercedes-Benz distributor in Bangladesh and part of the RANCON Group.\nHow to Apply\nInterested candidates can apply through the send your CV to career@ranconmotors.com.bd with the position in the subject line using the Apply Now button. The application deadline is 31 December 2026 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nOfficial link: linkedin.com , send your CV to career@ranconmotors.com.bd with the position in the subject line\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Information Technology",
+   "title": "Executive / Senior Executive, Sales MIS, Operations & Governance",
+   "company": "Rangs Properties",
+   "description": "Position: Executive / Senior Executive, Sales MIS, Operations & Governance\nCompany: Rangs Properties Ltd.\nJob Location: Dhaka\nJob Type: Full Time\nDeadline: 10 January 2027\nExperience: 2 to 4 years\nEducation: Bachelor’s degree in BBA, Math, Physics or Statistics\nAbout the Role\nRangs Properties is hiring an Executive / Senior Executive, Sales MIS, Operations & Governance in Dhaka to keep its sales data, pricing and inventory records accurate.\nKey Responsibilities\nMaintain the master database of project-wise and unit-wise inventory\nMaintain custody of approved price matrices, price revisions and pricing exceptions\nPrepare daily, weekly, monthly, quarterly and annual sales performance reports\nVerify booking documents, approved pricing, unit availability and payment terms\nReconcile sales, bookings, cancellations and collection data with Finance\nRequirements\nBachelor’s degree in BBA, Math, Physics or Statistics from a reputed university\n2 to 4 years of experience\nWorking knowledge of CRM, ERP and Power BI preferred\nStrong numerical, analytical and data management skills\nAbout Rangs Properties\nRangs Properties Ltd. is a real estate developer in Bangladesh and a RANCON company.\nHow to Apply\nEmail your CV to mahbubur@rangsproperties.com.bd , or use the Apply Now button, which opens your email app. The application deadline is 10 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: linkedin.com (where we found this vacancy)\nApply by email: mahbubur@rangsproperties.com.bd\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
+   "category": "MIS",
    "location": "Dhaka, Bangladesh",
    "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
+   "url": "https://bdrecruit.net/job/executive-senior-executive-sales-mis-operations-governance-rangs-properties/",
    "status": "Awaiting Review",
-   "id": "65298e62-5a04-438a-8e1f-9d0249d77dbb",
-   "createdAt": "2026-12-15T08:10:20+00:00",
-   "requiredSkills": "senior, executive, assistant, marketing, mercedes, benz, bangladesh, rancon, motors, type, full, time",
-   "postedAt": "2026-12-15",
-   "deadline": "2026-12-31",
+   "id": "53e97b6d-7656-4e1f-a22c-ca41e6cff17b",
+   "createdAt": "2027-01-01T10:34:06+00:00",
+   "requiredSkills": "executive, senior, sales, mis, governance, rangs, properties, location, dhaka, type, full, time",
+   "postedAt": "2027-01-01",
+   "deadline": "2027-01-10",
    "salaryMin": null,
    "salaryMax": null,
    "salaryText": "",
    "employmentType": "Full Time",
-   "experienceText": "3 Years",
+   "experienceText": "2 Years",
    "area": "Dhaka (area not stated)",
    "distanceKm": null,
-   "fingerprint": "c84e3ce22f1bf2e4",
+   "fingerprint": "2ff4d03091ca7d9a",
    "sources": [
     {
      "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/senior-executive-assistant-manager-marketing-rancon-motors/",
-     "found_at": "2026-12-31T18:21:06+00:00"
+     "url": "https://bdrecruit.net/job/executive-senior-executive-sales-mis-operations-governance-rangs-properties/",
+     "found_at": "2027-01-01T10:34:06+00:00"
     }
    ],
    "matchScore": 53,
@@ -2214,8 +1997,7 @@
    "gateNotes": [
     "Pay not stated, worth asking before you invest time",
     "Exact area not stated in the posting",
-    "Title matches your excluded list (Senior)",
-    "Title matches your excluded list (Manager)"
+    "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "bdrecruit"
   },
@@ -2245,12 +2027,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2026-12-31T18:21:12+00:00"
+     "found_at": "2027-01-01T10:34:17+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
+     "found_at": "2027-01-01T10:34:21+00:00"
     }
    ],
    "matchScore": 53,
@@ -2293,7 +2075,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
+     "found_at": "2027-01-01T10:34:21+00:00"
     }
    ],
    "matchScore": 53,
@@ -2335,7 +2117,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2026-12-31T18:21:28+00:00"
+     "found_at": "2027-01-01T10:34:33+00:00"
     }
    ],
    "matchScore": 53,
@@ -2378,7 +2160,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2026-12-31T18:21:16+00:00"
+     "found_at": "2027-01-01T10:34:21+00:00"
     }
    ],
    "matchScore": 53,
@@ -2421,7 +2203,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-supply-chain-management-t-k-group/",
-     "found_at": "2026-12-31T18:20:59+00:00"
+     "found_at": "2027-01-01T10:34:06+00:00"
     }
    ],
    "matchScore": 51,
