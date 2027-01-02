@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generatedAt": "2027-01-01T18:41:31+00:00",
+ "generatedAt": "2027-01-02T09:50:11+00:00",
  "meta": {
   "queries": [
    "software engineer",
@@ -31,7 +31,7 @@
   ],
   "sources": {
    "bdrecruit": {
-    "found": 25,
+    "found": 24,
     "errors": [],
     "raw": 300
    },
@@ -41,9 +41,9 @@
     "raw": 20
    },
    "rss": {
-    "found": 30,
+    "found": 25,
     "errors": [],
-    "raw": 870
+    "raw": 844
    },
    "careers": {
     "found": 0,
@@ -57,12 +57,12 @@
    }
   },
   "counts": {
-   "total": 49,
-   "new": 0,
+   "total": 46,
+   "new": 1,
    "expired": 6,
-   "duplicatesFolded": 5,
-   "priorityA": 11,
-   "priorityB": 9,
+   "duplicatesFolded": 2,
+   "priorityA": 9,
+   "priorityB": 8,
    "priorityC": 29
   },
   "filters": {
@@ -74,7 +74,7 @@
    "allow_abroad": false
   },
   "blockedUrls": [],
-  "ranAt": "2027-01-01T18:41:31+00:00"
+  "ranAt": "2027-01-02T09:50:11+00:00"
  },
  "jobs": [
   {
@@ -103,7 +103,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/iot-iiot-engineer-iot-software-engineer-aci/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:26+00:00"
     }
    ],
    "matchScore": 88,
@@ -146,7 +146,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-hr-pran-group/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 83,
@@ -188,7 +188,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-audit-pran-group/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:26+00:00"
     }
    ],
    "matchScore": 79,
@@ -230,7 +230,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-operation-engineer-pran-group/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 79,
@@ -272,7 +272,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-accounts-pran-rfl-group/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:26+00:00"
     }
    ],
    "matchScore": 79,
@@ -312,7 +312,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-product-development-regal-furniture-pran-rfl-group/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 79,
@@ -355,49 +355,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
-    }
-   ],
-   "matchScore": 75,
-   "scoreParts": {
-    "title": 100,
-    "level": 65,
-    "skills": 33,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Software Engineer",
-   "company": "Carrot",
-   "description": "Headquarters: Remote\nAbout Carrot:\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.\nCarrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com .\nThe Opportunity\nWe’re hiring a Software Engineer who thrives in high-autonomy environments and wants to own meaningful product and platform outcomes from end to end. This is a role for engineers who enjoy operating with urgency, navigating ambiguity, and delivering production-ready solutions without waiting for perfect conditions.\nYou’ll work closely with product, design, and engineering peers to solve complex problems that directly impact Carrot members, customers, and business performance. You’ll also help shape how our organization leverages AI-assisted development to increase speed, quality, and leverage across the engineering function.\nWhat You’ll Own\nOwn meaningful work as the directly responsible individual (DRI). Take well-defined and sometimes ill-defined problems in your domain, like a product 1-pager, a member pain point, or a partner integration, and own them end-to-end. Design, build, ship, monitor, fix, iterate.\nDesign for flexibility. Carrot aims to be flexible to the needs of the market, our customers, and our members. Our engineering practices should reflect this. When you are breaking down a body of work or sequencing changes, you should aim to deliver value incrementally, so that each small change unlocks value for the business and users.\nMake the technical calls within your scope. Make speed-vs-durability tradeoffs and live with the consequences. On cross-cutting or contested calls, bring a recommendation and drive toward a decision rather than waiting for one.\nOperate what you build. You are on the hook for reliability, observability, and incident response in your domain, and you pull in your team early when something is beyond what you can handle alone.\nUse AI as leverage. You have developing, well-grounded opinions about AI tools and how they best accelerate work. You know when to trust the model and how to push back when you’re unsure. You share what works with your team.\nBe a rising tide. You raise the level of those around you through thoughtful code reviews, pairing, and sharing what you learn. You seek out feedback and learn quickly from the senior engineers around you.\nDrive measurable outcomes. Every initiative ties back to a member metric, a cost line, a reliability target, or a revenue lever. You can articulate why what you’re building matters, and you ask what success looks like before you start, flagging it when an initiative can’t answer that question.\nHow Engineering works at Carrot\nCarrot's engineering org is oriented around a few simple ideas:\nAI has changed what a small team can ship.\nHave a bias for action.\nOwn your outcomes.\nWhat used to take a team of engineers a quarter can now be done by a smaller group of engineers in a week or two, if those engineers know how to wield the tools and make decisions based on product context. We are organized around that reality not as an experiment, but as the operating mode.\nConcretely, that means:\nSmall teams, individual ownership. We work in small, focused teams that move quickly together, and every initiative has one named DRI, either a PM or an engineer. The DRI owns the outcome, drives the decisions, and is accountable when it ships and when it breaks. As an engineer, you’ll be a DRI where appropriate, and when not, you’ll support the DRI and hold product and others accountable to their responsibilities, including bringing the right context, not blocking progress, and ensuring outcomes are achieved.\nPush the pace. You are expected to set the tempo, not match it. If a review is sitting, you nudge it. If a decision is stalled, you force it. If the team is moving slower than the problem demands, you name it and figure out why.\nProtect focus. Disciplined focus is an asset. When something interrupts you or your team, be it a flaky alert, a recurring question from another team, a manual step that lives in someone’s head, a Slack ping that should have been a doc, you fix it at the source so it stops happening.\nAI is in the critical path. We are not “exploring” AI tooling. Agentic workflows are the default. You are building leverage with these tools week over week.\nAccountable to outcomes. “Done” is measured in production behavior, member impact, and ultimately business results. We trust engineers to make local decisions, and we hold them accountable for the results.\nAbout You\nThis is the disposition we're hiring for, and this is the part that determines whether you'll enjoy yourself and thrive.\nHigh agency. You are undeterred by imperfect conditions. Missing context, ambiguous ownership, and half-built tooling. Here, you get real autonomy to go fast and make progress, and the rest of the org is held accountable for not being a blocker.\nOptimize for delivery. Perfect isn't the target. Good enough, shipped, and ready to iterate is the stance. We hold quality in line with speed, because without both, we will not go far. We don't wait for certainty, and we don't mistake polish for progress.\nYou decide quickly. We are not optimizing for consensus. We often operate in a low information environment. As such, you will be empowered to decide. We expect you to work closely with the people aligned to your target outcome, and to pull in others when their input genuinely changes the answer. But excessive collaboration is not a virtue here.\nYou hold a high bar, including for yourself. You give and receive direct, specific feedback. You name problems early, and you don't let things drift because the conversation is uncomfortable.\nYou likely have:\n2+ years of software engineering experience , with a track record of leading initiatives end-to-end. You've been the DRI on your own work and shipped things that mattered.\nComfortable in ambiguity. You can take a loosely defined problem, ask the right questions, and turn it into a working thing. You know when to make the call and when to pull in someone with more context.\nFluent with AI-assisted development. You use Codex, Claude Code, or equivalent daily. But more importantly, you are developing your own patterns and workflows, and have experienced where current tools and workflows break down. You have concrete examples from your own work.\nStrong fundamentals in our stack or adjacent technologies. C#/.NET, TypeScript, React, SQL, distributed systems, cloud infrastructure (Azure and/or AWS). You've operated production systems, not just built them.\nCollaborate across boundaries. You work effectively with product, design, and other teams, and you earn trust through reliable delivery and clear communication.\nYou share what you learn. You give clear, constructive feedback in reviews and welcome it in return.\nHealthcare or regulated-industry experience is a plus but not required.\nWhy This Role Matters\nFertility and family-building care is one of the most personal, consequential journeys a person can take. The technology Carrot builds directly shapes whether millions of members worldwide can access that care, navigate it confidently, and feel supported throughout.\nAt this level, you will not just write code — you will set the technical direction for your team's domain and influence how the broader engineering organization operates. The decisions you make will have real consequences for the members we serve and the employers and health systems that trust us.\nIf you are energized by ownership, technical challenges that matter, and the opportunity to build things that last, this role is for you.\nWhy Candidates Join Carrot\nCarrot offers the opportunity to do meaningful work in the service of a deeply human mission.\nHighlights include:\nA mission-driven company focused on expanding access to fertility and family-forming care globally.\nA high-growth environment where leaders are empowered to shape strategy and drive impact.\nCompetitive compensation, equity, and comprehensive benefits.\nFlexible Time Off and a culture that actively encourages employees to recharge.\nComprehensive parental leave and family-forming benefits.\nA collaborative, inclusive, and values-driven culture.\nThe opportunity to work alongside passionate, thoughtful teammates committed to improving healthcare outcomes worldwide.\nCompensation\nCarrot offers a holistic Total Rewards package designed to support you in all aspects of life, inside and outside of work. Our benefits include comprehensive health and wellness coverage, retirement savings plans, parental leave, family-forming assistance, and a competitive compensation package. This role is a\nBase + equity role:\nCompensation for this role is structured as base salary plus equity, giving you ownership in Carrot's long-term growth. This role does not include an annual bonus or variable compensation.\nBase Salary Range: $98,000-$120,000\nGeo-Tier Adjustment: for highly experienced candidates within 50 miles of San Francisco, NYC, or Seattle.\nActual compensation may vary from the posted base salary depending on your confirmed job-related skills and experience.\nFraud and Security Notice: Please note that all communication regarding job opportunities at Carrot will come exclusively from an @get-carrot.com email address. If you receive messages from any other domain, please disregard them and report the incident to: securityreporting@get-carrot.com\nA Note on AI\nAt Carrot, we believe AI can help us work smarter, move faster, and create more meaningful experiences for our members, customers, and each other. While not every role requires deep technical AI expertise, we value people who are curious, eager to learn, and excited to thoughtfully incorporate AI into their day-to-day work.\nFor some roles, AI fluency is a core requirement—and we'll call that out clearly in the qualifications. For everyone else, we're looking for people who embrace new ways of working, use AI responsibly to improve quality and efficiency, and continue to learn as the technology evolves.\nWhy Carrot?\nCarrot has received national and international recognition for its pioneering work, including Fast Company's Most Innovative Companies and World Changing Ideas, Inc. Power Partners, and Modern Healthcare’s Innovators. Carrot’s global workforce has been acknowledged with several accolades, including Fortune’s Best Workplaces in Healthcare, Great Place to Work, and Age-Friendly Employer certifications. Carrot is regularly featured in media reporting on issues related to the future of work, women in leadership, and healthcare innovation, including MSNBC, The Economist, Bloomberg, The Wall Street Journal, CNBC, National Public Radio, Harvard Business Review, and more. Learn more at carrotfertility.com.\nTo apply: https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "f391d004-771e-4d2c-b77a-327adc4afcce",
-   "createdAt": "2026-12-03T01:27:32+00:00",
-   "requiredSkills": "engineer, headquarters, remote, about, carrot, leading, global, fertility, family, care, platform, intelligent",
-   "postedAt": "2026-12-02",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "4952a942b2bcb6c7",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 75,
@@ -439,7 +397,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-shahjalal-islami-bank/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:24+00:00"
     }
    ],
    "matchScore": 75,
@@ -451,48 +409,6 @@
    },
    "priority": "A",
    "gateNotes": [],
-   "discoveredBy": "bdrecruit"
-  },
-  {
-   "title": "Management Trainee – Retail Sales",
-   "company": "Singer Bangladesh",
-   "description": "Position: Management Trainee – Retail Sales\nCompany: Singer Bangladesh Limited\nJob Location: Anywhere in Bangladesh\nJob Type: Contractual\nDeadline: 8 January 2027\nExperience: Fresh graduates or 1 to 2 years\nEducation: Bachelor of Business Administration (BBA)\nAbout the Role\nSinger Bangladesh is hiring a Management Trainee – Retail Sales to build a pipeline of future sales leaders for its nationwide retail sales operations.\nKey Responsibilities\nSupport district-level retail sales operations under the guidance of the Area Manager\nGain hands-on exposure to showroom operations, field sales execution and market coverage\nAssist in sales planning, target tracking and daily operations\nSupport local trade marketing and promotional activities\nAnalyse market feedback and prepare basic sales and performance reports\nRequirements\nBachelor of Business Administration (BBA); a bachelor’s in Business Administration, Marketing, Supply Chain or related disciplines is preferred\nFresh graduates or candidates with 1-2 years of relevant experience\nAge at most 28 years\nWillingness to work in field-based roles outside Dhaka\nStrong analytical skills, leadership potential and learning agility\nProgram lasts 6 months initially; high performers may move into District Manager-level roles, subject to business requirements\nAbout Singer Bangladesh\nSinger Bangladesh Limited is an electrical and electronics goods manufacturer and marketer.\nHow to Apply\nInterested candidates can apply through the apply online through Singer Bangladesh’s circular on bdjobs.com using the Apply Now button. The application deadline is 8 January 2027 . Before you apply, make sure your CV is ATS friendly and tailored to this role.\nSource\nSource: bdjobs.com (where we found this vacancy)\nOfficial link: bdjobs.com , apply online through Singer Bangladesh’s circular on bdjobs.com\nDetails may change; the official circular is final.\nMake Your ATS-Friendly CV",
-   "category": "Management & Business",
-   "location": "Anywhere in Bangladesh",
-   "source": "BDRecruit",
-   "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-   "status": "Awaiting Review",
-   "id": "b705e4f2-2fab-4a34-a560-1de70d348445",
-   "createdAt": "2026-12-10T17:35:26+00:00",
-   "requiredSkills": "trainee, retail, sales, singer, bangladesh, limited, location, anywhere, type, contractual, deadline, january",
-   "postedAt": "2026-12-10",
-   "deadline": "2027-01-08",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Full Time",
-   "experienceText": "Fresh Graduate",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "7239fe995bc2fd29",
-   "sources": [
-    {
-     "source": "BDRecruit",
-     "url": "https://bdrecruit.net/job/management-trainee-retail-sales-singer-bangladesh/",
-     "found_at": "2027-01-01T18:40:51+00:00"
-    }
-   ],
-   "matchScore": 75,
-   "scoreParts": {
-    "title": 100,
-    "level": 100,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "A",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
    "discoveredBy": "bdrecruit"
   },
   {
@@ -521,7 +437,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-agreement-management-wartsila/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 75,
@@ -564,7 +480,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-trade-marketing-emami-bangladesh/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:24+00:00"
     }
    ],
    "matchScore": 71,
@@ -606,7 +522,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-therap-bd/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 71,
@@ -648,7 +564,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-assistant-marketing-bangladesh-honda/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 70,
@@ -677,7 +593,7 @@
    "id": "1977a2c7-67ce-45e8-90f9-b7135312c720",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "aws, engineer, bdtask, limited., required, cloudformation, lambda, api, gateway, route, 53.",
-   "postedAt": "2027-01-01",
+   "postedAt": "2027-01-02",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -691,7 +607,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/6",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:31+00:00"
     }
    ],
    "matchScore": 66,
@@ -734,49 +650,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
-    }
-   ],
-   "matchScore": 66,
-   "scoreParts": {
-    "title": 100,
-    "level": 65,
-    "skills": 0,
-    "preference": 100
-   },
-   "priority": "B",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit",
-   "description": "Headquarters: Remote - United States\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\nJoin Reddit’s Ads Signals team and build Events Manager, the place in Reddit Ads Manager where advertisers set up conversion tracking, verify that events are arriving, and troubleshoot issues. You’ll own features across the UI, APIs, data aggregation, and backend services and focus on helping advertisers understand how to integrate with Reddit Signals as well as understand whether an integration is working and how to fix it when something goes wrong.\nResponsibilities:\nOwn Events Manager roadmap and features from requirements and design through implementation, launch, and production support.\nBuild accessible, maintainable web experiences for conversion tracking setup, event activity, event testing, and troubleshooting.\nDesign and evolve the APIs and services that power those surfaces, with clear contracts, authorization, and error handling.\nWork with XFNs to turn complex event data into information advertisers can understand and act on.\nImprove performance and reliability with end-to-end testing, instrumentation, staged rollout, and production debugging.\nBuild privacy and security into how event data and diagnostics are scoped, surfaced, and retained.\nRaise engineering quality through design and code reviews, operational learning, and peer mentorship.\nRequired Qualifications:\nExperience shipping and operating production web applications and backend APIs or services.\nStrong frontend fundamentals, including component design, accessibility, application state, and testing.\nStrong backend fundamentals, including API design, data modeling, authorization, and reliable operation.\nA track record of owning a project end to end and collaborating with Product, Design, and Engineering in Ads Signals or adjacent areas.\nBenefits:\n100% remote opportunity (we have 4 office locations for hybrid/onsite work preference in NY, SF, LA and Chicago\nComprehensive Healthcare Benefits and Income Replacement Programs\n401k with Employer Match\nGlobal Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support\nFamily Planning Support\nGender-Affirming Care\nMental Health & Coaching Benefits\nFlexible Vacation & Paid Volunteer Time Off\nGenerous Paid Parental Leave\n#LI-AJ1\nPay Transparency:\nThis job posting may span more than one career level.\nIn addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/ .\nTo provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.\nThe base salary range for this position is:\n$190,800 — $267,100 USD\nIn select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.\nDuring the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors .\nReddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.\nTo apply: https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "960139a5-1fc8-400c-8d22-555d1a7adb4f",
-   "createdAt": "2026-12-03T13:03:49+00:00",
-   "requiredSkills": "full, stack, engineer, signals, headquarters, remote, united, states, reddit, community, communities., shared",
-   "postedAt": "2026-12-03",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "c911c868e9dfa4d8",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 66,
@@ -818,12 +692,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 66,
@@ -865,7 +739,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/mto-executive-commercial-export-import-viyellatex-group/",
-     "found_at": "2027-01-01T18:40:50+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 64,
@@ -908,7 +782,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-java-net-national-bank-plc/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:24+00:00"
     }
    ],
    "matchScore": 61,
@@ -951,7 +825,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-export-rfl-group-2/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 79,
@@ -994,7 +868,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/management-trainee-officer-mto-brand-pran-group/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 75,
@@ -1036,7 +910,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/trainee-officer-cash-shahjalal-islami-bank/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:24+00:00"
     }
    ],
    "matchScore": 75,
@@ -1078,7 +952,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 73,
@@ -1086,49 +960,6 @@
     "title": 100,
     "level": 10,
     "skills": 83,
-    "preference": 100
-   },
-   "priority": "C",
-   "gateNotes": [
-    "Pay not stated, worth asking before you invest time",
-    "Title matches your excluded list (Senior)"
-   ],
-   "discoveredBy": "rss"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "company": "Doximity",
-   "description": "Headquarters: San Francisco, CA or Remote (U.S.)\nLocation : This role is remote in the United States, Canada, or some countries in South America.\nVisa sponsorship is not available for this role.\nAt Doximity, we’re revolutionizing how doctors connect, collaborate and care for patients. As the largest medical network in the U.S., we’re empowering over a million healthcare professionals with tools that boost their knowledge and productivity. We help our members focus on what matters most: delivering excellent patient care.\nDoximity Dialer helps healthcare professionals connect with patients through voice, video, and text. We’re looking for a pragmatic senior full-stack Software Engineer to help build and maintain it as part of our fully remote team.\nAbout You\nYou have a solid foundation in Ruby on Rails and substantial experience working across the full stack, including a modern JavaScript frontend. Experience with Vue.js preferred.\nYou enjoy collaborating with Product and Data teams to turn ideas into real features that directly support organizational goals and satisfy end users.\nYou enjoy building with AI in your workflow while maintaining personal responsibility for the results.\nYou’re passionate about building user-facing software that’s elegant, performant and easy to use.\nYou value the balance between iteration speed, production reliability, and high-quality code craftsmanship.\nYou’re up for the challenge of scaling distributed systems to support millions of operations per day.\nYou're excited to support a wide variety of end users, including physicians, patients, and our internal teams.\nYou thrive in a remote-first environment. You are self-motivated and appreciate the collaboration and growth opportunities of a diverse team.\nAbout the Role\nYou'll join a small (4-8 person) mostly autonomous team of software engineers, UX designers, data analysts and product owners. To be successful, you'll master a variety of technologies, including Ruby on Rails, Vue.js, TypeScript, Inertia.js, MySQL, Elasticsearch, Sidekiq, GraphQL, Go, WebRTC, Apache Kafka, and Snowflake.\nOn a typical day, you might do any of the following:\nCollaborate with Product on Dialer calling, video, and messaging features.\nBuild and maintain the services that support clinician experiences across web and mobile.\nImprove and expand internal observability tools.\nRapidly experiment and prototype new workflow tools and features as we continue to support the evolving needs of clinicians.\nAlthough we're a fully remote team, you will be required to attend 3-4 company offsites per year in various U.S. cities for 3 nights at a time (total 12 travel days per year).\nAbout Us\nExplore our stack\nWe have over 500 private repositories in Github containing our pipelines, our own internal multi-functional tools, and open-source projects\nWe have worked as a distributed team for a long time; we're currently about 65% distributed\nFind out more information on the Doximity engineering blog\nOur company core values\nOur recruiting process\nOur product development cycle\nOur on-boarding & mentorship process\nCompensation\nThe anticipated total compensation for this role is $165,000 to $227,000, depending on factors such as experience, skills, location, and internal equity.\nOur total compensation package may include:\nBase salary\nEquity (where applicable)\nSpecific compensation details will be discussed during the interview process.\nBenefits\nIn addition to competitive compensation, Doximity offers a comprehensive benefits package for full time employees. Some of our offerings include:\nMedical, dental, and vision insurance\n401(k) with company match\nFlexible paid time off and company holidays\nPaid parental leave\nProfessional development and learning opportunities\nWellness and mental health resources\nRemote work support and home office stipend (where applicable)\nWhy You'll Love Working Here\nAt Doximity, you'll join a mission-driven company where your work has a meaningful impact on healthcare. We believe great ideas come from empowered teams, and we're committed to creating an environment where people can do their best work.\nMake a real impact. Help build products that support over a million healthcare professionals and ultimately improve patient care.\nWork with exceptional teammates. Collaborate with thoughtful, talented colleagues who value curiosity, humility, and continuous learning.\nEnjoy flexibility and trust. We support flexible ways of working and empower employees with the autonomy to own their work.\nGrow your career. Take on meaningful challenges, develop new skills, and shape your career through mentorship and professional development.\nBring your authentic self. We're committed to fostering an inclusive culture where diverse perspectives are welcomed, respected, and celebrated.\nOur Hiring Process & AI Tools\nDoximity may use artificial intelligence (AI)-enabled tools throughout the hiring process to help improve the candidate experience and support our recruiting team. These tools may assist with administrative tasks such as scheduling, general communication, interview coordination, note-taking, or summarizing interview feedback. Human recruiters and hiring managers make all hiring decisions. We are committed to using AI responsibly, transparently, and in accordance with applicable laws.\nEqual Employment Opportunity\nDoximity is proud to be an Equal Opportunity Employer. We are committed to creating an inclusive workplace where everyone can thrive. We consider all qualified applicants without regard to race, color, religion, creed, sex, gender identity or expression, sexual orientation, national origin, ancestry, age, disability, veteran status, genetic information, marital status, or any other characteristic protected by applicable federal, state, or local law.\nIf you require a reasonable accommodation during the application or interview process, please let us know so we can support your participation.\nTo apply: https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "category": "Software Development",
-   "location": "Remote (Anywhere in the World)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "status": "Awaiting Review",
-   "id": "9b702a4e-f666-4e81-b8a6-27293ba1984b",
-   "createdAt": "2026-12-03T13:03:49+00:00",
-   "requiredSkills": "senior, engineer, headquarters, san, francisco, remote, u.s., location, united, states, canada, some",
-   "postedAt": "2026-12-03",
-   "deadline": null,
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryText": "",
-   "employmentType": "Remote or hybrid",
-   "experienceText": "",
-   "area": "Remote",
-   "distanceKm": 0.0,
-   "fingerprint": "7a3f421f17fa99e1",
-   "sources": [
-    {
-     "source": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:51+00:00"
-    }
-   ],
-   "matchScore": 65,
-   "scoreParts": {
-    "title": 100,
-    "level": 10,
-    "skills": 50,
     "preference": 100
    },
    "priority": "C",
@@ -1164,7 +995,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 65,
@@ -1193,7 +1024,7 @@
    "id": "0b9962da-51af-4b99-b56f-e662f71f35b9",
    "createdAt": "2026-12-20T08:56:29+00:00",
    "requiredSkills": "sr., bdtask, limited., required, codeigniter, laravel, ajax.",
-   "postedAt": "2027-01-01",
+   "postedAt": "2027-01-02",
    "deadline": null,
    "salaryMin": null,
    "salaryMax": null,
@@ -1207,7 +1038,7 @@
     {
      "source": "BD Tech Jobs",
      "url": "https://www.bdtechjobs.com/jobs/5",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:31+00:00"
     }
    ],
    "matchScore": 61,
@@ -1251,7 +1082,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 61,
@@ -1294,7 +1125,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 61,
@@ -1337,7 +1168,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 61,
@@ -1380,7 +1211,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 57,
@@ -1423,7 +1254,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/sr-business-analyst-business-analyst-aci/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -1466,7 +1297,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T18:40:59+00:00"
+     "found_at": "2027-01-02T09:49:39+00:00"
     }
    ],
    "matchScore": 57,
@@ -1509,7 +1340,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/senior-software-engineer-walton/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:26+00:00"
     }
    ],
    "matchScore": 57,
@@ -1552,7 +1383,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/deputy-manager-data-analyst-bracnet/",
-     "found_at": "2027-01-01T18:40:51+00:00"
+     "found_at": "2027-01-02T09:49:30+00:00"
     }
    ],
    "matchScore": 53,
@@ -1595,7 +1426,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1638,7 +1469,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1681,7 +1512,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1724,7 +1555,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1767,7 +1598,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/software-engineer-iii-devops-pathao/",
-     "found_at": "2027-01-01T18:40:47+00:00"
+     "found_at": "2027-01-02T09:49:26+00:00"
     }
    ],
    "matchScore": 53,
@@ -1809,7 +1640,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1853,7 +1684,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1897,7 +1728,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T18:40:59+00:00"
+     "found_at": "2027-01-02T09:49:39+00:00"
     }
    ],
    "matchScore": 53,
@@ -1940,7 +1771,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     }
    ],
    "matchScore": 53,
@@ -1983,7 +1814,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/executive-senior-executive-sales-mis-operations-governance-rangs-properties/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:24+00:00"
     }
    ],
    "matchScore": 53,
@@ -2000,6 +1831,49 @@
     "Title matches your excluded list (Senior)"
    ],
    "discoveredBy": "bdrecruit"
+  },
+  {
+   "title": "Senior Android Software Engineer, Consumer Engineering",
+   "company": "Reddit",
+   "description": "Headquarters: Remote - United States\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\nThe Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Android Software Engineers in Consumer Engineering work with Product Managers, Designers, Data Scientists, ML Engineers, Backend Engineers, and other mobile engineers to build, experiment with, and scale the experiences that help hundreds of millions of users discover, join, navigate, and engage with Reddit.\nThis centralized role hires across several high-impact consumer teams, including:\nCore Product & Feeds: Home Experience, Recommendations & Content Discovery, Contribution\nCommunity & Presence: Reddit Pro, Youth Experience & Teen Safety, Creator Tools\nGrowth & Engagement: Authentication, Notifications, Social Sharing, SEO, Onboarding\nMonetization & Conversion: Paid User Acquisition, Conversion Funnel Optimization\nIdentity & Security: Account Management, Trust & Safety\nWhat You’ll Do\nBuild and evolve user-facing Android experiences that help people discover, consume, create, and engage with content and communities.\nLead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement.\nPartner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact.\nImprove Android architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives.\nWho You Might Be\nAn experienced Android engineer who has built and shipped consumer-facing native applications at scale using Kotlin.\nA strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambiguity.\nA clear and collaborative communicator who can explain complex tradeoffs, influence stakeholders, and build alignment across teams.\nA curious, adaptable, and ownership-oriented teammate who embraces experimentation, learns from setbacks, improves processes, and helps others succeed.\nTechnical Qualifications\nProfessional experience developing native Android applications with Kotlin and a strong understanding of Android frameworks and application architecture.\nAbility to write idiomatic, readable, reusable, and testable code, with strong skills in debugging, performance optimization, reliability, and maintainability.\nExperience designing mobile systems and interfaces, evaluating architectural tradeoffs, and building scalable features from APIs through user-facing UI.\nExperience with experimentation, feature flags, instrumentation, analytics, and product or quality-of-experience metrics. Familiarity with Jetpack Compose, Android accessibility, Media3 or ExoPlayer, MediaCodec, HLS or DASH, recommendation systems, or ML-integrated products is a plus.\nBenefits\nComprehensive Healthcare Benefits and Income Replacement Programs\n401k with Employer Match\nGlobal Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support\nFamily Planning Support\nGender-Affirming Care\nMental Health & Coaching Benefits\nFlexible Vacation & Paid Volunteer Time Off\nGenerous Paid Parental Leave\nPay Transparency:\nThis job posting may span more than one career level.\nIn addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/ .\nTo provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.\nThe base salary range for this position is:\n$190,800 — $267,100 USD\nIn select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.\nDuring the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors .\nReddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.\nTo apply: https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "category": "Software Development",
+   "location": "Remote (Anywhere in the World)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "status": "Awaiting Review",
+   "id": "97410a7f-876c-4c3a-bc08-8947cae9184b",
+   "createdAt": "2027-01-02T09:49:31+00:00",
+   "requiredSkills": "senior, android, engineer, consumer, engineering, headquarters, remote, united, states, reddit, community, communities.",
+   "postedAt": "2026-12-03",
+   "deadline": null,
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryText": "",
+   "employmentType": "Remote or hybrid",
+   "experienceText": "",
+   "area": "Remote",
+   "distanceKm": 0.0,
+   "fingerprint": "6ab699b801337505",
+   "sources": [
+    {
+     "source": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+     "found_at": "2027-01-02T09:49:31+00:00"
+    }
+   ],
+   "matchScore": 53,
+   "scoreParts": {
+    "title": 100,
+    "level": 10,
+    "skills": 0,
+    "preference": 100
+   },
+   "priority": "C",
+   "gateNotes": [
+    "Pay not stated, worth asking before you invest time",
+    "Title matches your excluded list (Senior)"
+   ],
+   "discoveredBy": "rss"
   },
   {
    "title": "Senior Software Engineer, Ads",
@@ -2027,12 +1901,12 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-     "found_at": "2027-01-01T18:40:55+00:00"
+     "found_at": "2027-01-02T09:49:35+00:00"
     },
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T18:40:59+00:00"
+     "found_at": "2027-01-02T09:49:39+00:00"
     }
    ],
    "matchScore": 53,
@@ -2075,7 +1949,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-     "found_at": "2027-01-01T18:41:11+00:00"
+     "found_at": "2027-01-02T09:49:51+00:00"
     }
    ],
    "matchScore": 53,
@@ -2118,7 +1992,7 @@
     {
      "source": "We Work Remotely",
      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-     "found_at": "2027-01-01T18:40:59+00:00"
+     "found_at": "2027-01-02T09:49:39+00:00"
     }
    ],
    "matchScore": 53,
@@ -2161,7 +2035,7 @@
     {
      "source": "BDRecruit",
      "url": "https://bdrecruit.net/job/officer-supply-chain-management-t-k-group/",
-     "found_at": "2027-01-01T18:40:44+00:00"
+     "found_at": "2027-01-02T09:49:24+00:00"
     }
    ],
    "matchScore": 51,
